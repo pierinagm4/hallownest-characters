@@ -761,5 +761,6 @@
   "dice_rolling_title": "Lanzando dados…",
   "dice_skip_animation": "Omitir animación",
   "dice_result_ready": "Tirada lista",
-  "dice_show_result": "Continuar"
+  "dice_show_result": "Continuar",
+  "dice_tap_dismiss": "Toca o haz clic en cualquier parte para cerrar"
 }

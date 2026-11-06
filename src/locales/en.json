@@ -761,5 +761,6 @@
   "dice_rolling_title": "Rolling dice…",
   "dice_skip_animation": "Skip animation",
   "dice_result_ready": "Roll ready",
-  "dice_show_result": "Continue"
+  "dice_show_result": "Continue",
+  "dice_tap_dismiss": "Tap or click anywhere to close"
 }
