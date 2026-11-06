@@ -1,0 +1,135 @@
+[
+  {
+    "id": "coraza-robusta",
+    "nameEs": "Coraza Robusta",
+    "nameEn": "Sturdy Shell",
+    "slots": 1,
+    "page": 23,
+    "bonuses": {
+      "DEF": 1
+    },
+    "textEs": "+1 DEF. Cuando recibas daño físico, reduce el daño total en 1 punto, mínimo 1. No se acumula con otros amuletos que reduzcan daño directamente.",
+    "textEn": "Gain +1 DEF. Reduce physical damage received by 1, to a minimum of 1. Does not stack with other Charms that directly reduce damage.",
+    "image": "/assets/heroes/charms/coraza-robusta.png",
+    "imageWidth": 250,
+    "imageHeight": 250,
+    "imageKind": "charm"
+  },
+  {
+    "id": "atrapa-almas",
+    "nameEs": "Atrapa Almas",
+    "nameEn": "Soul Catcher",
+    "slots": 2,
+    "page": 23,
+    "bonuses": {
+      "RA": 1
+    },
+    "textEs": "+1 RA. Recuperas 1 punto de Alma adicional cada vez que aciertes un ataque cuerpo a cuerpo o a distancia.",
+    "textEn": "Gain +1 RA. Recover 1 additional Soul when a melee or ranged attack hits.",
+    "image": "/assets/heroes/charms/atrapa-almas.png",
+    "imageWidth": 250,
+    "imageHeight": 250,
+    "imageKind": "charm"
+  },
+  {
+    "id": "piedra-de-chaman",
+    "nameEs": "Piedra de Chamán",
+    "nameEn": "Shaman Stone",
+    "slots": 3,
+    "page": 23,
+    "bonuses": {},
+    "textEs": "Los hechizos que infligen daño directo causan +1 daño. No se acumula con otros amuletos que aumenten el daño de hechizos.",
+    "textEn": "Direct-damage spells deal +1 damage. Does not stack with other Charms that increase spell damage.",
+    "image": "/assets/heroes/charms/piedra-de-chaman.png",
+    "imageWidth": 250,
+    "imageHeight": 250,
+    "imageKind": "charm"
+  },
+  {
+    "id": "maestro-de-las-embestidas",
+    "nameEs": "Maestro de las Embestidas",
+    "nameEn": "Dash Master",
+    "slots": 2,
+    "page": 24,
+    "bonuses": {},
+    "textEs": "La habilidad especial Embestida inflige +2 daño y tarda 1 turno menos en recargarse. No afecta a otras cargas o habilidades de movimiento.",
+    "textEn": "The Dash special ability deals +2 damage and recharges 1 turn sooner. Does not affect other charge or movement abilities.",
+    "image": "/assets/heroes/charms/maestro-de-las-embestidas.png",
+    "imageWidth": 250,
+    "imageHeight": 250,
+    "imageKind": "charm"
+  },
+  {
+    "id": "maestro-de-los-sprints",
+    "nameEs": "Maestro de los Sprints",
+    "nameEn": "Sprint Master",
+    "slots": 2,
+    "page": 24,
+    "bonuses": {
+      "DES": 1,
+      "MOV": 1
+    },
+    "textEs": "+1 DES; +2 a las tiradas de Esquiva; +1 casilla de movimiento por turno. No se acumula con otros efectos que aumenten la velocidad de movimiento.",
+    "textEn": "Gain +1 DES, +2 on dodge checks and +1 movement square each turn. The movement increase does not stack with other movement-speed effects.",
+    "image": "/assets/heroes/charms/maestro-de-los-sprints.png",
+    "imageWidth": 300,
+    "imageHeight": 300,
+    "imageKind": "charm"
+  },
+  {
+    "id": "devora-almas",
+    "nameEs": "Devora Almas",
+    "nameEn": "Soul Eater",
+    "slots": 4,
+    "page": 24,
+    "bonuses": {},
+    "textEs": "Recuperas 2 puntos de Alma por cada enemigo derrotado, hasta 3 veces por combate.",
+    "textEn": "Recover 2 Soul per defeated enemy, up to 3 times per combat.",
+    "image": "/assets/heroes/charms/devora-almas.png",
+    "imageWidth": 250,
+    "imageHeight": 250,
+    "imageKind": "charm"
+  },
+  {
+    "id": "duro-golpe",
+    "nameEs": "Duro Golpe",
+    "nameEn": "Heavy Blow",
+    "slots": 2,
+    "page": 25,
+    "bonuses": {},
+    "textEs": "Aumenta el daño cuerpo a cuerpo en +2. Una vez por combate, al causar daño cuerpo a cuerpo el enemigo supera FVO contra CD 10 + tu FUE o queda aturdido hasta el final de su próximo turno. Reduce el retroceso de habilidades que empujen al portador, si se usa esa mecánica.",
+    "textEn": "Melee damage increases by 2. Once per combat on a damaging melee hit, the enemy makes a FVO save against DC 10 + your FUE or is stunned through the end of its next turn. Reduces recoil from abilities that push the bearer if recoil rules are used.",
+    "image": "/assets/heroes/charms/duro-golpe.png",
+    "imageWidth": 250,
+    "imageHeight": 250,
+    "imageKind": "charm"
+  },
+  {
+    "id": "marca-de-orgullo",
+    "nameEs": "Marca de Orgullo",
+    "nameEn": "Mark of Pride",
+    "slots": 3,
+    "page": 25,
+    "bonuses": {},
+    "textEs": "+1 casilla de alcance cuerpo a cuerpo; +2 a tiradas de ataque basadas en FUE o DES. Tras reducir a un enemigo a 0 HP en cuerpo a cuerpo, obtienes ventaja en tu próxima tirada de ataque de ese combate.",
+    "textEn": "Gain +1 square of melee reach and +2 to FUE- or DES-based attack rolls. After reducing an enemy to 0 HP in melee, gain advantage on your next attack roll in that combat.",
+    "image": "/assets/heroes/charms/marca-de-orgullo.png",
+    "imageWidth": 250,
+    "imageHeight": 250,
+    "imageKind": "charm"
+  },
+  {
+    "id": "espinas-de-agonia",
+    "nameEs": "Espinas de Agonía",
+    "nameEn": "Thorns of Agony",
+    "slots": 4,
+    "page": 25,
+    "bonuses": {},
+    "textEs": "Al recibir daño cuerpo a cuerpo, las espinas infligen automáticamente 1d2 + DES a un enemigo a 1 casilla. Si recibiste un crítico, ese daño aumenta en +2. Enemigos a 1 casilla deben superar FVO contra CD 12 + tu FVO al inicio de su turno o no pueden realizar ataques cuerpo a cuerpo en ese turno.",
+    "textEn": "When you take melee damage, thorns automatically deal 1d2 + DES to an enemy within 1 square. If the received hit was critical, thorn damage increases by 2. Enemies within 1 square make a FVO save against DC 12 + your FVO at turn start or cannot make melee attacks that turn.",
+    "image": "/assets/heroes/charms/espinas-de-agonia.png",
+    "imageWidth": 250,
+    "imageHeight": 250,
+    "imageKind": "charm"
+  }
+]

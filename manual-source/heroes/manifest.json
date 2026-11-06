@@ -1,0 +1,11 @@
+{
+  "source": "HEROES DE HOLLOWNEST_VERS_1.0_compressed.pdf",
+  "version": "1.0",
+  "pages": 43,
+  "bytes": 3802380,
+  "sha256": "85f8e5fe96ccb433fe758499bff2d82a0318160a33db953b6c0fdcf06fa7c8d8",
+  "parts": [
+    "rulebook.part1"
+  ],
+  "output": "heroes-de-hollownest-v1.pdf"
+}

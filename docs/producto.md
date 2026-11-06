@@ -1,6 +1,8 @@
+> Ampliación: la plataforma incorpora ahora Héroes de Hollownest como un segundo sistema independiente. Consulta [multisistema](multisistema.md) y [sus reglas y ajustes](heroes-reglas.md). Este documento conserva la especificación del primer sistema.
+
 # Producto
 
-Objetivo: preparar personajes y llevar una hoja compartida a la mesa sin cuentas de jugadores. Usuario principal: jugador en laptop/tablet/móvil; administradora con acceso autenticado para eliminar.
+Objetivo: preparar personajes y llevar una hoja compartida a la mesa sin cuentas de jugadores. Usuario principal: jugador en laptop/tablet/móvil; administradora con acceso autenticado al panel.
 
 ## Comportamiento acordado
 
@@ -16,7 +18,7 @@ Hoja objetivo basada en las tres páginas de `HKRPG char sheet v5.0 (print).pdf`
 
 La versión web conserva esa jerarquía; dos columnas en laptop, apilado en móvil. Tipografía serif y líneas evocan la ficha; tarjetas y controles accesibles facilitan su uso. No se implementa todavía impresión fiel ni todos los campos estructurados.
 
-Todos pueden crear, ver, editar, duplicar y usar recursos/tiradas. Solo admin autenticada elimina. Copia base conserva construcción, equipo y progresión, restaura recursos a máximos y vacía notas. Copia completa conserva recursos/notas. Ambas generan ID propio y referencia al original, sin historial.
+Todos pueden crear, ver, editar, duplicar y usar recursos/tiradas. Todos pueden eliminar tras confirmar el nombre exacto. Copia base conserva construcción, equipo y progresión, restaura recursos a máximos y vacía notas. Copia completa conserva recursos/notas. Ambas generan ID propio y referencia al original, sin historial.
 
 Tirada: configurar pool/coste/rerolls, lanzar, elegir dados para repetir, conservar mejor resultado, revisar y confirmar; solo confirmar persiste el gasto. Cancelar no gasta. Deshacer restaura último snapshot usando la versión actual; conflicto exige recargar.
 

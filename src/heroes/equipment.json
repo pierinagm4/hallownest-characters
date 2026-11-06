@@ -1,0 +1,187 @@
+[
+  {
+    "id": "lanza-espiritual",
+    "nameEs": "Lanza Espiritual",
+    "nameEn": "Spirit Spear",
+    "textEs": "Daño: 1d6+FUE. Atributo de ataque: FUE. Alcance: 2 casillas.",
+    "textEn": "Damage: 1d6+FUE. Attack attribute: FUE. Reach: 2 squares.",
+    "page": 37,
+    "kind": "weapon",
+    "bonuses": {},
+    "damage": "1d6+FUE",
+    "attackAttribute": "FUE",
+    "sourceTextEs": "Lanza Espiritual (alcance de 2 casillas, 1d6 + FUE de daño)."
+  },
+  {
+    "id": "coraza-eterea",
+    "nameEs": "Coraza Etérea",
+    "nameEn": "Ethereal Breastplate",
+    "textEs": "Coraza Etérea (+2 DEF, reduce daño mágico recibido en 1).",
+    "textEn": "Ethereal Breastplate: +2 DEF. Reduce magical damage received by 1.",
+    "page": 37,
+    "kind": "armor",
+    "bonuses": {
+      "DEF": 2
+    },
+    "damage": ""
+  },
+  {
+    "id": "baston-del-vendaval",
+    "nameEs": "Bastón del Vendaval",
+    "nameEn": "Gale Staff",
+    "textEs": "Daño: 1d6+FVO. Atributo de ataque: FVO. Alcance: 1 casilla.",
+    "textEn": "Damage: 1d6+FVO. Attack attribute: FVO. Reach: 1 square.",
+    "page": 38,
+    "kind": "weapon",
+    "bonuses": {},
+    "damage": "1d6+FVO",
+    "attackAttribute": "FVO",
+    "sourceTextEs": "Bastón del Vendaval (alcance de 1 casilla, 1d6 + FVO de daño)."
+  },
+  {
+    "id": "tunica-fluyente",
+    "nameEs": "Túnica Fluyente",
+    "nameEn": "Flowing Robe",
+    "textEs": "Túnica Fluyente (+1 DEF, aumenta tú movilidad en 1 casilla).",
+    "textEn": "Flowing Robe: +1 DEF, +1 MOV. Movement increases by 1 square.",
+    "page": 38,
+    "kind": "armor",
+    "bonuses": {
+      "DEF": 1,
+      "MOV": 1
+    },
+    "damage": ""
+  },
+  {
+    "id": "mazazo-de-hierro",
+    "nameEs": "Mazazo de Hierro",
+    "nameEn": "Iron Maul",
+    "textEs": "Daño: 1d8+FUE. Atributo de ataque: FUE. Alcance: 1 casilla.",
+    "textEn": "Damage: 1d8+FUE. Attack attribute: FUE. Reach: 1 square.",
+    "page": 39,
+    "kind": "weapon",
+    "bonuses": {},
+    "damage": "1d8+FUE",
+    "attackAttribute": "FUE",
+    "sourceTextEs": "Mazazo de Hierro (alcance de 1 casilla, 1d8 + FUE de daño)."
+  },
+  {
+    "id": "coraza-rota",
+    "nameEs": "Coraza Rota",
+    "nameEn": "Broken Breastplate",
+    "textEs": "Coraza Rota (+2 DEF, reduce la penalización de movilidad por terreno difícil en 1).",
+    "textEn": "Broken Breastplate: +2 DEF. Reduce difficult-terrain movement penalties by 1.",
+    "page": 39,
+    "kind": "armor",
+    "bonuses": {
+      "DEF": 2
+    },
+    "damage": ""
+  },
+  {
+    "id": "gran-martillo-de-fango",
+    "nameEs": "Gran Martillo de Fango",
+    "nameEn": "Great Mire Hammer",
+    "textEs": "Daño: 1d8+FUE. Atributo de ataque: FUE. Alcance: 1 casilla.",
+    "textEn": "Damage: 1d8+FUE. Attack attribute: FUE. Reach: 1 square.",
+    "page": 40,
+    "kind": "weapon",
+    "bonuses": {},
+    "damage": "1d8+FUE",
+    "attackAttribute": "FUE",
+    "sourceTextEs": "Gran Martillo de Fango (alcance de 1 casilla, 1d8 + FVO de daño."
+  },
+  {
+    "id": "coraza-de-fango",
+    "nameEs": "Coraza de Fango",
+    "nameEn": "Mire Breastplate",
+    "textEs": "Coraza de Fango (+3 DEF, reduce el daño de ataques de área en -1).",
+    "textEn": "Mire Breastplate: +3 DEF. Reduce area-attack damage received by 1.",
+    "page": 40,
+    "kind": "armor",
+    "bonuses": {
+      "DEF": 3
+    },
+    "damage": ""
+  },
+  {
+    "id": "aguja-de-seda",
+    "nameEs": "Aguja de Seda",
+    "nameEn": "Silk Needle",
+    "textEs": "Daño: 1d6+DES. Atributo de ataque: DES. Arma ligera. Corte Preciso añade +1 al daño si el objetivo ya está inmovilizado.",
+    "textEn": "Damage: 1d6+DES. Attack attribute: DES. Light weapon. Precise Cut adds 1 damage if the target is already immobilized.",
+    "page": 41,
+    "kind": "weapon",
+    "bonuses": {},
+    "damage": "1d6+DES",
+    "attackAttribute": "DES",
+    "sourceTextEs": "Aguja de Seda (arma ligera, 1d6 tiene la habilidad \"Corte Preciso\" que añade +1 al daño si el enemigo ya está inmovilizado)."
+  },
+  {
+    "id": "tela-de-la-matriarca",
+    "nameEs": "Tela de la Matriarca",
+    "nameEn": "Matriarch’s Cloth",
+    "textEs": "Tela de la Matriarca (+1 DEF, permite una evasión adicional gratuita por combate).",
+    "textEn": "Matriarch’s Cloth: +1 DEF. One additional free dodge per combat.",
+    "page": 41,
+    "kind": "armor",
+    "bonuses": {
+      "DEF": 1
+    },
+    "damage": ""
+  },
+  {
+    "id": "lanza-encendida",
+    "nameEs": "Lanza Encendida",
+    "nameEn": "Burning Spear",
+    "textEs": "Daño: 1d8+FUE. Atributo de ataque: FUE. Inflige Quemado al impactar; consulta el estado en p.10.",
+    "textEn": "Damage: 1d8+FUE. Attack attribute: FUE. Inflicts Burning on a hit; see the condition on p.10.",
+    "page": 42,
+    "kind": "weapon",
+    "bonuses": {},
+    "damage": "1d8+FUE",
+    "attackAttribute": "FUE",
+    "sourceTextEs": "Lanza Encendida (1d8 + FUE, inflige quemadura al impactar)."
+  },
+  {
+    "id": "capa-del-portador",
+    "nameEs": "Capa del Portador",
+    "nameEn": "Bearer’s Cloak",
+    "textEs": "Capa del Portador (+1 DEF, +1 DES).",
+    "textEn": "Bearer’s Cloak: +1 DEF, +1 DES. The +1 DES bonus is included while equipped.",
+    "page": 42,
+    "kind": "armor",
+    "bonuses": {
+      "DEF": 1,
+      "DES": 1
+    },
+    "damage": ""
+  },
+  {
+    "id": "vara-arcana",
+    "nameEs": "Vara Arcana",
+    "nameEn": "Arcane Rod",
+    "textEs": "Daño: 1d8+FVO. Atributo de ataque: FVO. Arma a distancia. Rayo Concentrado añade +1 al daño si el objetivo está a más de 3 casillas.",
+    "textEn": "Damage: 1d8+FVO. Attack attribute: FVO. Ranged weapon. Concentrated Ray adds 1 damage if the target is more than 3 squares away.",
+    "page": 43,
+    "kind": "weapon",
+    "bonuses": {},
+    "damage": "1d8+FVO",
+    "attackAttribute": "FVO",
+    "sourceTextEs": "Vara Arcana (arma a distancia, 1d8, tiene la habilidad \"Rayo Concentrado,\" que permite añadir +1 al daño si el enemigo está a más de 3 casillas de distancia)."
+  },
+  {
+    "id": "tunica-del-arcano",
+    "nameEs": "Túnica del Arcano",
+    "nameEn": "Arcane Robe",
+    "textEs": "Túnica del Arcano (+1 DEF, +1 RA).",
+    "textEn": "Arcane Robe: +1 DEF, +1 RA. The +1 RA bonus is included while equipped.",
+    "page": 43,
+    "kind": "armor",
+    "bonuses": {
+      "DEF": 1,
+      "RA": 1
+    },
+    "damage": ""
+  }
+]

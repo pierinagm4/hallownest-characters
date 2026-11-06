@@ -15,3 +15,5 @@ test('unchanged template preserves manual resources; changed template resets the
  c=captureStep(c,1,{template:'small'});assert.equal(c.resources.Heart.current,2);
  c=captureStep(c,1,{template:'large'});assert.equal(c.resources.Heart.current,8);
 });
+
+test('optional narrative origin survives the creation steps without mechanical changes',()=>{const c=captureStep(blank('Bug','Creator'),0,{origin:'A small traveling community'});const next=captureStep(c,1,{template:'small'});assert.equal(next.origin,'A small traveling community');assert.equal(next.resources.Heart.max,6);});

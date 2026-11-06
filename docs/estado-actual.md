@@ -10,4 +10,54 @@ La hoja permite consultar descripciones y preparar tiradas desde atributos, habi
 
 Se verificaron lectura, creación, actualización, persistencia tras recarga y deshacer en Supabase desde el sitio desplegado original. No se verificó la eliminación administrativa por falta de sesión admin. El registro técnico “Prueba de conexión” se conserva para revisión por la administradora. No se usaron claves privilegiadas.
 
-Validación local: 29 pruebas de dominio, catálogos, idiomas, dependencias, límites y equipo inicial; build Vite correcto. Persisten avisos de deprecaciones Sass de Bootstrap y tamaño del bloque JS. La revisión visual de la nueva versión está pendiente de una vista accesible: el navegador de esta sesión bloquea archivos locales y no alcanza el servidor local. Se entrega una vista HTML autónoma para revisión manual.
+Validación local: 46 pruebas de dominio, catálogos, idiomas, dependencias, límites y equipo inicial; build Vite correcto. Persisten avisos de deprecaciones Sass de Bootstrap y tamaño del bloque JS. La revisión visual de la nueva versión está pendiente de una vista accesible: el navegador de esta sesión bloquea archivos locales y no alcanza el servidor local. Se entrega una vista HTML autónoma para revisión manual.
+
+El subpaso de rasgos permite comparar tarjetas por categoría y filtrar por nombre o efecto, con subrasgos contextuales bajo cada padre. Los costes, atributos y requisitos clave se resaltan sin alterar el contenido. Las explicaciones de Cute/Spook incluyen usos, ejemplos, reparto del bonus y referencias p.8, p.10 y p.124.
+
+
+La hoja abre un panel lateral de tirada (ventana inferior en móvil) desde cada atributo: número de d6, repetición automática por 0,5, ajustes opcionales, coste de Stamina, resultados, selección limitada de repeticiones y conservación del mejor resultado. El historial y el gasto solo se aplican al confirmar. Gastar Stamina en el campo de coste no añade dados automáticamente.
+
+La administración valida el usuario y su rol app_metadata, ofrece búsqueda/paginación y confirmación por nombre. Una eliminación exige rol válido, versión revisada e ID devuelto por el servidor. La configuración real de la cuenta sigue pendiente: el conector rechazó tanto la consulta de políticas como la de avisos del proyecto Hallownest por falta de permisos. No se modificó EventOr ni se eliminó ningún personaje. Ver docs/administracion.md y supabase/admin-setup.sql.
+
+La introducción ya no supone experiencia en RPG o D&D. Añade glosario contextual y un campo de origen, tribu o comunidad, exclusivamente narrativo. El PDF aportado no define un catálogo de razas/tribus con paquetes de capacidades; no se añadieron bonos por procedencia.
+
+
+La hoja muestra todas las secciones de inventario y equipo incluso vacías, con un panel de gestión sin volver al creador. Permite añadir/quitar entradas, cambiar cantidades, marcar objetos transportados, sintonizar amuletos, preparar técnicas y registrar hitos. La edición es un borrador hasta guardar equipo; cancelar no escribe en Supabase.
+
+Las notas se editan en la hoja con guardado explícito, contador y aviso de cambios. Un borrador por personaje se conserva en la pestaña al abrir otras herramientas; si cambia la nota guardada se conserva el borrador para compararlo antes de guardar. Notas y Geo se registran en el historial y pueden deshacerse. El Geo permite recibir, gastar y ajustar el saldo, rechazando negativos y fracciones. La restricción de servidor para Geo está preparada en supabase/geo-nonnegative.sql y pendiente de aplicar.
+
+Hunger permanece calculado por tamaño y rasgos. Belly se registra por separado, admite negativos, informa los intervalos del manual p.8 y permite aplicar la pérdida por descanso (incluye el mínimo especial de Feral, p.17). Los efectos de comida, recuperación y penalizaciones se aplican manualmente con el GM. Las hojas antiguas sin Belly no se asumen llenas: muestran “sin registrar” hasta confirmar un valor.
+
+Los cambios posteriores al PR #1 siguen locales y no están desplegados. La terminal no pudo conectar con GitHub (getaddrinfo thread failed to start). Se mantiene el script de publicación por comandos, sin usar el navegador para nuevos commits. El build funciona con los avisos ya documentados de Sass y tamaño del bloque JS. La revisión visual de esta última versión sigue pendiente; el HTML autónomo de revisión se regeneró con el build final.
+
+
+## Ampliación multisistema · versión 0.2.0
+
+Crear personaje abre la elección entre The Unofficial Hollow Knight RPG y Héroes de Hollownest. La biblioteca etiqueta y filtra por sistema; los personajes antiguos siguen en el primero. Los motores, catálogos y hojas no comparten reglas. La validación de Héroes cubre las 63 combinaciones de nueve razas y siete clases, con doce conjuros, nueve amuletos y catorce piezas de equipo inicial verificadas en el nuevo PDF.
+
+La Guía contiene ambos PDF originales, reconstruidos con verificación SHA256. El original de Héroes tiene 43 páginas y 3,8 MB y no contiene una ficha en blanco. Su hoja digital se construyó con los campos del manual. Los ajustes autorizados se documentan en docs/heroes-reglas.md, se conservan separados del PDF y se muestran en ambos idiomas dentro de la plataforma.
+
+Origen, tribu o comunidad ofrece opciones descritas y texto libre. Las procedencias de Héroes se sugieren por raza sin sustituir decisiones personales; el primer sistema usa ideas narrativas sin bonos ni tribus oficiales inventadas.
+
+Validación final: 69 pruebas locales correctas; build de Vite correcto y ambos PDF verificados. Persisten los avisos conocidos de Sass/Bootstrap y tamaño del bloque JS. La última versión sigue pendiente de revisión visual en un navegador accesible y de prueba contra Supabase remoto. Git volvió a fallar al conectar con GitHub; no se hicieron nuevos commits desde el navegador. El script de publicación por comandos incluye todos los archivos nuevos.
+
+
+Actualización de selección racial: selector único, panel contextual e imágenes originales transparentes para las nueve razas; referencia de página. Se conservan las tarjetas de clases. Validación de esta actualización: 72 pruebas correctas y build correcto. La vista HTML local está actualizada; todavía no se publicó en Netlify.
+
+
+Las clases ahora usan un selector con un único panel de atributos, equipo inicial, conjuros y habilidades por nivel. Sus páginas no contienen ilustraciones propias, por lo que no se asignaron retratos ajenos. Se retiró de la creación el aviso de Geo inicial solicitado; el campo y la protección contra saldos negativos permanecen. Validación: 75 pruebas y build correctos.
+
+
+### Actualización: totales y hoja de Héroes
+
+Resumen dinámico con desglose de modificadores durante la creación y gestión de equipo, imágenes de los nueve amuletos, guía de primera sesión, ficha organizada según las imágenes aportadas, habilidades de exploración y progresión automática por EXP. Verificación: 82 pruebas pasan; compilación de producción revisada. Cambios locales pendientes de publicación; las credenciales administrativas de Supabase y su configuración remota siguen pendientes de ejecutar según la guía de administración.
+
+Vida y Alma: se elimina el botón estrecho de guardar. El valor se guarda al confirmar o salir del campo, con estado de guardado y error visible; +1 y −1 mantienen su guardado inmediato.
+
+Actualización de habilidades: contadores solo con límite/recarga, activación independiente del coste de Alma, ataque cuerpo a cuerpo permanente, navegación directa a habilidades, efectos propios temporales y bonos condicionales en tiradas. Imágenes de raza y amuletos en la hoja. Verificación actual: 89 pruebas pasan y compilación de producción correcta. Cambios locales pendientes de publicación.
+
+Auditoría de ataques: Brazos Cortantes identificado como ataque natural con Fuerza una sola vez, sin inventar dado de daño; condiciones de Corte Preciso y Rayo Concentrado añadidas a las tiradas. Disciplina guerrera comprobada para daño básico y excluida de conjuros/habilidades. 93 pruebas pasan. Cambios locales pendientes de publicación.
+
+Diseño de hoja: columnas independientes para evitar el hueco bajo estadísticas; equipo inmediatamente después en escritorio, orden de lectura adaptado a móvil. Campos de HP y Alma con ancho completo, etiqueta asociada y mensaje de guardado debajo. 93 pruebas pasan y compilación correcta.
+
+Permisos actualizados: cualquiera puede eliminar desde Home y desde ambos sistemas, con nombre exacto y versión revisada; soporte local y remoto. Aplicar supabase/public-deletion.sql en el proyecto real: el conector rechaza el acceso. 96 pruebas pasan; compilación correcta. La publicación por consola sigue bloqueada por getaddrinfo() thread failed to start.

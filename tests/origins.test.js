@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {newHero,chooseHeroRace,chooseHeroClass,heroStats} from '../src/heroes/engine.js';
+import {blank} from '../src/domain.js';
+import {captureOrigin,originDisplay,renderOriginPicker} from '../src/origins.js';
+import {translate} from '../src/i18n.js';
+const es=(key,p)=>translate('es',key,p),en=(key,p)=>translate('en',key,p);
+test('race suggests a community but never overwrites a deliberate origin',()=>{let c=chooseHeroRace(newHero(),'los-mantis');assert.equal(c.originId,'mantis-village');c=chooseHeroRace(c,'grimm');assert.equal(c.originId,'grimm-troupe');captureOrigin(c,{originChoice:'hive'});c=chooseHeroRace(c,'uumuu');assert.equal(c.originId,'hive');assert.equal(originDisplay(c,en),'The Hive');});
+test('custom and legacy origins survive and never add mechanical bonuses',()=>{let c=chooseHeroClass(chooseHeroRace(newHero(),'los-mantis'),'tejedora-de-seda'),before=heroStats(c);captureOrigin(c,{originChoice:'other',originCustom:'My wandering colony'});assert.equal(c.origin,'My wandering colony');assert.deepEqual(heroStats(c),before);const legacy=blank('Bug','Creator');legacy.origin='An old home';const html=renderOriginPicker(legacy,es);assert.ok(html.includes('value="other" selected'));assert.ok(html.includes('An old home'));});
+test('origin options and explanations follow the game and selected language',()=>{const hero=chooseHeroRace(newHero(),'los-mantis');assert.ok(renderOriginPicker(hero,es).includes('Aldea Mantis'));assert.ok(renderOriginPicker(hero,en).includes('Mantis Village'));assert.ok(renderOriginPicker(blank('Bug','Creator'),es).includes('ideas narrativas'));assert.ok(!renderOriginPicker(blank('Bug','Creator'),es).includes('mantis-village'));});

@@ -1,0 +1,209 @@
+{
+  "source": "HEROES DE HOLLOWNEST_VERS_1.0_compressed.pdf",
+  "sha256": "85f8e5fe96ccb433fe758499bff2d82a0318160a33db953b6c0fdcf06fa7c8d8",
+  "assets": [
+    {
+      "file": "cover.png",
+      "pdfPage": 1,
+      "method": "page render"
+    },
+    {
+      "file": "races/los-mantis.png",
+      "raceId": "los-mantis",
+      "pdfPage": 27,
+      "xref": 1090,
+      "softMaskXref": 1088,
+      "width": 229,
+      "height": 391,
+      "sha256": "be1c6e610d45a032cb80ba7ec360a320b00229d10daee1c991de753ba86e2862",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "races/zanganos-de-la-colmena.png",
+      "raceId": "zanganos-de-la-colmena",
+      "pdfPage": 28,
+      "xref": 1122,
+      "softMaskXref": 1120,
+      "width": 442,
+      "height": 553,
+      "sha256": "d70703408b8d34ec63f484edbd10be0b6439a07d1276f2cb8676269d74df3200",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "races/baldurs.png",
+      "raceId": "baldurs",
+      "pdfPage": 29,
+      "xref": 1158,
+      "softMaskXref": 1156,
+      "width": 279,
+      "height": 252,
+      "sha256": "7e5ab20f94a50c701235c0616839dca5620f04b1e2a38a8b918363d541cf42e1",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "races/uumuu.png",
+      "raceId": "uumuu",
+      "pdfPage": 30,
+      "xref": 1206,
+      "softMaskXref": 1204,
+      "width": 279,
+      "height": 349,
+      "sha256": "07567dc5daf95b40ce4ee003adc9b434b67dae7a4982c6dd0efbaa5899485346",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "races/descendientes-del-destierro.png",
+      "raceId": "descendientes-del-destierro",
+      "pdfPage": 31,
+      "xref": 1230,
+      "softMaskXref": 1228,
+      "width": 142,
+      "height": 241,
+      "sha256": "ad272885ec8ca82fd72dcfe0d0299b096fc6c6b51ca1ac0f4bc64f7182ee8682",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "races/guardianes-de-cristal.png",
+      "raceId": "guardianes-de-cristal",
+      "pdfPage": 32,
+      "xref": 1257,
+      "softMaskXref": 1255,
+      "width": 187,
+      "height": 296,
+      "sha256": "4ceaaf797a9ddc4b713c769fe11132b53470dbd67acf0a297aa7ec8d18f190ad",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "races/guardianes-etereos.png",
+      "raceId": "guardianes-etereos",
+      "pdfPage": 33,
+      "xref": 1281,
+      "softMaskXref": 1279,
+      "width": 245,
+      "height": 418,
+      "sha256": "020de493b187f2ab29af1b8c90cd36ce0ebb87b490da6aa2d9eb6bc91a23c386",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "races/grimm.png",
+      "raceId": "grimm",
+      "pdfPage": 34,
+      "xref": 1296,
+      "softMaskXref": 1294,
+      "width": 223,
+      "height": 368,
+      "sha256": "1168c2e91bf26eec9ec9c175971c85cb453e2cfdf160a9fa78029276f3765281",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "races/polillas-del-sueno.png",
+      "raceId": "polillas-del-sueno",
+      "pdfPage": 35,
+      "xref": 1329,
+      "softMaskXref": 1327,
+      "width": 406,
+      "height": 498,
+      "sha256": "77cc58bef7973fd6c279a9c9e9bd2939212a7b6b927c4083828cc3e2ba5803a8",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "charms/coraza-robusta.png",
+      "charmId": "coraza-robusta",
+      "pdfPage": 23,
+      "xref": 660,
+      "softMaskXref": 658,
+      "width": 250,
+      "height": 250,
+      "sha256": "91365f8bed4da2695a61eec06af093813400b1fe05278f66978f7975feec9fad",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "charms/atrapa-almas.png",
+      "charmId": "atrapa-almas",
+      "pdfPage": 23,
+      "xref": 750,
+      "softMaskXref": 748,
+      "width": 250,
+      "height": 250,
+      "sha256": "b1d0e4374e47a3bc461023b7963b0904ee650037f3c9248f030e008512d3e3dc",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "charms/piedra-de-chaman.png",
+      "charmId": "piedra-de-chaman",
+      "pdfPage": 23,
+      "xref": 788,
+      "softMaskXref": 786,
+      "width": 250,
+      "height": 250,
+      "sha256": "c5d42ca392506ce1b2a7a075848f3b71c0ad6ce65051ae03d3491d37511f04c1",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "charms/maestro-de-las-embestidas.png",
+      "charmId": "maestro-de-las-embestidas",
+      "pdfPage": 24,
+      "xref": 900,
+      "softMaskXref": 898,
+      "width": 250,
+      "height": 250,
+      "sha256": "44cc8020db2925dc86ea46771cebc1a754bc80a20a5c74faf52d995666e21537",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "charms/maestro-de-los-sprints.png",
+      "charmId": "maestro-de-los-sprints",
+      "pdfPage": 24,
+      "xref": 818,
+      "softMaskXref": 816,
+      "width": 300,
+      "height": 300,
+      "sha256": "ac14741d5fe2c280177694f630a3b8e6a4883811fdb6e392b08b1f795555f387",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "charms/devora-almas.png",
+      "charmId": "devora-almas",
+      "pdfPage": 24,
+      "xref": 879,
+      "softMaskXref": 877,
+      "width": 250,
+      "height": 250,
+      "sha256": "70b1f5e9a0cf12a2315d08da1a1f638aa9cdd3b1b4c43fab46d02a16ac9e4fb1",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "charms/duro-golpe.png",
+      "charmId": "duro-golpe",
+      "pdfPage": 25,
+      "xref": 950,
+      "softMaskXref": 948,
+      "width": 250,
+      "height": 250,
+      "sha256": "02577ea507f52062c34fde77eb2335694b99d4506d5ab73d687ce989420ed0ec",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "charms/marca-de-orgullo.png",
+      "charmId": "marca-de-orgullo",
+      "pdfPage": 25,
+      "xref": 1001,
+      "softMaskXref": 999,
+      "width": 250,
+      "height": 250,
+      "sha256": "19da592b4c29f9672dfa5df1e7422da62fd12dc5a4e2bf2fb2b26aa0184e6f7e",
+      "method": "embedded image extraction with original transparency"
+    },
+    {
+      "file": "charms/espinas-de-agonia.png",
+      "charmId": "espinas-de-agonia",
+      "pdfPage": 25,
+      "xref": 1038,
+      "softMaskXref": 1036,
+      "width": 250,
+      "height": 250,
+      "sha256": "4a6e510689d94f58ac5dc9216ed55bb01ac70292d49cc17ce835e337bd35bb75",
+      "method": "embedded image extraction with original transparency"
+    }
+  ]
+}

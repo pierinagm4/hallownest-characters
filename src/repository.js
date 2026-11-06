@@ -1,3 +1,4 @@
+import {deletePublicCharacter,deleteLocalCharacter} from './deletion.js';
 import {createClient} from '@supabase/supabase-js';
 import {validate} from './domain.js';
 const url=import.meta.env.VITE_SUPABASE_URL,key=import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY;
@@ -10,4 +11,4 @@ export async function save(c){validate(c);if(!client){const all=read(),old=all.f
  const data=structuredClone(c);delete data.id;delete data.version;
  let q=c.id?client.from('characters').update({data,version:c.version+1}).eq('id',c.id).eq('version',c.version):client.from('characters').insert({data});
  const {data:row,error}=await q.select().single();if(error)throw Error(error.message+' · Reload if another visitor changed this sheet.');return {...row.data,id:row.id,version:row.version};}
-export async function remove(id){if(!client)throw Error('Admin deletion requires Supabase');const {error}=await client.from('characters').delete().eq('id',id);if(error)throw error;}
+export async function remove(character,typedName){if(!client){localStorage.setItem(storageKey,JSON.stringify(deleteLocalCharacter(read(),character,typedName)));return character.id;}return deletePublicCharacter(client,character,typedName);}

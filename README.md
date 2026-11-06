@@ -1,6 +1,6 @@
-# Hallownest Characters · MVP 0.1
+# Hallownest Characters · MVP 0.2
 
-Aplicación web para The Unofficial Hollow Knight RPG. Vite + JavaScript ES modules sin framework, Bootstrap 5 con SCSS, adaptador Supabase y despliegue preparado para Netlify.
+Aplicación web para **The Unofficial Hollow Knight RPG** y **Héroes de Hollownest**, con motores y hojas independientes. Vite + JavaScript ES modules sin framework, Bootstrap 5 con SCSS, adaptador Supabase y despliegue preparado para Netlify.
 
 ## Ejecutar
 
@@ -36,6 +36,11 @@ Importar el repositorio con esta carpeta como base. `netlify.toml` declara `npm 
 El PDF original se prepara automáticamente antes del build y del servidor de desarrollo; sus fragmentos en `manual-source` deben estar presentes.
 
 ## Documentación
+
+- [Arquitectura de los dos sistemas](docs/multisistema.md)
+- [Reglas y ajustes de Héroes de Hollownest](docs/heroes-reglas.md)
+
+- [Activar y usar la administración](docs/administracion.md)
 
 - [Crear el repositorio GitHub](docs/repositorio.md)
 - [Referencia UX de EventOr](docs/referencia-eventor.md)
