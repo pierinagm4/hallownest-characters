@@ -1,0 +1,2 @@
+import {statKeys} from './engine.js';
+export function renderCreationStatHelp(t){return `<details class="hero-creation-stat-help"><summary>${t('heroes_creation_stats_help_title')}</summary><p>${t('heroes_creation_stats_intro')}</p><dl>${[...statKeys,'HP','movement','slots'].map(key=>`<div><dt>${['movement','slots'].includes(key)?t('heroes_'+key):key+' · '+t('heroes_creation_name_'+key)}</dt><dd>${t('heroes_creation_help_'+key)}</dd></div>`).join('')}</dl><p class="hero-creation-stat-note">${t('heroes_creation_soul_difference')}</p></details>`;}
