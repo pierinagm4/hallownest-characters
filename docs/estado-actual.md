@@ -1,0 +1,13 @@
+# Estado de implementación
+
+El creador incluye navegación por pasos, selección de rasgos base y subrasgos dependientes, sendas, competencias, inventario, amuletos, técnicas e hitos. Los siete espacios de rasgos base y el máximo de Hunger se comprueban al añadir, repetir o cambiar costes. Los subrasgos no consumen espacios base. Hay ayudas para principiantes y presupuesto restante.
+
+Los catálogos contienen nombres y descripciones ES/EN con página del manual; el idioma seleccionado controla ambos. Las traducciones necesitan revisión editorial; el original inglés puede consultarse. La guía ofrece el PDF original inglés descargable, reconstruido durante el build a partir de dos fragmentos con verificación SHA256.
+
+La página 125 del manual enlaza el suplemento de equipo inicial: https://docs.google.com/document/d/17jlhvsV43FmRmO5IxjNSSgqJtmZ3ZNB9Lb9sMO_r0Y8/edit . Propone campañas de baja (100 Geo), media (200) y alta potencia (1000); el GM puede adaptarlas. El creador permite elegir el paquete y sus objetos, registra modificadores Worn/Piecemeal y concede el Geo una sola vez. Destitute/Pampered ajustan el dinero inicial según páginas 17–18. Los amuletos se añaden sin sintonizar. Las compras adicionales y descuentos del saldo se registran manualmente; no hay tienda automática. No se elige un objeto específico sin la decisión del jugador. No se aplican las variantes opcionales de compra de amuletos por defecto.
+
+La hoja permite consultar descripciones y preparar tiradas desde atributos, habilidades y ataques explícitos. Los efectos condicionales de combate, decisiones del GM, opciones especiales de rasgos y aprendizaje requieren consulta y ajustes manuales. No es un motor completo de combate. Las notas de modificadores están disponibles desde el detalle del objeto; los ataques de armas desgastadas parten de Quality 0 y la armadura de piezas resta 1 Bulk.
+
+Se verificaron lectura, creación, actualización, persistencia tras recarga y deshacer en Supabase desde el sitio desplegado original. No se verificó la eliminación administrativa por falta de sesión admin. El registro técnico “Prueba de conexión” se conserva para revisión por la administradora. No se usaron claves privilegiadas.
+
+Validación local: 29 pruebas de dominio, catálogos, idiomas, dependencias, límites y equipo inicial; build Vite correcto. Persisten avisos de deprecaciones Sass de Bootstrap y tamaño del bloque JS. La revisión visual de la nueva versión está pendiente de una vista accesible: el navegador de esta sesión bloquea archivos locales y no alcanza el servidor local. Se entrega una vista HTML autónoma para revisión manual.
