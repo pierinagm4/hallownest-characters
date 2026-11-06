@@ -67,11 +67,14 @@ button,a,input,select,textarea{touch-action:manipulation}.ui-icon{width:19px;hei
 
 /* Soft white reading glow: hover, keyboard focus and intentional touch taps. */
 .guide-reading-panel{transition:border-color .22s ease,box-shadow .22s ease;--reading-glow-border:#f0f5ff8c;--reading-glow-shadow:0 0 0 1px #fff2,0 0 22px #e9f0ff1f,0 5px 22px #0002}
-[data-bs-theme="light"] .guide-reading-panel{--reading-glow-border:#b8bcc9;--reading-glow-shadow:0 0 0 1px #fff,0 0 24px #fff,0 5px 18px #3434491c}
-.guide-reading-panel:focus-visible,.guide-reading-panel:focus-within,.guide-reading-panel.is-reading-panel{border-color:var(--reading-glow-border);box-shadow:var(--reading-glow-shadow)}.guide-reading-panel:focus-visible{outline:2px solid var(--reading-glow-border);outline-offset:4px}
-@media(hover:hover) and (pointer:fine){.guide-reading-panel:hover{border-color:var(--reading-glow-border);box-shadow:var(--reading-glow-shadow)}}
+[data-bs-theme="light"] .guide-reading-panel{--reading-glow-border:#858b95;--reading-glow-shadow:0 0 0 1px #71778040,0 0 20px #71778030,0 5px 18px #3434491c}
+.guide-reading-panel:focus-visible,.guide-reading-panel:focus-within:not(:has(.guide-reading-panel:focus-within)):not(:has(.btn:focus)),.guide-reading-panel.is-reading-panel{border-color:var(--reading-glow-border);box-shadow:var(--reading-glow-shadow)}.guide-reading-panel:focus-visible{outline:2px solid var(--reading-glow-border);outline-offset:4px}
+@media(hover:hover) and (pointer:fine){.guide-reading-panel:hover:not(:has(.guide-reading-panel:hover)):not(:has(.btn:hover)){border-color:var(--reading-glow-border);box-shadow:var(--reading-glow-shadow)}}
 @media(prefers-reduced-motion:reduce){.guide-reading-panel{transition:none}}
 
 .brand-emblem{position:relative;border:0;border-radius:0;background:transparent}.brand-crown{position:absolute;inset:0;width:100%;height:100%;stroke:#7189a54d;stroke-width:1.15;stroke-linejoin:round;fill:#0b1019;pointer-events:none}.brand-crown path+path{fill:none}.brand-emblem img{position:relative;z-index:1;transform:translateY(5px)}
 
 .brand-crown{inset:-4px -5px;width:calc(100% + 10px);height:calc(100% + 8px)}
+
+/* Primary actions keep a quiet shadow; the reading glow belongs to panels. */
+.btn-primary:hover,.btn-primary:focus-visible{box-shadow:0 3px 10px #0002}
