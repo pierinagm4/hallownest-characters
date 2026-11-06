@@ -148,3 +148,9 @@ document.addEventListener('change',async e=>{const el=e.target;try{if(el.matches
 document.addEventListener('cancel',e=>{if(e.target.id==='hero-equipment-dialog'){heroEquipmentEditing=false;draft=null;}if(e.target.id==='hero-roll-dialog'){heroRollContext=null;heroPending=null;}},true);
 
 document.addEventListener('input',e=>{if(!e.target.matches('#wizard [name="name"]'))return;const view={...draft,name:e.target.value},options=document.querySelector('.name-suggestion-options');if(options&&options.dataset.nameGroups!==visibleNameGroups(view).join(','))options.outerHTML=renderNameOptions(view,t);for(const button of document.querySelectorAll('.name-suggestion')){const selected=button.dataset.suggestedName===e.target.value;button.classList.toggle('selected',selected);button.setAttribute('aria-pressed',String(selected));}});
+
+// Touch highlights are deliberate taps; scrolling does not select a reading panel.
+let guideTouch=null;
+document.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')guideTouch={id:e.pointerId,x:e.clientX,y:e.clientY,panel:e.target.closest('.guide-reading-panel')};},{passive:true});
+document.addEventListener('pointerup',e=>{const touch=guideTouch;guideTouch=null;if(!touch||touch.id!==e.pointerId||Math.hypot(e.clientX-touch.x,e.clientY-touch.y)>12)return;const panel=e.target.closest('.guide-reading-panel');if(panel!==touch.panel)return;for(const old of document.querySelectorAll('.guide-reading-panel.is-reading-panel'))old.classList.remove('is-reading-panel');panel?.classList.add('is-reading-panel');},{passive:true});
+document.addEventListener('pointercancel',()=>{guideTouch=null;},{passive:true});
