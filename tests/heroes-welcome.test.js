@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {newHero,chooseHeroRace,chooseHeroClass,heroCatalog,heroAbilityPassive} from '../src/heroes/engine.js';
+import {renderHeroesWizard,renderRaceSelector,renderHeroesSheet} from '../src/heroes/ui.js';
+import {translate} from '../src/i18n.js';
+const make=()=>({...chooseHeroClass(chooseHeroRace(newHero(),'los-mantis'),'guardian-del-sueno'),id:'saved'});
+test('the pre-creation welcome explains all seven topics before any identity fields',()=>{for(const lang of ['es','en']){const t=(k,p)=>translate(lang,k,p),html=renderHeroesWizard(newHero(),-1,t);assert.ok(html.includes('data-action="hero-welcome-start"'));assert.ok(!html.includes('name="creator"'));assert.ok(!html.includes('wizard-steps'));assert.equal((html.match(/<h2 /g)||[]).length,7);for(const stat of ['HP','FUE','DES','DEF','RA','FVO'])assert.ok(html.includes('<strong>'+stat+'</strong>'));assert.ok(!html.includes('undefined'));}});
+test('step one remains identity and lets players revisit the welcome',()=>{const html=renderHeroesWizard(newHero(),0,k=>translate('es',k));assert.ok(html.includes('name="creator"'));assert.ok(html.includes('hero-welcome-review'));assert.ok(!html.includes('hero-welcome-start'));});
+test('passive features exclude paid actions, limited uses and cooldowns',()=>{const mantis=heroCatalog.races.find(r=>r.id==='los-mantis');assert.equal(heroAbilityPassive(mantis.abilities.find(a=>a.id==='los-mantis-2')),true);assert.equal(heroAbilityPassive(mantis.abilities.find(a=>a.id==='los-mantis-1')),false);assert.equal(heroAbilityPassive(heroCatalog.classes[0].abilities[0]),false);assert.equal(heroAbilityPassive(heroCatalog.races.find(r=>r.id==='zanganos-de-la-colmena').abilities.find(a=>a.cooldown)),false);});
+test('passives have a textual badge and distinct styling in race creation and sheet',()=>{const c=make(),t=k=>translate('es',k);for(const html of [renderRaceSelector(c,t),renderHeroesSheet(c,t)]){assert.ok(html.includes('hero-passive-feature'));assert.ok(html.includes('hero-passive-badge">Pasiva'));}});

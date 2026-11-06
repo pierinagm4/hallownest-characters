@@ -96,3 +96,5 @@ export function heroAttackProfile(c,{weaponId=null,natural=false}={}){
  if(!weapon?.damage)throw Error('heroes_invalid_item');
  return {attribute:weapon.attackAttribute||'FUE',attack:'1d20+'+(weapon.attackAttribute||'FUE'),damage:weapon.damage,natural:false,melee:weapon.id!=='vara-arcana',sourcePages:[10,...(weapon.page?[weapon.page]:[])]};
 }
+
+export const heroAbilityPassive=ability=>Boolean(ability&&!ability.level&&!heroAbilityTracked(ability)&&!ability.cost);

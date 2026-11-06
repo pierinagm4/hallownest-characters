@@ -61,3 +61,5 @@ Auditoría de ataques: Brazos Cortantes identificado como ataque natural con Fue
 Diseño de hoja: columnas independientes para evitar el hueco bajo estadísticas; equipo inmediatamente después en escritorio, orden de lectura adaptado a móvil. Campos de HP y Alma con ancho completo, etiqueta asociada y mensaje de guardado debajo. 93 pruebas pasan y compilación correcta.
 
 Permisos actualizados: cualquiera puede eliminar desde Home y desde ambos sistemas, con nombre exacto y versión revisada; soporte local y remoto. Aplicar supabase/public-deletion.sql en el proyecto real: el conector rechaza el acceso. 96 pruebas pasan; compilación correcta. La publicación por consola sigue bloqueada por getaddrinfo() thread failed to start.
+
+Bienvenida de Héroes antes del paso 1: siete temas para novatos, atributos y recursos, raza/clase, habilidades, equipo y acuerdos con el GM, bilingüe. Enlace de consulta desde identidad. Pasivas con etiqueta y tratamiento morado en selección racial y hoja, con colores específicos claro/oscuro. 100 pruebas pasan y compilación correcta.
