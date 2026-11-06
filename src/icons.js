@@ -1,3 +1,31 @@
-// Small inline icons; visible text remains the accessible control name.
-const paths={home:'M3 10 12 3l9 7M5 9v12h5v-7h4v7h5V9',create:'M12 5v14M5 12h14',edit:'m4 16-1 5 5-1L20 8l-4-4L4 16M14 6l4 4',duplicate:'M9 9h12v12H9zM15 9V3H3v12h6',undo:'M9 4 4 9l5 5M4 9h10a7 7 0 0 1 0 14',open:'M9 3H3v18h18v-6M13 3h8v8M21 3 10 14'};
-export function icon(name){return paths[name]?`<svg aria-hidden="true" focusable="false" class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[name]}"/></svg>`:'';}
+// Consistent decorative icons. Visible labels always carry the action's meaning.
+const paths={
+download:'M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4',
+home:'M3 10 12 3l9 7M5 9v12h5v-7h4v7h5V9',
+create:'M12 5v14M5 12h14',
+edit:'m15 5 4 4M4 16l-1 5 5-1L20 8a2.8 2.8 0 0 0-4-4Z',
+duplicate:'M9 9h12v12H9zM15 9V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h4',
+undo:'m8 4-5 5 5 5M3 9h11a7 7 0 0 1 0 14',
+open:'M3 5c4-1 6-1 9 1 3-2 5-2 9-1v15c-4-1-6-1-9 1-3-2-5-2-9-1ZM12 6v15',
+back:'m12 5-7 7 7 7M5 12h15',
+refresh:'M20 7v5h-5M4 17v-5h5M5 7a8 8 0 0 1 13-2l2 3M4 16l2 3a8 8 0 0 0 13-2',
+help:'M9.5 9a2.5 2.5 0 0 1 5 .5c0 2-2.5 2-2.5 4M12 17h.01M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0',
+admin:'m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6ZM8 12l3 3 5-6',
+top:'m6 14 6-6 6 6',
+theme:'M20.5 13A9 9 0 0 1 11 3.5 9 9 0 1 0 20.5 13Z',
+sun:'M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5 19 19M5 19l1.5-1.5M17.5 6.5 19 5',
+language:'M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M3 12h18M12 3a18 18 0 0 1 0 18 18 18 0 0 1 0-18',
+menu:'M4 6h16M4 12h16M4 18h16',
+startTurn:'m13 2-9 12h7l-1 8L20 9h-7Z',
+meleeHit:'m4 3 12 12M3 8l5-5M13 18l5-5M15 16l6 6M18 15l4 4',
+reroll:'M20 7v5h-5M4 17v-5h5M5 7a8 8 0 0 1 13-2l2 3M4 16l2 3a8 8 0 0 0 13-2',
+dice:'M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4ZM8 8h.01M16 8h.01M12 12h.01M8 16h.01M16 16h.01',
+confirm:'m5 12 4 4L19 6',
+cancelRoll:'m6 6 12 12M6 18 18 6',
+delete:'M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7M14 10v7',
+resumeDraft:'m9 5 11 7-11 7Z',
+heart:'M20 5c-3-3-6-1-8 1-2-2-5-4-8-1-5 5 8 15 8 15S25 10 20 5Z',
+soul:'M12 3C10 7 5 10 5 15a7 7 0 0 0 14 0c0-5-5-8-7-12Z',
+save:'M4 3h13l4 4v14H3V3ZM7 3v6h10V3M7 21v-8h10v8'
+};
+export function icon(name){name=name==='leaveDraft'?'save':name==='backToLibrary'?'back':name;return paths[name]?`<svg aria-hidden="true" focusable="false" class="ui-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[name]}"/></svg>`:'';}

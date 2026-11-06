@@ -7,4 +7,4 @@ export function validate(c) {
 export function duplicate(c,name,creator,full){const d=structuredClone(c);delete d.id;delete d.version;d.name=name;d.creator=creator;d.source_id=c.id;d.history=[];if(!full){d.notes='';for(const r of Object.values(d.resources))r.current=r.max;}validate(d);return d;}
 export function rollDice(count,random=()=>crypto.getRandomValues(new Uint32Array(1))[0]/4294967296){if(!Number.isInteger(count)||count<1||count>40)throw Error('1–40 dice');return Array.from({length:count},()=>Math.floor(random()*6)+1);}
 export const successes = dice => dice.filter(d=>d>=5).length;
-export function record(before,after,label){after.history=[{label,at:new Date().toISOString(),before:{...structuredClone(before),history:[]}},...before.history].slice(0,30);return after;}
+export function record(before,after,label){after.history=[{label,at:new Date().toISOString(),before:{...structuredClone(before),history:[]}},...before.history].slice(0,30);while(after.history.length>1&&new TextEncoder().encode(JSON.stringify(after)).length>400000)after.history.pop();return after;}
