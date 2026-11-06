@@ -1,0 +1,108 @@
+[
+  {
+    "id": "pdf-template-9",
+    "src": "/assets/rules/templates-p11-xref9.png",
+    "pdf": "The Unofficial Hollow Knight RPG.pdf",
+    "pdfPage": 11,
+    "printedPage": 10,
+    "xref": 9,
+    "sha256": "7b094c546d1168a797a8693f27fc9585d258782a649fa33b13574e03f782d815",
+    "rights": "Source artwork; verify attribution and redistribution terms before public release."
+  },
+  {
+    "id": "pdf-template-268",
+    "src": "/assets/rules/templates-p11-xref268.png",
+    "pdf": "The Unofficial Hollow Knight RPG.pdf",
+    "pdfPage": 11,
+    "printedPage": 10,
+    "xref": 268,
+    "sha256": "19643d64be156b962945315134b41b4985399a4a4bdf5e4d2d877b8fa477ba98",
+    "rights": "Source artwork; verify attribution and redistribution terms before public release."
+  },
+  {
+    "id": "pdf-template-269",
+    "src": "/assets/rules/templates-p11-xref269.png",
+    "pdf": "The Unofficial Hollow Knight RPG.pdf",
+    "pdfPage": 11,
+    "printedPage": 10,
+    "xref": 269,
+    "sha256": "cf760bafa82cde795d40352e7f294350cdde17c3397d294c1fd8de1f6795e39f",
+    "rights": "Source artwork; verify attribution and redistribution terms before public release."
+  },
+  {
+    "id": "pdf-template-273",
+    "src": "/assets/rules/templates-p11-xref273.png",
+    "pdf": "The Unofficial Hollow Knight RPG.pdf",
+    "pdfPage": 11,
+    "printedPage": 10,
+    "xref": 273,
+    "sha256": "f6120938770838542cc6ae0caf8de2787398138164891765b53901fce5f23d82",
+    "rights": "Source artwork; verify attribution and redistribution terms before public release."
+  },
+  {
+    "id": "pdf-template-275",
+    "src": "/assets/rules/templates-p11-xref275.png",
+    "pdf": "The Unofficial Hollow Knight RPG.pdf",
+    "pdfPage": 11,
+    "printedPage": 10,
+    "xref": 275,
+    "sha256": "c48cb40bb10c6e3bd3fc19d629ccd6a88a1ed1742f602fc857d6c8f27321e394",
+    "rights": "Source artwork; verify attribution and redistribution terms before public release."
+  },
+  {
+    "id": "pdf-template-277",
+    "src": "/assets/rules/templates-p11-xref277.png",
+    "pdf": "The Unofficial Hollow Knight RPG.pdf",
+    "pdfPage": 11,
+    "printedPage": 10,
+    "xref": 277,
+    "sha256": "2ea23bbacf160871349285cecdaa4a2c7f5163475a54342e65879ac8977d5f9b",
+    "rights": "Source artwork; verify attribution and redistribution terms before public release."
+  },
+  {
+    "id": "pdf-template-279",
+    "src": "/assets/rules/templates-p11-xref279.png",
+    "pdf": "The Unofficial Hollow Knight RPG.pdf",
+    "pdfPage": 11,
+    "printedPage": 10,
+    "xref": 279,
+    "sha256": "768fc971da2974b99621b98e747e30e6a9ffe575026d1706a05d12f18d1fe839",
+    "rights": "Source artwork; verify attribution and redistribution terms before public release."
+  },
+  {
+    "id": "pdf-template-281",
+    "src": "/assets/rules/templates-p11-xref281.png",
+    "pdf": "The Unofficial Hollow Knight RPG.pdf",
+    "pdfPage": 11,
+    "printedPage": 10,
+    "xref": 281,
+    "sha256": "b833c66f11cbaed7eec4da3438233e38d8cb29196c307b279d10bdc7cfcd8211",
+    "rights": "Source artwork; verify attribution and redistribution terms before public release."
+  },
+  {
+    "id": "pdf-template-283",
+    "src": "/assets/rules/templates-p11-xref283.png",
+    "pdf": "The Unofficial Hollow Knight RPG.pdf",
+    "pdfPage": 11,
+    "printedPage": 10,
+    "xref": 283,
+    "sha256": "0e75b20b88698de363ea17fbf6e7569fb897c681891189c7200b733ce305d6a0",
+    "rights": "Source artwork; verify attribution and redistribution terms before public release."
+  },
+  {
+    "id": "templates-small",
+    "src": "/assets/rules/templates-small.png",
+    "pdf": "The Unofficial Hollow Knight RPG.pdf",
+    "pdfPage": 11,
+    "printedPage": 10,
+    "crop": [
+      215,
+      90,
+      550,
+      320
+    ],
+    "scale": 2,
+    "attribution": "HKRPG Team / original credited artists; Hollow Knight © Team Cherry",
+    "usage": "Noncommercial fan project; source credits p2"
+  }
+]
