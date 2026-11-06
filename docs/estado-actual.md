@@ -65,3 +65,5 @@ Permisos actualizados: cualquiera puede eliminar desde Home y desde ambos sistem
 Bienvenida de Héroes antes del paso 1: siete temas para novatos, atributos y recursos, raza/clase, habilidades, equipo y acuerdos con el GM, bilingüe. Enlace de consulta desde identidad. Pasivas con etiqueta y tratamiento morado en selección racial y hoja, con colores específicos claro/oscuro. 100 pruebas pasan y compilación correcta.
 
 Sugerencias de nombres compartidas por ambos creadores: género opcional, diez nombres por lista en orden alfabético, selección mediante botones y nombre libre. El cambio de género no sustituye un nombre existente. Campo persistido en borradores y ediciones. 103 pruebas pasan y compilación correcta.
+
+Selección de género actualizada: obligatoria en identidad de ambos creadores, mediante dos tarjetas de radio sin opción preseleccionada. Foco visible, selección marcada, animación discreta de sugerencias y respeto a movimiento reducido. Se conserva el nombre al cambiar de género. 105 pruebas pasan y compilación correcta.

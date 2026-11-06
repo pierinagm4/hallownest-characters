@@ -738,11 +738,14 @@
   "heroes_welcome_start": "Entendido · empezar paso 1",
   "heroes_welcome_review": "Volver a la guía antes de empezar",
   "heroes_passive": "Pasiva",
-  "character_gender": "Género del personaje (opcional)",
+  "character_gender": "Género del personaje",
   "gender_not_selected": "Sin elegir",
   "gender_male": "Hombre",
   "gender_female": "Mujer",
-  "name_suggestions_help": "Elige un género para ver nombres sugeridos en orden alfabético. Pulsa uno para usarlo o escribe tu propio nombre; cambiar el género no reemplaza el nombre que ya escribiste.",
+  "name_suggestions_help": "Elige una opción para continuar y descubrir nombres en orden alfabético. Puedes usar una sugerencia o escribir tu propio nombre. Cambiar el género conserva el nombre que ya escribiste.",
   "suggested_names": "Nombres sugeridos",
-  "invalid_name_suggestion": "Selecciona una sugerencia de la lista actual."
+  "invalid_name_suggestion": "Selecciona una sugerencia de la lista actual.",
+  "required_choice": "Obligatorio",
+  "gender_choice_hint": "Descubre sus nombres",
+  "character_gender_required": "Elige el género de tu personaje para continuar."
 }
