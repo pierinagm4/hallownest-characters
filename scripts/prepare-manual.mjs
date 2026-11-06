@@ -1,0 +1,10 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+import {fileURLToPath} from 'node:url';
+const root=new URL('../',import.meta.url);
+const manifest=JSON.parse(await readFile(new URL('manual-source/manifest.json',root),'utf8'));
+const chunks=await Promise.all(manifest.parts.map(name=>readFile(new URL('manual-source/'+name,root))));
+const pdf=Buffer.concat(chunks);
+if(createHash('sha256').update(pdf).digest('hex')!==manifest.sha256)throw new Error('Manual checksum mismatch');
+const target=new URL('public/manual/',root);await mkdir(target,{recursive:true});await writeFile(new URL(manifest.output,target),pdf);
+console.log('Prepared rulebook PDF ('+(pdf.length/1000000).toFixed(1)+' MB)');
