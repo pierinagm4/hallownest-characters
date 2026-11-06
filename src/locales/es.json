@@ -748,5 +748,12 @@
   "required_choice": "Obligatorio",
   "gender_choice_hint": "Descubre sus nombres",
   "character_gender_required": "Elige el género de tu personaje para continuar.",
-  "heroes_level_cap_guide": "Tu personaje comienza en nivel 1 y puede llegar hasta nivel 5. Al subir de nivel desbloqueas nuevas habilidades de tu clase. El número de una habilidad indica cuándo la aprendes: no necesitas subir cada habilidad por separado. Tus atributos, como Fuerza o Defensa, pueden superar 5."
+  "heroes_level_cap_guide": "Tu personaje comienza en nivel 1 y puede llegar hasta nivel 5. Al subir de nivel desbloqueas nuevas habilidades de tu clase. El número de una habilidad indica cuándo la aprendes: no necesitas subir cada habilidad por separado. Tus atributos, como Fuerza o Defensa, pueden superar 5.",
+  "open_race_image": "Ampliar imagen de {race}",
+  "image_zoom_controls": "Controles de ampliación de imagen",
+  "image_zoom_in": "Acercar imagen",
+  "image_zoom_out": "Alejar imagen",
+  "image_zoom_reset": "Restablecer",
+  "image_zoom_area": "Imagen ampliable; desplázate para explorar los detalles",
+  "image_zoom_help": "Usa + y − para ampliar. En pantalla táctil puedes pellizcar y deslizar; con mouse, haz doble clic para acercar o restablecer. Escape cierra la imagen."
 }

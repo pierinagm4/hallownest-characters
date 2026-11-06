@@ -1,3 +1,4 @@
+import {openImageViewer} from './image-viewer.js';
 import {renderNameSuggestions,renderNameOptions,visibleNameGroups,applySuggestedName,requireCharacterGender} from './name-suggestions.js';
 import {renderHeroCreationSummary} from './heroes/creation-summary.js';
 import {renderOriginPicker,originDisplay} from './origins.js';
@@ -112,6 +113,7 @@ function refreshHeroDraft(){syncHero(draft,{reset:!draft.id});heroPreviewChanges
 function showHeroEquipmentEditor(){let dialog=document.querySelector('#hero-equipment-dialog');const scroll=dialog?.scrollTop||0,wasOpen=Boolean(dialog?.open),open=new Set([...dialog?.querySelectorAll('details[open]')||[]].map(el=>el.querySelector('summary')?.textContent));if(!dialog){dialog=document.createElement('dialog');dialog.id='hero-equipment-dialog';dialog.className='sheet-equipment-dialog';app.append(dialog);}dialog.innerHTML=`<div class="roll-dialog-header"><h2>${t('manage_equipment')}</h2><button class="utility-button" data-action="hero-equipment-cancel" aria-label="${t('cancel')}">${icon('cancelRoll')}</button></div><div class="hero-editor-stat-preview">${renderHeroCreationSummary(draft,t,heroPreviewChanges)}</div>${renderHeroesEquipment(draft,t)}<div class="equipment-editor-actions"><button class="btn btn-outline-primary" data-action="hero-equipment-cancel">${t('cancel')}</button><button class="btn btn-primary" data-action="hero-equipment-save">${icon('save')}${t('save_equipment')}</button></div>`;if(wasOpen)for(const el of dialog.querySelectorAll('details'))el.open=open.has(el.querySelector('summary')?.textContent);else dialog.showModal();dialog.scrollTop=scroll;heroPreviewStats=heroStats(draft);}
 function showHeroRoll(){document.querySelector('#hero-roll-dialog')?.remove();app.insertAdjacentHTML('beforeend',renderHeroRollDialog(heroRollContext,heroPending,current,t));document.querySelector('#hero-roll-dialog').showModal();}
 async function handleHeroAction(action,el){
+ if(action==='hero-race-image'){const race=heroEntry('races',current.heroes.raceId);openImageViewer(race,heroName(race,t),t,el);return;}
  if(action==='hero-welcome-start'){step=0;wizard();return;}if(action==='hero-welcome-review'){rememberDraft();step=-1;wizard();return;}
  if(action==='hero-choose-races'){rememberDraft();draft=chooseHeroRace(draft,el.dataset.id);refreshHeroDraft();}
  if(action==='hero-choose-classes'){rememberDraft();draft=chooseHeroClass(draft,el.dataset.id);refreshHeroDraft();}

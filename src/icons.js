@@ -1,5 +1,7 @@
 // Consistent decorative icons. Visible labels always carry the action's meaning.
 const paths={
+zoomIn:'M21 21l-5-5M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0M6 10h8M10 6v8',
+zoomOut:'M21 21l-5-5M18 10a8 8 0 1 1-16 0 8 8 0 0 1 16 0M6 10h8',
 download:'M12 3v12m-5-5 5 5 5-5M4 17v4h16v-4',
 home:'M3 10 12 3l9 7M5 9v12h5v-7h4v7h5V9',
 create:'M12 5v14M5 12h14',
