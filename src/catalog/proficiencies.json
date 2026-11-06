@@ -1,0 +1,149 @@
+[
+  {
+    "id": "soldier",
+    "name": "Soldier",
+    "skills": [
+      "Equipment Maintenance",
+      "Athletics",
+      "Tactics",
+      "Lore (War)"
+    ],
+    "page": 45,
+    "pdfPage": 46,
+    "nameEs": "Soldado",
+    "textEs": "",
+    "categoryEs": "",
+    "skillsEs": [
+      "Mantenimiento de equipo",
+      "Atletismo",
+      "Tácticas",
+      "Conocimientos bélicos"
+    ]
+  },
+  {
+    "id": "priest",
+    "name": "Priest",
+    "skills": [
+      "Medicine",
+      "Persuasion",
+      "Ritualcraft",
+      "Lore (Theology)"
+    ],
+    "page": 45,
+    "pdfPage": 46,
+    "nameEs": "Sacerdote",
+    "textEs": "",
+    "categoryEs": "",
+    "skillsEs": [
+      "Medicina",
+      "Persuasión",
+      "Rituales",
+      "Conocimientos teológicos"
+    ]
+  },
+  {
+    "id": "noble",
+    "name": "Noble",
+    "skills": [
+      "Etiquette",
+      "Deception",
+      "Kenning",
+      "Lore (Politics)"
+    ],
+    "page": 45,
+    "pdfPage": 46,
+    "nameEs": "Nobleza",
+    "textEs": "",
+    "categoryEs": "",
+    "skillsEs": [
+      "Etiqueta",
+      "Engaño",
+      "Kenning",
+      "Conocimientos (Política)"
+    ]
+  },
+  {
+    "id": "farmer",
+    "name": "Farmer",
+    "skills": [
+      "Endurance",
+      "Equipment Maintenance",
+      "Barter",
+      "Lore (Local)"
+    ],
+    "page": 45,
+    "pdfPage": 46,
+    "nameEs": "Agricultor",
+    "textEs": "",
+    "categoryEs": "",
+    "skillsEs": [
+      "Resistencia",
+      "Mantenimiento de equipo",
+      "Truco",
+      "Conocimiento (Local)"
+    ]
+  },
+  {
+    "id": "hunter",
+    "name": "Hunter",
+    "skills": [
+      "Survival",
+      "Perception",
+      "Stealth",
+      "Lore (Nature)"
+    ],
+    "page": 45,
+    "pdfPage": 46,
+    "nameEs": "Cazador",
+    "textEs": "",
+    "categoryEs": "",
+    "skillsEs": [
+      "Supervivencia",
+      "Percepción",
+      "Sigilo",
+      "Conocimiento (Naturaleza)"
+    ]
+  },
+  {
+    "id": "stage-magician",
+    "name": "Stage Magician",
+    "skills": [
+      "Perform (Tricks)",
+      "Perception",
+      "Deception",
+      "Lore (Magic)"
+    ],
+    "page": 45,
+    "pdfPage": 46,
+    "nameEs": "Mago de escenario",
+    "textEs": "",
+    "categoryEs": "",
+    "skillsEs": [
+      "Actuar (Trucos)",
+      "Percepción",
+      "Engaño",
+      "Conocimiento (Magia)"
+    ]
+  },
+  {
+    "id": "bandit",
+    "name": "Bandit",
+    "skills": [
+      "Survival",
+      "Stealth",
+      "Bullying",
+      "Lore (Crime)"
+    ],
+    "page": 45,
+    "pdfPage": 46,
+    "nameEs": "Bandido",
+    "textEs": "",
+    "categoryEs": "",
+    "skillsEs": [
+      "Supervivencia",
+      "Sigilo",
+      "Acoso",
+      "Conocimiento (Crimen)"
+    ]
+  }
+]
