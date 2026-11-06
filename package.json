@@ -17,6 +17,7 @@
   "dependencies": {
     "@supabase/supabase-js": "2.119.0",
     "bootstrap": "5.3.8",
+    "cannon-es": "0.20.0",
     "three": "0.187.0"
   },
   "devDependencies": {
