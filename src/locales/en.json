@@ -748,5 +748,5 @@
   "required_choice": "Required",
   "gender_choice_hint": "Explore suggested names",
   "character_gender_required": "Choose your character’s gender to continue.",
-  "heroes_level_cap_guide": "On this platform, characters progress from level 1 to 5. The rulebook provides class abilities for those five levels (pp.37–43): they unlock at the listed level, rather than each ability having a rank that rises to 5. This does not cap attributes at 5. The PDF does not explicitly declare an absolute maximum; the platform uses 5 as the limit of its documented progression."
+  "heroes_level_cap_guide": "Your character starts at level 1 and can reach level 5. As you level up, you unlock new class abilities. An ability’s level tells you when you learn it: you do not level up each ability separately. Attributes such as Strength or Defense can be higher than 5."
 }

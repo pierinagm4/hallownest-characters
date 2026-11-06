@@ -748,5 +748,5 @@
   "required_choice": "Obligatorio",
   "gender_choice_hint": "Descubre sus nombres",
   "character_gender_required": "Elige el género de tu personaje para continuar.",
-  "heroes_level_cap_guide": "En esta plataforma el personaje progresa del nivel 1 al 5. El manual presenta habilidades de clase para esos cinco niveles (p.37–43): se desbloquean al alcanzar el nivel indicado, no tienen todas un rango que suba hasta 5. Esto no limita los atributos a un valor de 5. El PDF no declara expresamente un máximo absoluto; la plataforma usa 5 como límite de la progresión desarrollada."
+  "heroes_level_cap_guide": "Tu personaje comienza en nivel 1 y puede llegar hasta nivel 5. Al subir de nivel desbloqueas nuevas habilidades de tu clase. El número de una habilidad indica cuándo la aprendes: no necesitas subir cada habilidad por separado. Tus atributos, como Fuerza o Defensa, pueden superar 5."
 }
