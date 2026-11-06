@@ -755,5 +755,9 @@
   "image_zoom_out": "Alejar imagen",
   "image_zoom_reset": "Restablecer",
   "image_zoom_area": "Imagen ampliable; desplázate para explorar los detalles",
-  "image_zoom_help": "Usa + y − para ampliar. En pantalla táctil puedes pellizcar y deslizar; con mouse, haz doble clic para acercar o restablecer. Escape cierra la imagen."
+  "image_zoom_help": "Usa + y − para ampliar. En pantalla táctil puedes pellizcar y deslizar; con mouse, haz doble clic para acercar o restablecer. Escape cierra la imagen.",
+  "dice_effect_animation": "Dados 3D",
+  "dice_effect_sound": "Sonido de dados",
+  "dice_rolling_title": "Lanzando dados…",
+  "dice_skip_animation": "Omitir animación"
 }

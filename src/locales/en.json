@@ -755,5 +755,9 @@
   "image_zoom_out": "Zoom out",
   "image_zoom_reset": "Reset",
   "image_zoom_area": "Zoomable image; scroll to explore details",
-  "image_zoom_help": "Use + and − to zoom. On touchscreens, pinch and swipe; with a mouse, double-click to zoom in or reset. Escape closes the image."
+  "image_zoom_help": "Use + and − to zoom. On touchscreens, pinch and swipe; with a mouse, double-click to zoom in or reset. Escape closes the image.",
+  "dice_effect_animation": "3D dice",
+  "dice_effect_sound": "Dice sound",
+  "dice_rolling_title": "Rolling dice…",
+  "dice_skip_animation": "Skip animation"
 }
