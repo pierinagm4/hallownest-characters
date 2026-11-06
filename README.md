@@ -26,12 +26,14 @@ El lockfile fija dependencias. Bootstrap 5 produce advertencias de deprecación 
 1. Crear un proyecto de desarrollo independiente. Ejecutar `supabase/schema.sql` una vez en su SQL Editor. El script es de instalación, no una migración ya aplicada.
 2. Copiar `.env.example` a `.env.local`. Completar URL y **publishable key** del proyecto. Reiniciar Vite. Las variables `VITE_` son públicas por diseño; jamás incluir secret/service_role.
 3. Desactivar registro público en Supabase Auth. Crear la cuenta de administradora desde Dashboard. Asignar `app_metadata.role = admin` mediante administración confiable de Auth; nunca `user_metadata`. Refrescar sesión después de cambiar rol. No hay registro de jugadores ni anonymous sign-in.
-4. Probar en proyecto de desarrollo: anon puede seleccionar/crear/editar, no borrar; autenticado sin rol no puede borrar; admin puede borrar. Revisar policies y advisors. No se dispone de credenciales en esta entrega: **SQL/RLS y login remoto no ejecutados ni verificados**.
+4. Probar en proyecto de desarrollo: anon puede seleccionar/crear/editar, no borrar; autenticado sin rol no puede borrar; admin puede borrar. Revisar policies y advisors. En el sitio remoto se verificaron lectura, creación, edición, recarga y deshacer. La eliminación admin y los escenarios de roles siguen pendientes de prueba.
 5. El acceso Admin de la interfaz usa email/contraseña; la decisión de borrar se valida por RLS en Postgres con el JWT, sin claves privilegiadas en navegador.
 
 ## Netlify
 
-Importar el repositorio con esta carpeta como base. `netlify.toml` declara `npm run build`, `dist` y Node 22.23.1. Añadir las dos variables públicas en Netlify antes del build. No se ha publicado ni conectado un proyecto remoto. Configurar URL del sitio y redirects autorizados en Supabase Auth si se añaden flujos de recuperación.
+Importar el repositorio con esta carpeta como base. `netlify.toml` declara `npm run build`, `dist` y Node 22.23.1. Añadir las dos variables públicas en Netlify antes del build. El repositorio GitHub y el sitio Netlify ya están conectados. Configurar URL del sitio y redirects autorizados en Supabase Auth si se añaden flujos de recuperación.
+
+El PDF original se prepara automáticamente antes del build y del servidor de desarrollo; sus fragmentos en `manual-source` deben estar presentes.
 
 ## Documentación
 
@@ -45,6 +47,6 @@ Importar el repositorio con esta carpeta como base. `netlify.toml` declara `npm 
 
 ## Estado
 
-Crear en cinco pasos, listar, editar, duplicar base/completo, ajustar recursos, tirar d6, seleccionar rerolls conservando el mejor, confirmar gasto y deshacer. Plantillas iniciales verificadas. El resto del catálogo es registro manual provisional, **no un creador con validación completa de reglas**. Historial máximo de 30 acciones; no constituye una auditoría inmutable.
+Crear en cinco pasos, listar, editar, duplicar base/completo, ajustar recursos, tirar d6, seleccionar rerolls conservando el mejor, confirmar gasto y deshacer. Plantillas iniciales verificadas. Los catálogos ES/EN incluyen elecciones guiadas y dependientes, límites de rasgos/Hunger, rangos, inventario, equipo inicial y Geo. Los efectos condicionales de combate aún requieren ajustes manuales. Consulta [el estado detallado](docs/estado-actual.md). Historial máximo de 30 acciones; no constituye una auditoría inmutable.
 
 Proyecto fan no oficial, sin afiliación con Team Cherry. El reglamento aportado v1.0.15 permite distribución gratuita y prohíbe distribución comercial (créditos, p2). Mantener atribución del proyecto original y Team Cherry.
