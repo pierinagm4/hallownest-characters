@@ -1,0 +1,10 @@
+export const blank = (name, creator) => ({name,creator,build:{template:'',traits:'',subtraits:'',paths:'',proficiencies:'',charms:'',inventory:'',weapons:'',armor:'',techniques:'',description:'',milestones:''},resources:{Heart:{current:0,max:0},Soul:{current:0,max:0},Stamina:{current:0,max:0}},notes:'',history:[]});
+export function validate(c) {
+  if (!c.name?.trim() || !c.creator?.trim()) throw Error('Name and creator required');
+  if(c.name.length>100 || c.creator.length>100) throw Error('Maximum 100 characters');
+  for(const r of Object.values(c.resources)) if(!Number.isInteger(r.current)||!Number.isInteger(r.max)||r.max<0||r.current<0||r.current>r.max) throw Error('Invalid resource');
+}
+export function duplicate(c,name,creator,full){const d=structuredClone(c);delete d.id;delete d.version;d.name=name;d.creator=creator;d.source_id=c.id;d.history=[];if(!full){d.notes='';for(const r of Object.values(d.resources))r.current=r.max;}validate(d);return d;}
+export function rollDice(count,random=()=>crypto.getRandomValues(new Uint32Array(1))[0]/4294967296){if(!Number.isInteger(count)||count<1||count>40)throw Error('1–40 dice');return Array.from({length:count},()=>Math.floor(random()*6)+1);}
+export const successes = dice => dice.filter(d=>d>=5).length;
+export function record(before,after,label){after.history=[{label,at:new Date().toISOString(),before:{...structuredClone(before),history:[]}},...before.history].slice(0,30);return after;}
