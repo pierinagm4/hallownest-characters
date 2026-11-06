@@ -759,5 +759,7 @@
   "dice_effect_animation": "3D dice",
   "dice_effect_sound": "Dice sound",
   "dice_rolling_title": "Rolling dice…",
-  "dice_skip_animation": "Skip animation"
+  "dice_skip_animation": "Skip animation",
+  "dice_result_ready": "Roll ready",
+  "dice_show_result": "Continue"
 }

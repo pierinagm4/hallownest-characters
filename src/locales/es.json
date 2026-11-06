@@ -759,5 +759,7 @@
   "dice_effect_animation": "Dados 3D",
   "dice_effect_sound": "Sonido de dados",
   "dice_rolling_title": "Lanzando dados…",
-  "dice_skip_animation": "Omitir animación"
+  "dice_skip_animation": "Omitir animación",
+  "dice_result_ready": "Tirada lista",
+  "dice_show_result": "Continuar"
 }
