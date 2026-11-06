@@ -67,3 +67,5 @@ Bienvenida de Héroes antes del paso 1: siete temas para novatos, atributos y re
 Sugerencias de nombres compartidas por ambos creadores: género opcional, diez nombres por lista en orden alfabético, selección mediante botones y nombre libre. El cambio de género no sustituye un nombre existente. Campo persistido en borradores y ediciones. 103 pruebas pasan y compilación correcta.
 
 Selección de género actualizada: obligatoria en identidad de ambos creadores, mediante dos tarjetas de radio sin opción preseleccionada. Foco visible, selección marcada, animación discreta de sugerencias y respeto a movimiento reducido. Se conserva el nombre al cambiar de género. 105 pruebas pasan y compilación correcta.
+
+Selector de género compacto junto al nombre en escritorio; apilado en móvil. Mientras el nombre esté vacío se muestran ambas listas alfabéticas, incluso si el género ya está elegido. Elegir un nombre no infiere el género; sigue siendo obligatorio. Producción: https://hallownest-characters.netlify.app/ . 106 pruebas pasan y compilación correcta.

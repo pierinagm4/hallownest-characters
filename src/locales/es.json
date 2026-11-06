@@ -742,7 +742,7 @@
   "gender_not_selected": "Sin elegir",
   "gender_male": "Hombre",
   "gender_female": "Mujer",
-  "name_suggestions_help": "Elige una opción para continuar y descubrir nombres en orden alfabético. Puedes usar una sugerencia o escribir tu propio nombre. Cambiar el género conserva el nombre que ya escribiste.",
+  "name_suggestions_help": "Mientras el nombre esté vacío, verás sugerencias de ambos géneros en orden alfabético. Puedes elegir una o escribir tu propio nombre. Elegir género es obligatorio y no cambia el nombre escrito.",
   "suggested_names": "Nombres sugeridos",
   "invalid_name_suggestion": "Selecciona una sugerencia de la lista actual.",
   "required_choice": "Obligatorio",

@@ -742,7 +742,7 @@
   "gender_not_selected": "Not selected",
   "gender_male": "Male",
   "gender_female": "Female",
-  "name_suggestions_help": "Choose an option to continue and discover names in alphabetical order. Use a suggestion or type your own name. Changing gender preserves the name you have entered.",
+  "name_suggestions_help": "While the name is empty, suggestions for both genders appear in alphabetical order. Choose one or type your own name. Gender is required and changing it preserves your name.",
   "suggested_names": "Suggested names",
   "invalid_name_suggestion": "Choose a suggestion from the current list.",
   "required_choice": "Required",
