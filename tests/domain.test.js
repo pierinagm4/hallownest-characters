@@ -1,0 +1,6 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {blank,duplicate,rollDice,successes,validate,record} from '../src/domain.js';
+test('base/full copies isolate state and never copy histories',()=>{const c=blank('Bug','Pieri');c.id='original';c.resources.Heart={current:2,max:6};c.notes='note';c.history=[{label:'x'}];const base=duplicate(c,'Copy','Alex',false);assert.equal(base.resources.Heart.current,6);assert.equal(base.notes,'');assert.equal(base.source_id,'original');assert.equal(base.id,undefined);assert.deepEqual(base.history,[]);base.resources.Heart.current=1;assert.equal(c.resources.Heart.current,2);const full=duplicate(c,'Full','Alex',true);assert.equal(full.notes,'note');assert.equal(full.resources.Heart.current,2);});
+test('dice boundaries and success threshold',()=>{assert.deepEqual(rollDice(2,()=>0),[1,1]);assert.deepEqual(rollDice(2,()=>0.999),[6,6]);assert.equal(successes([1,2,3,4,5,6]),2);assert.throws(()=>rollDice(41));});
+test('validation and reversible snapshots',()=>{const c=blank('Bug','Pieri');validate(c);assert.throws(()=>validate({...c,creator:' '}));const next=structuredClone(c);next.notes='change';const out=record(c,next,'edit');assert.equal(out.history[0].before.notes,'');assert.equal(c.history.length,0);});
