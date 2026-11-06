@@ -7,3 +7,14 @@
 Para futuros assets: extraer imagen incrustada y máscara alpha cuando exista; o renderizar/cortar el área exacta para preservar composición. Verificar PNG visualmente, guardar procedencia y texto alternativo por clave i18n. No convertir imágenes de fichas completas en fondos de formularios: los campos web deben seguir accesibles y adaptables. No se distribuyen aquí los PDF completos.
 
 Extracción reproducible opcional: instalar `scripts/requirements-assets.txt` en un entorno virtual de Python y ejecutar `python scripts/extract-template-art.py "ruta/al/reglamento.pdf"`. El frontend no requiere Python. Menú y footer usan iconos SVG locales decorativos junto a texto; los controles táctiles miden al menos 44px de alto y las columnas se apilan con los breakpoints de Bootstrap.
+
+
+## Ilustraciones de las razas de Héroes
+
+Las nueve imágenes del selector de raza se extraen directamente de los objetos de imagen de las páginas 27–35 del PDF original, conservando su máscara de transparencia. Están en `public/assets/heroes/races/`; `public/assets/heroes/manifest.json` registra página, xref, máscara, dimensiones y SHA256. No son imágenes generadas ni referencias descargadas de terceros.
+
+`python scripts/extract-heroes-race-art.py` reproduce la extracción desde el PDF preparado por el prebuild. Requiere PyMuPDF 1.26.7 como herramienta opcional; no añade un requisito Python al despliegue de Netlify. El script comprueba primero el hash del PDF para evitar aplicar las referencias de imagen a otra edición.
+
+El selector muestra una sola raza con su ilustración, valores iniciales, crecimiento, bonos y habilidades; las clases también usan un selector contextual, sin imágenes inventadas porque sus páginas carecen de ilustraciones propias. Las mismas imágenes aparecen al consultar una raza desde la hoja. Los textos alternativos, pies y descripciones siguen el idioma seleccionado.
+
+La ilustración de Polillas del Sueño se conserva tal como aparece en la página 35, con el pie de procedencia común a las demás razas y sin aviso adicional.

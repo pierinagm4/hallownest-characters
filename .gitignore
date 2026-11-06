@@ -2,3 +2,6 @@ node_modules/
 dist/
 .env*
 !.env.example
+
+# Generated from the verified original rulebook parts during build
+public/manual/*.pdf

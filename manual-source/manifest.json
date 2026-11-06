@@ -1,0 +1,12 @@
+{
+  "source": "The Unofficial Hollow Knight RPG.pdf",
+  "version": "v1.0.15",
+  "pages": 130,
+  "bytes": 35189718,
+  "sha256": "8e3e2adb3f6688f48b0c9fadcc7beab8c7e74a7fc443919cb6e376d757161f4e",
+  "parts": [
+    "rulebook.part1",
+    "rulebook.part2"
+  ],
+  "output": "the-unofficial-hollow-knight-rpg.pdf"
+}

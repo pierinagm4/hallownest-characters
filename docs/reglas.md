@@ -1,3 +1,5 @@
+> Ampliación: la plataforma incorpora ahora Héroes de Hollownest como un segundo sistema independiente. Consulta [multisistema](multisistema.md) y [sus reglas y ajustes](heroes-reglas.md). Este documento conserva la especificación del primer sistema.
+
 # Registro de reglas y fuentes
 
 Fuentes aportadas y recuperadas el 5 de noviembre de 2026: reglamento de 130 páginas PDF, versión interna v1.0.15; ficha v5.0 print de tres páginas sin texto extraíble. La versión de ficha NO prueba que el reglamento sea v5. Se revisó visualmente ficha p1 y template p11 PDF. Referencias siguientes usan página impresa (PDF = impresa + 1).

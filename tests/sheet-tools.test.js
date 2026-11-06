@@ -1,0 +1,15 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {blank,validate,record} from '../src/domain.js';
+import {applyTemplate} from '../src/rules.js';
+import {ensureChoices} from '../src/creation.js';
+import {nonnegativeGeo,changeGeo,setBelly,bellyValues,notesValue,renderNotesEditor} from '../src/sheet-tools.js';
+import {renderSheetCatalog,renderEquipment} from '../src/catalog-ui.js';
+import {translate} from '../src/i18n.js';
+const t=(key,p)=>translate('es',key,p),bug=()=>applyTemplate(blank('Bug','Creator'),'small');
+test('Geo can be added, spent to zero or set but never made negative',()=>{assert.equal(changeGeo(10,5,'add'),15);assert.equal(changeGeo(10,10,'spend'),0);assert.equal(nonnegativeGeo(0),0);for(const value of [-1,1.5,'',NaN,Infinity])assert.throws(()=>nonnegativeGeo(value));assert.throws(()=>changeGeo(10,11,'spend'));assert.throws(()=>changeGeo(10,0,'add'));});
+test('all character saves reject invalid Geo while preserving legacy sheets without it',()=>{const c=bug();validate(c);c.geo=-1;assert.throws(()=>validate(c),/geo_invalid/);c.geo=1.5;assert.throws(()=>validate(c),/geo_invalid/);c.geo=0;validate(c);});
+test('Belly permits negative values independently from Geo and respects its maximum',()=>{const c=bug();assert.equal(bellyValues(c).maximum,10);c.belly=setBelly(c,-51);validate(c);assert.equal(c.belly.current,-51);assert.throws(()=>setBelly(c,11));assert.throws(()=>setBelly(c,1.5));ensureChoices(c).traits.feral=1;assert.equal(bellyValues(c).loss,5);});
+test('notes are escaped, limited and included in reversible snapshots',()=>{const c=bug(),next=structuredClone(c);next.notes=notesValue('<img src=x>');record(c,next,'Notes');assert.equal(next.history[0].before.notes,'');assert.throws(()=>notesValue('x'.repeat(4001)));const html=renderNotesEditor(next,null,t);assert.ok(html.includes('&lt;img'));assert.ok(!html.includes('<img'));assert.ok(html.includes('Guardar notas'));});
+test('inventory and similar sections remain visible even when empty',()=>{const c=bug(),html=renderSheetCatalog(c,t);assert.ok(html.includes('data-kind="inventory"'));assert.ok(html.includes('data-kind="weapons"'));assert.ok(html.includes('data-kind="charms"'));assert.ok(html.includes('data-kind="milestones"'));assert.ok(html.includes('Aún no has registrado'));assert.equal(c.choices,undefined);});
+test('sheet equipment editor does not re-offer character starting packages',()=>{const html=renderEquipment(bug(),t,{includeStarting:false});assert.ok(!html.includes('starter-apply'));assert.ok(html.includes('data-picker="inventory"'));assert.ok(html.includes('data-picker="armor"'));});

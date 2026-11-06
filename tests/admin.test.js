@@ -1,0 +1,11 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {adminAccess,isAdmin,deleteAdminCharacter,renderAdmin} from '../src/admin.js';
+import {translate} from '../src/i18n.js';
+const admin={email:'admin@example.com',app_metadata:{role:'admin'}};
+const character={id:'character-id',name:'Bug',version:3};
+function fake(user,result={data:{id:'character-id'},error:null}){const filters=[];let deletes=0;const chain={delete(){deletes++;return chain;},eq(key,value){filters.push([key,value]);return chain;},select(){return chain;},async maybeSingle(){return result;}};return {auth:{getUser:async()=>({data:{user},error:null})},from:()=>chain,get deletes(){return deletes;},filters};}
+test('admin authorization ignores user-editable metadata',async()=>{assert.equal(isAdmin({user_metadata:{role:'admin'}}),false);assert.equal((await adminAccess(fake(null))).status,'signed_out');assert.equal((await adminAccess(fake({user_metadata:{role:'admin'}}))).status,'denied');assert.equal((await adminAccess(fake(admin))).status,'authorized');});
+test('admin deletion rechecks role, typed name and reviewed version',async()=>{const denied=fake({user_metadata:{role:'admin'}});await assert.rejects(deleteAdminCharacter(denied,character,'Bug'),/admin_access_required/);assert.equal(denied.deletes,0);const client=fake(admin);await assert.rejects(deleteAdminCharacter(client,character,'Wrong'),/name_mismatch/);assert.equal(client.deletes,0);assert.equal(await deleteAdminCharacter(client,character,'Bug'),'character-id');assert.deepEqual(client.filters,[['id','character-id'],['version',3]]);});
+test('zero deleted rows and database errors never report success',async()=>{await assert.rejects(deleteAdminCharacter(fake(admin,{data:null,error:null}),character,'Bug'),/delete_stale/);await assert.rejects(deleteAdminCharacter(fake(admin,{data:null,error:{message:'denied'}}),character,'Bug'),/delete_failed/);});
+test('non-admin panel has no deletion action or stale private list',()=>{const t=(key,p)=>translate('es',key,p);const html=renderAdmin({status:'denied',user:{email:'user@example.com'}},{rows:[character]},t);assert.ok(!html.includes('admin-delete-request'));assert.ok(html.includes('no tiene permisos'));});

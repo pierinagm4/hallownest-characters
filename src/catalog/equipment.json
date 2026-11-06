@@ -1,0 +1,3310 @@
+[
+  {
+    "id": "weapon-nail-88",
+    "name": "Nail",
+    "category": "Weapon",
+    "page": 88,
+    "pdfPage": 89,
+    "stats": {
+      "Type": "Nail",
+      "Damage": "3",
+      "Range": "Melee",
+      "Hands": "1H",
+      "Bulk": "1",
+      "Cost": "100"
+    },
+    "text": "Type: Nail · Damage: 3 · Range: Melee · Hands: 1H · Bulk: 1 · Cost: 100 The wielder rerolls one failed die when attacking with a Nail.",
+    "nameEs": "Clavo",
+    "textEs": "Tipo: Clavo · Daño: 3 · Alcance: Cuerpo a cuerpo · Manos: 1H · Bulk: 1 · Coste: 100 El portador repite una tirada de dado fallida al atacar con un Clavo.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-greatnail-88",
+    "name": "Greatnail",
+    "category": "Weapon",
+    "page": 88,
+    "pdfPage": 89,
+    "stats": {
+      "Type": "Nail, Tusk",
+      "Damage": "4",
+      "Range": "Melee",
+      "Hands": "2H",
+      "Bulk": "2",
+      "Cost": "150"
+    },
+    "text": "Type: Nail, Tusk · Damage: 4 · Range: Melee · Hands: 2H · Bulk: 2 · Cost: 150 The wielder rerolls one failed die when attacking with a Greatnail.",
+    "nameEs": "Gran Clavo",
+    "textEs": "Tipo: Clavo, Colmillo · Daño: 4 · Alcance: Cuerpo a cuerpo · Manos: 2H · Bulk: 2 · Coste: 150 El portador repite una tirada de dado fallida al atacar con un Gran Clavo.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-nail-lance-88",
+    "name": "Nail Lance",
+    "category": "Weapon",
+    "page": 88,
+    "pdfPage": 89,
+    "stats": {
+      "Type": "Nail",
+      "Damage": "3",
+      "Range": "Reach",
+      "Hands": "2H",
+      "Bulk": "2",
+      "Cost": "200"
+    },
+    "text": "Type: Nail · Damage: 3 · Range: Reach · Hands: 2H · Bulk: 2 · Cost: 200 The wielder rerolls one failed die when attacking with a Nail Lance. When making an attack immediately after a Dash, Jump or Pogo Strike, it deals +1 damage.",
+    "nameEs": "Lanza de Clavos",
+    "textEs": "Tipo: Clavo · Daño: 3 · Alcance: Medio · Manos: 2H · Bulk: 2 · Coste: 200 El portador repite una tirada de dado fallida al atacar con una Lanza de Clavos. Al atacar inmediatamente después de una Carrera, Salto o Golpe de Salto, inflige +1 de daño.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-needle-88",
+    "name": "Needle",
+    "category": "Weapon",
+    "page": 88,
+    "pdfPage": 89,
+    "stats": {
+      "Type": "Needle",
+      "Damage": "3",
+      "Range": "Melee, Range (3)",
+      "Hands": "1H",
+      "Bulk": "1",
+      "Cost": "100"
+    },
+    "text": "Type: Needle · Damage: 3 · Range: Melee, Range (3) · Hands: 1H · Bulk: 1 · Cost: 100 A Needle can be drawn during Initiative, granting a +2 die bonus on the Initiative check. Does not stack with other weapon bonuses.",
+    "nameEs": "Aguja",
+    "textEs": "Tipo: Aguja · Daño: 3 · Alcance: Cuerpo a cuerpo, Medio (3) · Manos: 1H · Bulk: 1 · Coste: 100 Se puede desenvainar una Aguja durante la Iniciativa, otorgando un bonificador de +2 dados a la tirada de Iniciativa. No se acumula con otros bonificadores de armas.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-darning-needle-88",
+    "name": "Darning Needle",
+    "category": "Weapon",
+    "page": 88,
+    "pdfPage": 89,
+    "stats": {
+      "Type": "Needle, Tusk",
+      "Damage": "3",
+      "Range": "Reach",
+      "Hands": "2H",
+      "Bulk": "2",
+      "Cost": "200"
+    },
+    "text": "Type: Needle, Tusk · Damage: 3 · Range: Reach · Hands: 2H · Bulk: 2 · Cost: 200 A Darning Needle can be drawn during Initiative, granting a +1 die bonus on the Initiative check. Does not stack with other weapon bonuses. When making an attack immediately after a Dash, Jump or Pogo Strike, it deals +1 damage.",
+    "nameEs": "Aguja de zurcir",
+    "textEs": "Tipo: Aguja, Colmillo · Daño: 3 · Alcance: Medio · Manos: 2H · Bulk: 2 · Coste: 200. Una Aguja de zurcir puede desenvainarse durante la Iniciativa, otorgando un bonificador de +1 dado a la tirada de Iniciativa. No se acumula con otros bonificadores de armas. Al realizar un ataque inmediatamente después de una Carrera, Salto o Golpe de Salto, inflige +1 de daño.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-pinblade-88",
+    "name": "Pinblade",
+    "category": "Weapon",
+    "page": 88,
+    "pdfPage": 89,
+    "stats": {
+      "Type": "Nail, Needle",
+      "Damage": "3",
+      "Range": "Melee",
+      "Hands": "1H",
+      "Bulk": "1",
+      "Cost": "150"
+    },
+    "text": "Type: Nail, Needle · Damage: 3 · Range: Melee · Hands: 1H · Bulk: 1 · Cost: 150 A Pinblade can be drawn during Initiative, granting a +1 die bonus on the Initiative check. The wielder rerolls one failed die when attacking with it against creatures with lower Initiative.",
+    "nameEs": "Cuchilla de alfiler",
+    "textEs": "Tipo: Clavo, Aguja · Daño: 3 · Alcance: Cuerpo a cuerpo · Manos: 1H · Bulk: 1 · Coste: 150. Una Cuchilla de alfiler puede desenvainarse durante la Iniciativa, otorgando un bonificador de +1 dado a la tirada de Iniciativa. El portador repite una tirada de dado fallida al atacar con ella contra criaturas con Iniciativa inferior.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-pin-88",
+    "name": "Pin",
+    "category": "Weapon",
+    "page": 88,
+    "pdfPage": 89,
+    "stats": {
+      "Type": "Needle, Hook",
+      "Damage": "2",
+      "Range": "Melee",
+      "Hands": "1H",
+      "Bulk": "Light",
+      "Cost": "150"
+    },
+    "text": "Type: Needle, Hook · Damage: 2 · Range: Melee · Hands: 1H · Bulk: Light · Cost: 150 A Pin may be paired with itself if it is wielded alone. The wielder may reroll one die when attacking a bug that has lower Initiative with this weapon.",
+    "nameEs": "Alfiler",
+    "textEs": "Tipo: Aguja, Gancho · Daño: 2 · Alcance: Cuerpo a cuerpo · Manos: 1H · Bulk: Ligero · Coste: 150. Una Aguja puede combinarse consigo misma si se empuña sola. El portador puede repetir una tirada de dado al atacar a un insecto con menor Iniciativa con esta arma.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-tack-88",
+    "name": "Tack",
+    "category": "Weapon",
+    "page": 88,
+    "pdfPage": 89,
+    "stats": {
+      "Type": "Needle, Sling",
+      "Damage": "1",
+      "Range": "Melee, Range (4)",
+      "Hands": "1H",
+      "Bulk": "Light",
+      "Cost": "10"
+    },
+    "text": "Type: Needle, Sling · Damage: 1 · Range: Melee, Range (4) · Hands: 1H · Bulk: Light · Cost: 10 Tacks may be paired with any weapon, and Soak rolls against Tacks lose 1 success.",
+    "nameEs": "Tachuela",
+    "textEs": "Tipo: Aguja, Honda · Daño: 1 · Alcance: Cuerpo a cuerpo, Alcance (4) · Manos: 1H · Bulk: Ligero · Coste: 10. Las Tachuelas pueden combinarse con cualquier arma, y ​​las tiradas de Resistencia contra Tachuelas pierden 1 éxito.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-stake-88",
+    "name": "Stake",
+    "category": "Weapon",
+    "page": 88,
+    "pdfPage": 89,
+    "stats": {
+      "Type": "Nail, Sling",
+      "Damage": "1",
+      "Range": "Melee, Range (4)",
+      "Hands": "1H",
+      "Bulk": "Light",
+      "Cost": "10"
+    },
+    "text": "Type: Nail, Sling · Damage: 1 · Range: Melee, Range (4) · Hands: 1H · Bulk: Light · Cost: 10 Stakes may be paired with any weapon. A Stake’s rollover cap is equal to 5x its base damage.",
+    "nameEs": "Estaca",
+    "textEs": "Tipo: Clavo, Honda · Daño: 1 · Alcance: Cuerpo a cuerpo, Alcance (4) · Manos: 1H · Bulk: Ligero · Coste: 10 Las estacas se pueden combinar con cualquier arma. El límite de daño de una estaca es igual a 5 veces su daño base.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-quill-88",
+    "name": "Quill",
+    "category": "Weapon",
+    "page": 88,
+    "pdfPage": 89,
+    "stats": {
+      "Type": "Hook, Sling",
+      "Damage": "1",
+      "Range": "Melee, Range (4)",
+      "Hands": "1H",
+      "Bulk": "Light",
+      "Cost": "50"
+    },
+    "text": "Type: Hook, Sling · Damage: 1 · Range: Melee, Range (4) · Hands: 1H · Bulk: Light · Cost: 50 A Quill can be drawn during Initiative, granting a +2 die bonus on the Initiative check. At the start of combat, a Quill on the Belt may be loaded with any Poison on the Belt at no Stamina cost.",
+    "nameEs": "Pluma",
+    "textEs": "Tipo: Gancho, Honda · Daño: 1 · Alcance: Cuerpo a cuerpo, Alcance (4) · Manos: 1H · Bulk: Ligero · Coste: 50 Una pluma se puede desenvainar durante la Iniciativa, otorgando un bonificador de +2 dados a la tirada de Iniciativa. Al comienzo del combate, una pluma en el cinturón se puede cargar con cualquier veneno del cinturón sin coste de Stamina.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-hook-89",
+    "name": "Hook",
+    "category": "Weapon",
+    "page": 89,
+    "pdfPage": 90,
+    "stats": {
+      "Type": "Hook",
+      "Damage": "3",
+      "Range": "Melee",
+      "Hands": "1H",
+      "Bulk": "1",
+      "Cost": "100"
+    },
+    "text": "Type: Hook · Damage: 3 · Range: Melee · Hands: 1H · Bulk: 1 · Cost: 100 When a Hook hits, the wielder may spend 1 Stamina to reduce the target’s Shell by 1. Shell reduction from Hook weapons may stack up to 2.",
+    "nameEs": "Gancho",
+    "textEs": "Tipo: Gancho · Daño: 3 · Alcance: Cuerpo a cuerpo · Manos: 1H · Bulk: 1 · Coste: 100 Cuando un Gancho impacta, el portador puede gastar 1 Stamina para reducir el Shell del objetivo en 1. La reducción de Shell de las armas de Gancho puede acumularse hasta 2.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-great-hook-89",
+    "name": "Great Hook",
+    "category": "Weapon",
+    "page": 89,
+    "pdfPage": 90,
+    "stats": {
+      "Type": "Hook",
+      "Damage": "3",
+      "Range": "Melee",
+      "Hands": "2H",
+      "Bulk": "2",
+      "Cost": "150"
+    },
+    "text": "Type: Hook · Damage: 3 · Range: Melee · Hands: 2H · Bulk: 2 · Cost: 150 When a Great Hook hits, the wielder may spend 1 Stamina to reduce the target’s Shell by 2. Shell reduction from Hook weapons may stack up to 2.",
+    "nameEs": "Gran Gancho",
+    "textEs": "Tipo: Gancho · Daño: 3 · Alcance: Cuerpo a cuerpo · Manos: 2H · Bulk: 2 · Coste: 150 Cuando un Gran Gancho impacta, el portador puede gastar 1 Stamina para reducir el Shell del objetivo en 2. La reducción de Shell de las armas de Gancho puede acumularse hasta 2.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-polehook-89",
+    "name": "Polehook",
+    "category": "Weapon",
+    "page": 89,
+    "pdfPage": 90,
+    "stats": {
+      "Type": "Hook",
+      "Damage": "3",
+      "Range": "Reach",
+      "Hands": "2H+",
+      "Bulk": "1",
+      "Cost": "150"
+    },
+    "text": "Type: Hook · Damage: 3 · Range: Reach · Hands: 2H+ · Bulk: 1 · Cost: 150 When a Polehook hits, the wielder may spend 1 Stamina to reduce the target’s Shell by 1. Shell reduction from Hook weapons may stack up to 2.",
+    "nameEs": "Gancho de asta",
+    "textEs": "Tipo: Gancho · Daño: 3 · Alcance: Medio · Manos: 2H+ · Bulk: 1 · Coste: 150 Cuando un Gancho de asta impacta, el portador puede gastar 1 Stamina para reducir el Shell del objetivo en 1. La reducción de Shell de las armas de gancho puede acumularse hasta 2.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-fork-89",
+    "name": "Fork",
+    "category": "Weapon",
+    "page": 89,
+    "pdfPage": 90,
+    "stats": {
+      "Type": "Needle, Hook",
+      "Damage": "2",
+      "Range": "Reach",
+      "Hands": "1H",
+      "Bulk": "1",
+      "Cost": "150"
+    },
+    "text": "Type: Needle, Hook · Damage: 2 · Range: Reach · Hands: 1H · Bulk: 1 · Cost: 150 If wielded in at least two hands, a Fork has +1 base damage. Readied attacks with a Fork cost no Stamina to prepare, and infilct -1 Footwork on a hit.",
+    "nameEs": "Tenedor",
+    "textEs": "Tipo: Aguja, Gancho · Daño: 2 · Alcance: Medio · Manos: 1H · Bulk: 1 · Coste: 150 Si se empuña con al menos dos manos, un Tenedor tiene +1 de daño base. Los ataques preparados con un Tenedor no cuestan Stamina para prepararse e infligen -1 Footwork al impactar.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-whip-89",
+    "name": "Whip",
+    "category": "Weapon",
+    "page": 89,
+    "pdfPage": 90,
+    "stats": {
+      "Type": "Needle, Hook",
+      "Damage": "2",
+      "Range": "Reach",
+      "Hands": "1H",
+      "Bulk": "Light",
+      "Cost": "50"
+    },
+    "text": "Type: Needle, Hook · Damage: 2 · Range: Reach · Hands: 1H · Bulk: Light · Cost: 50 Attempts to dodge a Whip when adjacent to the wielder have a -1 die penalty. Attempts to parry it when not adjacent have a -1 die penalty.",
+    "nameEs": "Látigo",
+    "textEs": "Tipo: Aguja, Gancho · Daño: 2 · Alcance: Medio · Manos: 1H · Bulk: Ligero · Coste: 50. Intentar esquivar un látigo estando adyacente al portador tiene una penalización de -1 dado. Intentar pararlo estando lejos del portador tiene una penalización de -1 dado.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-boomerang-89",
+    "name": "Boomerang",
+    "category": "Weapon",
+    "page": 89,
+    "pdfPage": 90,
+    "stats": {
+      "Type": "Hook, Sling",
+      "Damage": "2",
+      "Range": "Melee, Range (4)",
+      "Hands": "1H",
+      "Bulk": "Light",
+      "Cost": "50"
+    },
+    "text": "Type: Hook, Sling · Damage: 2 · Range: Melee, Range (4) · Hands: 1H · Bulk: Light · Cost: 50 After making a throwing attack with a Boomerang, roll a d6. If this roll is less than or equal to the wielder’s Grace, the weapon returns after the attack. Boomerangs fyl in a curving arc, allowing them to ignore cover and Shields when thrown.",
+    "nameEs": "Bumerán",
+    "textEs": "Tipo: Gancho, Honda · Daño: 2 · Alcance: Cuerpo a cuerpo, Alcance (4) · Manos: 1H · Bulk: Ligero · Coste: 50. Tras realizar un ataque de lanzamiento con un bumerán, tira un d6. Si el resultado es menor o igual al Grace del portador, el arma regresa tras el ataque. Los bumeranes vuelan en un arco curvo, lo que les permite ignorar la cobertura y los escudos al ser lanzados.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-screw-89",
+    "name": "Screw",
+    "category": "Weapon",
+    "page": 89,
+    "pdfPage": 90,
+    "stats": {
+      "Type": "Nail, Hook",
+      "Damage": "3",
+      "Range": "Melee",
+      "Hands": "1H",
+      "Bulk": "1",
+      "Cost": "250"
+    },
+    "text": "Type: Nail, Hook · Damage: 3 · Range: Melee · Hands: 1H · Bulk: 1 · Cost: 250 When the Screw deals damage, the wielder may spend 1 Stamina to twist this weapon in the wound, infilcting 2 points of bleeding DoT.",
+    "nameEs": "Tornillo",
+    "textEs": "Tipo: Clavo, Gancho · Daño: 3 · Alcance: Cuerpo a cuerpo · Manos: 1H · Bulk: 1 · Coste: 250 Cuando el Tornillo inflige daño, el portador puede gastar 1 Stamina para girar esta arma en la herida, infligiendo 2 puntos de sangrado DoT.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-tusk-89",
+    "name": "Tusk",
+    "category": "Weapon",
+    "page": 89,
+    "pdfPage": 90,
+    "stats": {
+      "Type": "Tusk",
+      "Damage": "4",
+      "Range": "Melee",
+      "Hands": "2H",
+      "Bulk": "2",
+      "Cost": "100"
+    },
+    "text": "Type: Tusk · Damage: 4 · Range: Melee · Hands: 2H · Bulk: 2 · Cost: 100 A Tusk stuns and disorients enemies struck by it, causing them to roll 1 less die on the next attack or defense roll they make.",
+    "nameEs": "Colmillo",
+    "textEs": "Tipo: Colmillo · Daño: 4 · Alcance: Cuerpo a cuerpo · Manos: 2H · Bulk: 2 · Coste: 100 Un Colmillo aturde y desorienta a los enemigos alcanzados, haciendo que tiren 1 dado menos en su siguiente tirada de ataque o defensa.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-longtusk-89",
+    "name": "Longtusk",
+    "category": "Weapon",
+    "page": 89,
+    "pdfPage": 90,
+    "stats": {
+      "Type": "Tusk",
+      "Damage": "4",
+      "Range": "Reach",
+      "Hands": "2H+",
+      "Bulk": "2",
+      "Cost": "150"
+    },
+    "text": "Type: Tusk · Damage: 4 · Range: Reach · Hands: 2H+ · Bulk: 2 · Cost: 150 A Longtusk stuns and disorients enemies struck by it, causing them to roll 1 less die on the next attack or defense roll they make.",
+    "nameEs": "Colmillo Largo",
+    "textEs": "Tipo: Colmillo · Daño: 4 · Alcance: Medio · Manos: 2H+ · Bulk: 2 · Coste: 150 Un Colmillo Largo aturde y desorienta a los enemigos alcanzados, lo que provoca que tiren 1 dado menos en su siguiente tirada de ataque o defensa.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-ultratusk-89",
+    "name": "Ultratusk",
+    "category": "Weapon",
+    "page": 89,
+    "pdfPage": 90,
+    "stats": {
+      "Type": "Tusk",
+      "Damage": "4",
+      "Range": "Melee",
+      "Hands": "2H+",
+      "Bulk": "3",
+      "Cost": "200"
+    },
+    "text": "Type: Tusk · Damage: 4 · Range: Melee · Hands: 2H+ · Bulk: 3 · Cost: 200 An Ultra Tusk infilcts an additional 1 Off-Balance to the user when swung. It infilcts 1 Off-Balance to the target unless dodged. The target and all adjacent creatures lose 2 Speed on their next turn.",
+    "nameEs": "Ultracolmillo",
+    "textEs": "Tipo: Colmillo · Daño: 4 · Alcance: Cuerpo a cuerpo · Manos: 2H+ · Bulk: 3 · Coste: 200 Un Ultracolmillo inflige 1 punto adicional de Desequilibrio al usuario al blandirlo. Inflige 1 punto de Desequilibrio al objetivo a menos que este lo esquive. El objetivo y todas las criaturas adyacentes pierden 2 puntos de Speed en su siguiente turno.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-bolt-89",
+    "name": "Bolt",
+    "category": "Weapon",
+    "page": 89,
+    "pdfPage": 90,
+    "stats": {
+      "Type": "Tusk",
+      "Damage": "3",
+      "Range": "Melee",
+      "Hands": "1H",
+      "Bulk": "1",
+      "Cost": "100"
+    },
+    "text": "Type: Tusk · Damage: 3 · Range: Melee · Hands: 1H · Bulk: 1 · Cost: 100 Bolts ignore 2 DR, and Soak gained from armor.",
+    "nameEs": "Venda",
+    "textEs": "Tipo: Colmillo · Daño: 3 · Alcance: Cuerpo a cuerpo · Manos: 1H · Bulk: 1 · Coste: 100. Las flechas ignoran 2 DR y la absorción de daño obtenida con la armadura.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-throwing-bolt-90",
+    "name": "Throwing Bolt",
+    "category": "Weapon",
+    "page": 90,
+    "pdfPage": 91,
+    "stats": {
+      "Type": "Tusk, Sling",
+      "Damage": "2",
+      "Range": "Melee, Range (3)",
+      "Hands": "1H",
+      "Bulk": "Light",
+      "Cost": "20"
+    },
+    "text": "Type: Tusk, Sling · Damage: 2 · Range: Melee, Range (3) · Hands: 1H · Bulk: Light · Cost: 20 Throwing Bolts ignore 1 DR, and Soak gained from armor.",
+    "nameEs": "Venda arrojadiza",
+    "textEs": "Tipo: Colmillo, Honda · Daño: 2 · Alcance: Cuerpo a cuerpo, Alcance (3) · Manos: 1H · Bulk: Ligera · Coste: 20. Las flechas arrojadizas ignoran 1 DR y la absorción de daño obtenida con la armadura.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-bell-90",
+    "name": "Bell",
+    "category": "Weapon",
+    "page": 90,
+    "pdfPage": 91,
+    "stats": {
+      "Type": "Tusk, Hook",
+      "Damage": "3",
+      "Range": "Melee",
+      "Hands": "1H",
+      "Bulk": "1",
+      "Cost": "150"
+    },
+    "text": "Type: Tusk, Hook · Damage: 3 · Range: Melee · Hands: 1H · Bulk: 1 · Cost: 150 A Bell’s attack is treated as both melee and ranged.",
+    "nameEs": "Campana",
+    "textEs": "Tipo: Colmillo, Gancho · Daño: 3 · Alcance: Cuerpo a cuerpo · Manos: 1H · Bulk: 1 · Coste: 150 El ataque de la Campana se considera tanto cuerpo a cuerpo como a distancia.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-great-bell-90",
+    "name": "Great Bell",
+    "category": "Weapon",
+    "page": 90,
+    "pdfPage": 91,
+    "stats": {
+      "Type": "Tusk, Hook",
+      "Damage": "4",
+      "Range": "Melee",
+      "Hands": "2H",
+      "Bulk": "2",
+      "Cost": "200"
+    },
+    "text": "Type: Tusk, Hook · Damage: 4 · Range: Melee · Hands: 2H · Bulk: 2 · Cost: 200 A Great Bell’s attack is treated as both melee and ranged..",
+    "nameEs": "Gran Campana",
+    "textEs": "Tipo: Colmillo, Gancho · Daño: 4 · Alcance: Cuerpo a cuerpo · Manos: 2H · Bulk: 2 · Coste: 200 El ataque de una Gran Campana se considera tanto cuerpo a cuerpo como a distancia.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-sling-90",
+    "name": "Sling",
+    "category": "Weapon",
+    "page": 90,
+    "pdfPage": 91,
+    "stats": {
+      "Type": "Sling",
+      "Damage": "2",
+      "Range": "Range (5)",
+      "Hands": "1H",
+      "Bulk": "Light",
+      "Cost": "20"
+    },
+    "text": "Type: Sling · Damage: 2 · Range: Range (5) · Hands: 1H · Bulk: Light · Cost: 20 Attempting to make an attack at an adjacent enemy with this weapon provokes an attack of opportunity from that enemy. This weapon may be strapped to the top of a Staff.",
+    "nameEs": "Honda",
+    "textEs": "Tipo: Honda · Daño: 2 · Alcance: A distancia (5) · Manos: 1H · Bulk: Ligero · Coste: 20 Intentar atacar a un enemigo adyacente con esta arma provoca un ataque de oportunidad por parte de dicho enemigo. Esta arma puede sujetarse a la parte superior de un bastón.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-slingshot-90",
+    "name": "Slingshot",
+    "category": "Weapon",
+    "page": 90,
+    "pdfPage": 91,
+    "stats": {
+      "Type": "Sling",
+      "Damage": "2",
+      "Range": "Range (7)",
+      "Hands": "2H+",
+      "Bulk": "1",
+      "Cost": "100"
+    },
+    "text": "Type: Sling · Damage: 2 · Range: Range (7) · Hands: 2H+ · Bulk: 1 · Cost: 100 Attempting to make an attack at an adjacent enemy with this weapon provokes an attack of opportunity from that enemy.",
+    "nameEs": "Honda",
+    "textEs": "Tipo: Honda · Daño: 2 · Alcance: Alcance (7) · Manos: 2H+ · Bulk: 1 · Coste: 100 Intentar atacar a un enemigo adyacente con esta arma provoca un ataque de oportunidad por parte de dicho enemigo.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-slingapult-90",
+    "name": "Slingapult",
+    "category": "Weapon",
+    "page": 90,
+    "pdfPage": 91,
+    "stats": {
+      "Type": "Tusk, Sling",
+      "Damage": "4",
+      "Range": "Range (5)",
+      "Hands": "2H+",
+      "Bulk": "2",
+      "Cost": "300"
+    },
+    "text": "Type: Tusk, Sling · Damage: 4 · Range: Range (5) · Hands: 2H+ · Bulk: 2 · Cost: 300 Attempting to make an attack at an adjacent enemy with this weapon provokes an attack of opportunity from that enemy. This weapon may attack over cover by friing in an arc.",
+    "nameEs": "Honda",
+    "textEs": "Tipo: Colmillo, Honda · Daño: 4 · Alcance: Alcance (5) · Manos: 2H+ · Bulk: 2 · Coste: 300 Intentar atacar a un enemigo adyacente con esta arma provoca un ataque de oportunidad por parte de dicho enemigo. Esta arma puede atacar por encima de la cobertura describiendo un arco.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-scissor-90",
+    "name": "Scissor",
+    "category": "Weapon",
+    "page": 90,
+    "pdfPage": 91,
+    "stats": {
+      "Type": "Nail, Hook",
+      "Damage": "2",
+      "Range": "Melee",
+      "Hands": "1H",
+      "Bulk": "1",
+      "Cost": "70"
+    },
+    "text": "Type: Nail, Hook · Damage: 2 · Range: Melee · Hands: 1H · Bulk: 1 · Cost: 70 A Scissor is one half of Scissors. A wielder may link or unlink two Scissors for 1 Stamina, or for free once per turn. A Scissor may always be paired with another Scissor, or with their linked form.",
+    "nameEs": "Tijera",
+    "textEs": "Tipo: Clavo, Gancho · Daño: 2 · Alcance: Cuerpo a cuerpo · Manos: 1H · Bulk: 1 · Coste: 70 Una Tijera es la mitad de unas Tijeras. El portador puede enlazar o desenlazar dos Tijeras por 1 Stamina, o gratis una vez por turno. Una Tijera siempre puede estar emparejada con otra Tijera, o con su forma enlazada.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-scissors-90",
+    "name": "Scissors",
+    "category": "Weapon",
+    "page": 90,
+    "pdfPage": 91,
+    "stats": {
+      "Type": "Needle, Tusk",
+      "Damage": "4",
+      "Range": "Melee",
+      "Hands": "2H",
+      "Bulk": "2",
+      "Cost": "-"
+    },
+    "text": "Type: Needle, Tusk · Damage: 4 · Range: Melee · Hands: 2H · Bulk: 2 · Cost: - The linked form of Scissors. The Scissors' Quality is equal to the average of its components' Quality rounded up. Scissors cannot have modifeirs of their own, and instead inherit the modifeirs of their components. The same modifeir does not stack if it is on both components.",
+    "nameEs": "Tijeras",
+    "textEs": "Tipo: Aguja, Colmillo · Daño: 4 · Alcance: Cuerpo a cuerpo · Manos: 2H · Bulk: 2 · Coste: - La forma enlazada de las Tijeras. El Quality de las Tijeras es igual al promedio del Quality de sus componentes, redondeado hacia arriba. Las Tijeras no pueden tener modificadores propios, sino que heredan los modificadores de sus componentes. El mismo modificador no se acumula si está presente en ambos componentes.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-twigstaff-90",
+    "name": "Twigstaff",
+    "category": "Weapon",
+    "page": 90,
+    "pdfPage": 91,
+    "stats": {
+      "Type": "Needle, Tusk",
+      "Damage": "1",
+      "Range": "Melee",
+      "Hands": "2H",
+      "Bulk": "1",
+      "Cost": "20"
+    },
+    "text": "Type: Needle, Tusk · Damage: 1 · Range: Melee · Hands: 2H · Bulk: 1 · Cost: 20 A Twigstaff may be paired with itself if wielded in both hands. Once per target per turn, it infilcts 1 stack of Off-Balance on hit.",
+    "nameEs": "Bastón de Rama",
+    "textEs": "Tipo: Aguja, Colmillo · Daño: 1 · Alcance: Cuerpo a cuerpo · Manos: 2H · Bulk: 1 · Coste: 20 Un Bastón de Rama puede combinarse consigo mismo si se empuña con ambas manos. Una vez por objetivo por turno, inflige 1 acumulación de Desequilibrio al impactar.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-soaring-twig-90",
+    "name": "Soaring Twig",
+    "category": "Weapon",
+    "page": 90,
+    "pdfPage": 91,
+    "stats": {
+      "Type": "Needle, Tusk",
+      "Damage": "2",
+      "Range": "Reach",
+      "Hands": "2H",
+      "Bulk": "1",
+      "Cost": "50"
+    },
+    "text": "Type: Needle, Tusk · Damage: 2 · Range: Reach · Hands: 2H · Bulk: 1 · Cost: 50 A Soaring Twig may be paired with itself if wielded in both hands. It grants the wielder +2 vertical Jump height and +1 Pogo Strike launch distance.",
+    "nameEs": "Rama Voladora",
+    "textEs": "Tipo: Aguja, Colmillo · Daño: 2 · Alcance: Largo · Manos: 2H · Bulk: 1 · Coste: 50 Una Rama Voladora puede combinarse consigo misma si se empuña con ambas manos. Otorga al portador +2 de altura de Salto vertical y +1 de distancia de lanzamiento de Golpe de Salto.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-claw-glove-90",
+    "name": "Claw Glove",
+    "category": "Weapon",
+    "page": 90,
+    "pdfPage": 91,
+    "stats": {
+      "Type": "Natural",
+      "Damage": "1",
+      "Range": "Melee",
+      "Hands": "0H",
+      "Bulk": "Light",
+      "Cost": "20"
+    },
+    "text": "Type: Natural · Damage: 1 · Range: Melee · Hands: 0H · Bulk: Light · Cost: 20 A Claw Glove’s Quality may be used in place of unarmed strike’s Quality when grappling. Objects may be held in a gloved hand.",
+    "nameEs": "Guante Garra",
+    "textEs": "Tipo: Natural · Daño: 1 · Alcance: Cuerpo a cuerpo · Manos: 0H · Bulk: Ligero · Coste: 20 El Quality del Guante Garra puede usarse en lugar del Quality del ataque sin armas al agarrar. Se pueden sujetar objetos con la mano enguantada.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-bug-catcher-91",
+    "name": "Bug-Catcher",
+    "category": "Weapon",
+    "page": 91,
+    "pdfPage": 92,
+    "stats": {
+      "Type": "Hook",
+      "Damage": "0",
+      "Range": "Reach",
+      "Hands": "2H+",
+      "Bulk": "1",
+      "Cost": "100"
+    },
+    "text": "Type: Hook · Damage: 0 · Range: Reach · Hands: 2H+ · Bulk: 1 · Cost: 100 A hand-held net on a long stick, used to grab bugs. An attack made with a Bug-Catcher is a grapple. When used at Reach, the wielder's Might is treated as 2 less.",
+    "nameEs": "Atrapainsectos",
+    "textEs": "Tipo: Gancho · Daño: 0 · Alcance: Medio · Manos: 2H+ · Bulk: 1 · Coste: 100 Una red de mano con un palo largo, utilizada para atrapar insectos. Un ataque con un Atrapainsectos es un agarre. Al usarlo a medio alcance, el Might del portador se considera 2 menos.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "weapon-net-91",
+    "name": "Net",
+    "category": "Weapon",
+    "page": 91,
+    "pdfPage": 92,
+    "stats": {
+      "Type": "Sling",
+      "Damage": "0",
+      "Range": "Range (3)",
+      "Hands": "1H",
+      "Bulk": "L",
+      "Cost": "20"
+    },
+    "text": "Type: Sling · Damage: 0 · Range: Range (3) · Hands: 1H · Bulk: L · Cost: 20 An attack made with a Net is a grapple. The Net requires successes equal to its Quality to break free of its grapples.",
+    "nameEs": "Red",
+    "textEs": "Tipo: Honda · Daño: 0 · Alcance: Alcance (3) · Manos: 1H · Bulk: L · Coste: 20 Un ataque con una Red es un agarre. La Red requiere éxitos iguales a su Quality para liberarse de sus agarres.",
+    "categoryEs": "Armas"
+  },
+  {
+    "id": "modifeir-worn-92",
+    "name": "Worn",
+    "category": "Modifeir",
+    "page": 92,
+    "pdfPage": 93,
+    "stats": {
+      "Effect": "The weapon has -1 Quality. May be upgraded to standard Quality for half of the weapon’s price, removing Worn.",
+      "Cost": "Weapon cost is halved"
+    },
+    "text": "Effect: The weapon has -1 Quality. May be upgraded to standard Quality for half of the weapon’s price, removing Worn. · Cost: Weapon cost is halved",
+    "nameEs": "Desgastada",
+    "textEs": "Efecto: El arma tiene -1 Quality. Puede mejorarse a Quality estándar por la mitad del precio del arma, eliminando el estado Desgastada. · Coste: El coste del arma se reduce a la mitad.",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-threaded-92",
+    "name": "Threaded",
+    "category": "Modifeir",
+    "page": 92,
+    "pdfPage": 93,
+    "stats": {
+      "Effect": "The weapon has been modifeid to allow a length of attached thread or silk. The weapon can be pulled back to the wielder from afar using the string at the cost of 1 Speed. Thread or silk is sold separately. Can be taken with other Modifeirs.",
+      "Cost": "25"
+    },
+    "text": "Effect: The weapon has been modifeid to allow a length of attached thread or silk. The weapon can be pulled back to the wielder from afar using the string at the cost of 1 Speed. Thread or silk is sold separately. Can be taken with other Modifeirs. · Cost: 25",
+    "nameEs": "Enhebrada",
+    "textEs": "Efecto: El arma ha sido modificada para permitir la inserción de un trozo de hilo o seda. El arma se puede recuperar hacia el portador desde lejos usando la cuerda, a un coste de 1 Speed. El hilo o la seda se venden por separado. Se puede combinar con otros modificadores. · Coste: 25",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-extended-92",
+    "name": "Extended",
+    "category": "Modifeir",
+    "page": 92,
+    "pdfPage": 93,
+    "stats": {
+      "Effect": "The weapon gains Reach, and +1 handedness. Cannot be applied to Reach weapons. Weapon has +1 Bulk.",
+      "Cost": "50 + 1/2 Base Cost"
+    },
+    "text": "Effect: The weapon gains Reach, and +1 handedness. Cannot be applied to Reach weapons. Weapon has +1 Bulk. · Cost: 50 + 1/2 Base Cost",
+    "nameEs": "Extendido",
+    "textEs": "Efecto: El arma obtiene Alcance y +1 a la mano dominante. No se puede aplicar a armas con Alcance. El arma tiene +1 Bulk. · Coste: 50 + 1/2 del coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-heavy-92",
+    "name": "Heavy",
+    "category": "Modifeir",
+    "page": 92,
+    "pdfPage": 93,
+    "stats": {
+      "Effect": "Infilcts -1 die penalty to hit, but grants a +1 falt damage bonus. Weapon has +1 Bulk.",
+      "Cost": "50 + 1/2 Base Cost"
+    },
+    "text": "Effect: Infilcts -1 die penalty to hit, but grants a +1 falt damage bonus. Weapon has +1 Bulk. · Cost: 50 + 1/2 Base Cost",
+    "nameEs": "Pesado",
+    "textEs": "Efecto: Inflige una penalización de -1 dado al impacto, pero otorga un bono de +1 al daño de impacto. El arma tiene +1 Bulk. • Coste: 50 + 1/2 del coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-lightened-92",
+    "name": "Lightened",
+    "category": "Modifeir",
+    "page": 92,
+    "pdfPage": 93,
+    "stats": {
+      "Effect": "Infilcts a falt -1 damage penalty, but grants a +1 die bonus to hit. Weapon has -1 Bulk.",
+      "Cost": "50 + 1/2 Base Cost"
+    },
+    "text": "Effect: Infilcts a falt -1 damage penalty, but grants a +1 die bonus to hit. Weapon has -1 Bulk. · Cost: 50 + 1/2 Base Cost",
+    "nameEs": "Aligerado",
+    "textEs": "Efecto: Inflige una penalización de -1 al daño, pero otorga un bonificador de +1 dado para impactar. El arma tiene -1 a Bulk. • Coste: 50 + 1/2 del coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-refni-ed-92",
+    "name": "Refni ed",
+    "category": "Modifeir",
+    "page": 92,
+    "pdfPage": 93,
+    "stats": {
+      "Effect": "This weapon may roll one more success into damage.",
+      "Cost": "100 + 1/2 Base Cost"
+    },
+    "text": "Effect: This weapon may roll one more success into damage. · Cost: 100 + 1/2 Base Cost",
+    "nameEs": "Refni ed",
+    "textEs": "Efecto: Esta arma puede obtener un éxito adicional en las tiradas de daño. • Coste: 100 + 1/2 del coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-trick-92",
+    "name": "Trick",
+    "category": "Modifeir",
+    "page": 92,
+    "pdfPage": 93,
+    "stats": {
+      "Effect": "Choose another weapon. The weapon can 'morph' into that weapon, once for free and then at the cost of Speed equal to its Bulk for additional morphs in the same round. The weapon's Bulk is always as much as its heavier form, and this modifeir uses the base cost of the more expensive weapon.",
+      "Cost": "50 + 1/2 Base Cost"
+    },
+    "text": "Effect: Choose another weapon. The weapon can 'morph' into that weapon, once for free and then at the cost of Speed equal to its Bulk for additional morphs in the same round. The weapon's Bulk is always as much as its heavier form, and this modifeir uses the base cost of the more expensive weapon. · Cost: 50 + 1/2 Base Cost",
+    "nameEs": "Truco",
+    "textEs": "Efecto: Elige otra arma. El arma puede transformarse en esa arma, una vez gratis y luego a un coste de Speed igual a su Bulk para transformaciones adicionales en la misma ronda. El Bulk del arma siempre es igual al de su forma más pesada, y este modificador utiliza el coste base del arma más cara. · Coste: 50 + 1/2 del coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-versatile-92",
+    "name": "Versatile",
+    "category": "Modifeir",
+    "page": 92,
+    "pdfPage": 93,
+    "stats": {
+      "Effect": "Add one weapon type to this weapon for the purposes of Art compatibility, except for Natural.",
+      "Cost": "50 + 1/2 Base Cost"
+    },
+    "text": "Effect: Add one weapon type to this weapon for the purposes of Art compatibility, except for Natural. · Cost: 50 + 1/2 Base Cost",
+    "nameEs": "Versátil",
+    "textEs": "Efecto: Añade un tipo de arma a esta arma para la compatibilidad con Arte, excepto Natural. · Coste: 50 + 1/2 del coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-dropper-92",
+    "name": "Dropper",
+    "category": "Modifeir",
+    "page": 92,
+    "pdfPage": 93,
+    "stats": {
+      "Effect": "The weapon may be loaded with a single Flask. When it hits a target, it may apply the falsk to them. The Flask is expended. The user may also apply the Flask to themselves freely as if it were on the Belt.",
+      "Cost": "50 + 1/2 Base Cost"
+    },
+    "text": "Effect: The weapon may be loaded with a single Flask. When it hits a target, it may apply the falsk to them. The Flask is expended. The user may also apply the Flask to themselves freely as if it were on the Belt. · Cost: 50 + 1/2 Base Cost",
+    "nameEs": "Dispensador",
+    "textEs": "Efecto: El arma puede cargarse con un Frasco. Al impactar contra un objetivo, puede aplicarle el Frasco. El Frasco se consume. El usuario también puede aplicarse el Frasco libremente como si estuviera en el Cinturón. · Coste: 50 + 1/2 del Coste Base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-sorcerous-92",
+    "name": "Sorcerous",
+    "category": "Modifeir",
+    "page": 92,
+    "pdfPage": 93,
+    "stats": {
+      "Effect": "The weapon may deliver spells to the frist target of an attack. Soul spent on the spell is added to the attack roll. The spell’s range is limited to the weapon’s if the spell’s is greater.",
+      "Cost": "100 + 1/2 Base Cost"
+    },
+    "text": "Effect: The weapon may deliver spells to the frist target of an attack. Soul spent on the spell is added to the attack roll. The spell’s range is limited to the weapon’s if the spell’s is greater. · Cost: 100 + 1/2 Base Cost",
+    "nameEs": "Hechicero",
+    "textEs": "Efecto: El arma puede lanzar hechizos al primer objetivo de un ataque. El Soul gastado en el hechizo se suma a la tirada de ataque. El alcance del hechizo se limita al del arma si este es mayor. · Coste: 100 + 1/2 del Coste Base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-razor-92",
+    "name": "Razor",
+    "category": "Modifeir",
+    "page": 92,
+    "pdfPage": 93,
+    "stats": {
+      "Effect": "A weapon with this modifeir infilcts a -1 die penalty to attempts to Soak its damage.",
+      "Cost": "50 + 1/2 Base Cost"
+    },
+    "text": "Effect: A weapon with this modifeir infilcts a -1 die penalty to attempts to Soak its damage. · Cost: 50 + 1/2 Base Cost",
+    "nameEs": "Navaja",
+    "textEs": "Efecto: Un arma con este modificador inflige una penalización de -1 dado a los intentos de absorber su daño. • Coste: 50 + 1/2 del coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-balanced-92",
+    "name": "Balanced",
+    "category": "Modifeir",
+    "page": 92,
+    "pdfPage": 93,
+    "stats": {
+      "Effect": "If the weapon this modifeir is applied to already has range 3 or higher, increase its range by 1. It gains the Sling weapon type if it did not have it already.",
+      "Cost": "50 + 1/2 Base Cost"
+    },
+    "text": "Effect: If the weapon this modifeir is applied to already has range 3 or higher, increase its range by 1. It gains the Sling weapon type if it did not have it already. · Cost: 50 + 1/2 Base Cost",
+    "nameEs": "Equilibrado",
+    "textEs": "Efecto: Si el arma a la que se aplica este modificador ya tiene un alcance de 3 o superior, aumenta su alcance en 1. Adquiere el tipo de arma Honda si no lo tenía ya. • Coste: 50 + 1/2 del coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-dreamforged-92",
+    "name": "Dreamforged",
+    "category": "Modifeir",
+    "page": 92,
+    "pdfPage": 93,
+    "stats": {
+      "Effect": "The weapon can harm semicorporeal targets and spirits normally. Slings, Slingshots, and Slingapults with this modifeir have 3 Dreamforged Ammunition. It must be re-collected after combat or recreated at the cost of 1 Essence apiece.",
+      "Cost": "100 + 1/2 Base Cost"
+    },
+    "text": "Effect: The weapon can harm semicorporeal targets and spirits normally. Slings, Slingshots, and Slingapults with this modifeir have 3 Dreamforged Ammunition. It must be re-collected after combat or recreated at the cost of 1 Essence apiece. · Cost: 100 + 1/2 Base Cost",
+    "nameEs": "Forjado en sueños",
+    "textEs": "Efecto: El arma puede dañar objetivos semicorpóreos y espíritus con normalidad. Las Hondas, Tirachinas y Tirachinas con este modificador tienen 3 Munición Forjada en sueños. Debe recogerse de nuevo tras el combate o recrearse a un coste de 1 Esencia por unidad. • Coste: 100 + 1/2 del coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-beast-slaying-92",
+    "name": "Beast-Slaying",
+    "category": "Modifeir",
+    "page": 92,
+    "pdfPage": 93,
+    "stats": {
+      "Effect": "This weapon deals a falt 2 additional damage to Feral creatures. Weapon has +1 Bulk.",
+      "Cost": "100 + 1/2 Base Cost"
+    },
+    "text": "Effect: This weapon deals a falt 2 additional damage to Feral creatures. Weapon has +1 Bulk. · Cost: 100 + 1/2 Base Cost",
+    "nameEs": "Matabestias",
+    "textEs": "Efecto: Esta arma inflige 2 puntos de daño adicionales a las criaturas salvajes. El arma tiene +1 a Bulk. • Coste: 100 + 1/2 del coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-brutal-93",
+    "name": "Brutal",
+    "category": "Modifeir",
+    "page": 93,
+    "pdfPage": 94,
+    "stats": {
+      "Effect": "This weapon is barbed or serrated, and catches when the victim struggles. If the target dedicates extra Stamina to defend against it, the attack deals +1 damage. Enemies grappled by a brutal weapon suffer 2 soakable damage each time they attempt to break free from the grapple.",
+      "Cost": "50 + 1/2 Base Cost"
+    },
+    "text": "Effect: This weapon is barbed or serrated, and catches when the victim struggles. If the target dedicates extra Stamina to defend against it, the attack deals +1 damage. Enemies grappled by a brutal weapon suffer 2 soakable damage each time they attempt to break free from the grapple. · Cost: 50 + 1/2 Base Cost",
+    "nameEs": "Brutal",
+    "textEs": "Efecto: Esta arma tiene púas o estrías y atrapa a la víctima cuando se resiste. Si el objetivo invierte Stamina adicionales para defenderse, el ataque inflige +1 de daño. Los enemigos apresados ​​por un arma brutal sufren 2 puntos de daño absorbibles cada vez que intentan liberarse. • Coste: 50 + 1/2 del coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-culling-93",
+    "name": "Culling",
+    "category": "Modifeir",
+    "page": 93,
+    "pdfPage": 94,
+    "stats": {
+      "Effect": "This weapon is designed to slice through unprotected felsh. It has +1 base damage, but is not very effective against shells. Soak rolls against this weapon treat results of 4+ as successes.",
+      "Cost": "50 + 1/2 Base Cost"
+    },
+    "text": "Effect: This weapon is designed to slice through unprotected felsh. It has +1 base damage, but is not very effective against shells. Soak rolls against this weapon treat results of 4+ as successes. · Cost: 50 + 1/2 Base Cost",
+    "nameEs": "Exterminio",
+    "textEs": "Efecto: Esta arma está diseñada para atravesar la carne desprotegida. Tiene +1 de daño base, pero no es muy efectiva contra caparazones. Las tiradas de resistencia contra esta arma consideran los resultados de 4 o más como éxitos. • Coste: 50 + 1/2 del coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "upgrade-honed-93",
+    "name": "Honed",
+    "category": "Upgrade",
+    "page": 93,
+    "pdfPage": 94,
+    "stats": {
+      "Quality": "+1",
+      "Requisites": "Not Worn",
+      "Cost": "100 + Base Cost, 1 Pale Ore"
+    },
+    "text": "Quality: +1 · Requisites: Not Worn · Cost: 100 + Base Cost, 1 Pale Ore",
+    "nameEs": "Afilado",
+    "textEs": "Quality: +1 • Requisitos: No desgastado • Coste: 100 + coste base, 1 mineral pálido",
+    "categoryEs": "Mejoras"
+  },
+  {
+    "id": "upgrade-channeled-93",
+    "name": "Channeled",
+    "category": "Upgrade",
+    "page": 93,
+    "pdfPage": 94,
+    "stats": {
+      "Quality": "+2",
+      "Requisites": "Honed",
+      "Cost": "200 + Base Cost, 2 Pale Ore"
+    },
+    "text": "Quality: +2 · Requisites: Honed · Cost: 200 + Base Cost, 2 Pale Ore",
+    "nameEs": "Canalizado",
+    "textEs": "Quality: +2 • Requisitos: Afilado • Coste: 200 + coste base, 2 minerales pálidos",
+    "categoryEs": "Mejoras"
+  },
+  {
+    "id": "upgrade-coiled-93",
+    "name": "Coiled",
+    "category": "Upgrade",
+    "page": 93,
+    "pdfPage": 94,
+    "stats": {
+      "Quality": "+3",
+      "Requisites": "Channeled",
+      "Cost": "400 + Base Cost, 3 Pale Ore"
+    },
+    "text": "Quality: +3 · Requisites: Channeled · Cost: 400 + Base Cost, 3 Pale Ore",
+    "nameEs": "Enrollado",
+    "textEs": "Quality: +3 • Requisitos: Canalizado • Coste: 400 + coste base, 3 minerales pálidos",
+    "categoryEs": "Mejoras"
+  },
+  {
+    "id": "upgrade-pure-93",
+    "name": "Pure",
+    "category": "Upgrade",
+    "page": 93,
+    "pdfPage": 94,
+    "stats": {
+      "Quality": "+4",
+      "Requisites": "Coiled",
+      "Cost": "800 + Base Cost, 4 Pale Ore"
+    },
+    "text": "Quality: +4 · Requisites: Coiled · Cost: 800 + Base Cost, 4 Pale Ore",
+    "nameEs": "Puro",
+    "textEs": "Quality: +4 • Requisitos: Enrollado • Coste: 800 + Coste Base, 4 Minerales Pálidos",
+    "categoryEs": "Mejoras"
+  },
+  {
+    "id": "upgrade-hardened-94",
+    "name": "Hardened",
+    "category": "Upgrade",
+    "page": 94,
+    "pdfPage": 95,
+    "stats": {
+      "Quality": "+1",
+      "Requisites": "Not Worn",
+      "Cost": "2x Base Cost, 1 Pale Ore"
+    },
+    "text": "Quality: +1 · Requisites: Not Worn · Cost: 2x Base Cost, 1 Pale Ore",
+    "nameEs": "Endurecido",
+    "textEs": "Quality: +1 · Requisitos: No usado · Coste: 2x Coste Base, 1 Mineral Pálido",
+    "categoryEs": "Mejoras"
+  },
+  {
+    "id": "upgrade-adamant-94",
+    "name": "Adamant",
+    "category": "Upgrade",
+    "page": 94,
+    "pdfPage": 95,
+    "stats": {
+      "Quality": "+2",
+      "Requisites": "Hardened",
+      "Cost": "4x Base Cost, 2 Pale Ore"
+    },
+    "text": "Quality: +2 · Requisites: Hardened · Cost: 4x Base Cost, 2 Pale Ore",
+    "nameEs": "Adamant",
+    "textEs": "Quality: +2 · Requisitos: Endurecido · Coste: 4x Coste Base, 2 Minerales Pálidos",
+    "categoryEs": "Mejoras"
+  },
+  {
+    "id": "shield-button-shield-94",
+    "name": "Button Shield",
+    "category": "Shield",
+    "page": 94,
+    "pdfPage": 95,
+    "stats": {
+      "Quality": "1",
+      "Bulk": "Light",
+      "Cost": "50"
+    },
+    "text": "Quality: 1 · Bulk: Light · Cost: 50 If the bearer of this shield has Grace equal to or higher than their Might, they may add an extra die to their parry attempts with the shield.",
+    "nameEs": "Escudo de Botón",
+    "textEs": "Quality: 1 · Bulk: Ligero · Coste: 50 Si el portador de este escudo tiene Grace igual o superior a su Might, puede añadir un dado extra a sus intentos de parada con el escudo.",
+    "categoryEs": "Escudos"
+  },
+  {
+    "id": "shield-coin-shield-94",
+    "name": "Coin Shield",
+    "category": "Shield",
+    "page": 94,
+    "pdfPage": 95,
+    "stats": {
+      "Quality": "3",
+      "Bulk": "1",
+      "Cost": "100"
+    },
+    "text": "Quality: 3 · Bulk: 1 · Cost: 100 No additional effect.",
+    "nameEs": "Escudo de Moneda",
+    "textEs": "Quality: 3 · Bulk: 1 · Coste: 100 Sin efecto adicional.",
+    "categoryEs": "Escudos"
+  },
+  {
+    "id": "shield-wing-shield-94",
+    "name": "Wing Shield",
+    "category": "Shield",
+    "page": 94,
+    "pdfPage": 95,
+    "stats": {
+      "Quality": "2",
+      "Bulk": "1",
+      "Cost": "150"
+    },
+    "text": "Quality: 2 · Bulk: 1 · Cost: 150 The bearer is treated as having 1/4 cover from ranged attacks, and receives no penalty to parry them.",
+    "nameEs": "Escudo Alado",
+    "textEs": "Quality: 2 · Bulk: 1 · Coste: 150 El portador tiene una cobertura de 1/4 contra ataques a distancia y no recibe penalización al pararlos.",
+    "categoryEs": "Escudos"
+  },
+  {
+    "id": "shield-carapace-shield-94",
+    "name": "Carapace Shield",
+    "category": "Shield",
+    "page": 94,
+    "pdfPage": 95,
+    "stats": {
+      "Quality": "0",
+      "Bulk": "2",
+      "Cost": "200"
+    },
+    "text": "Quality: 0 · Bulk: 2 · Cost: 200 The bearer of this shield, at the end of their turn, may choose a side of the square(s) they occupy. This shield acts as a wall along that side of the bug until they choose to end this effect. The side the shield is facing may be changed off-turn for 1 Stamina. This shield weighs 3 Bulk for Large sized bugs. Attacks against the shield may be parried using the shield. Carapace shields have a Durability score of 4, plus their Quality, an Absorption of 4, and a Soak score of 3. Weapon damage to this shield is dealt to Durability instead of Quality.",
+    "nameEs": "Escudo de Caparazón",
+    "textEs": "Quality: 0 · Bulk: 2 · Coste: 200 El portador de este escudo, al final de su turno, puede elegir un lado de la(s) casilla(s) que ocupa. Este escudo actúa como una barrera a lo largo de ese lado del insecto hasta que decida finalizar este efecto. El lado hacia el que apunta el escudo puede cambiarse fuera de turno por 1 Stamina. Este escudo pesa 3 Bulk para insectos de tamaño grande. Los ataques contra el escudo pueden ser parados usando el escudo. Los escudos de caparazón tienen una puntuación de Durabilidad de 4, más su Quality, una Absorción de 4 y una puntuación de Resistencia de 3. El daño de arma a este escudo se inflige a la Durabilidad en lugar de a Quality.",
+    "categoryEs": "Escudos"
+  },
+  {
+    "id": "modifeir-worn-95",
+    "name": "Worn",
+    "category": "Modifeir",
+    "page": 95,
+    "pdfPage": 96,
+    "stats": {
+      "Effect": "The shield has -1 Quality. Upgrading a worn shield to a standard shield only costs half as much as that shield's price.",
+      "Cost": "Shield cost is halved"
+    },
+    "text": "Effect: The shield has -1 Quality. Upgrading a worn shield to a standard shield only costs half as much as that shield's price. · Cost: Shield cost is halved",
+    "nameEs": "Desgastada",
+    "textEs": "Efecto: El escudo tiene -1 Quality. Mejorar un escudo desgastado a uno estándar cuesta solo la mitad de su precio. · Coste: El coste del escudo se reduce a la mitad.",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-lightened-95",
+    "name": "Lightened",
+    "category": "Modifeir",
+    "page": 95,
+    "pdfPage": 96,
+    "stats": {
+      "Effect": "The shield has -1 Bulk and -1 Quality.",
+      "Cost": "100 + 1/2 Base Cost"
+    },
+    "text": "Effect: The shield has -1 Bulk and -1 Quality. · Cost: 100 + 1/2 Base Cost",
+    "nameEs": "Aligerado",
+    "textEs": "Efecto: El escudo tiene -1 Bulk y -1 Quality. · Coste: 100 + 1/2 del coste base.",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-fortifeid-95",
+    "name": "Fortifeid",
+    "category": "Modifeir",
+    "page": 95,
+    "pdfPage": 96,
+    "stats": {
+      "Effect": "The shield has +1 Bulk and +1 Quality.",
+      "Cost": "50 + 1/2 Base Cost"
+    },
+    "text": "Effect: The shield has +1 Bulk and +1 Quality. · Cost: 50 + 1/2 Base Cost",
+    "nameEs": "Fortifeid",
+    "textEs": "Efecto: El escudo tiene +1 Bulk y +1 Quality. · Coste: 50 + 1/2 del coste base.",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-spiked-95",
+    "name": "Spiked",
+    "category": "Modifeir",
+    "page": 95,
+    "pdfPage": 96,
+    "stats": {
+      "Effect": "When the wielder parries a valid attack with this shield, the attacker risks damage as though the wielder parried with spikes from the Spiky trait.",
+      "Cost": "50 + 1/2 Base Cost"
+    },
+    "text": "Effect: When the wielder parries a valid attack with this shield, the attacker risks damage as though the wielder parried with spikes from the Spiky trait. · Cost: 50 + 1/2 Base Cost",
+    "nameEs": "Spinked",
+    "textEs": "Efecto: Cuando el portador para un ataque válido con este escudo, el atacante corre el riesgo de sufrir daño como si el portador hubiera parado con las púas del rasgo Spiky. • Coste: 50 + 1/2 del coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-trick-95",
+    "name": "Trick",
+    "category": "Modifeir",
+    "page": 95,
+    "pdfPage": 96,
+    "stats": {
+      "Effect": "The shield may change shape into a weapon, chosen upon taking this modifeir, and back. This costs 1 Stamina. Its Bulk is equal to the higher of the two forms. The weapon's Quality is 1, plus any bonuses to shield Quality from other modifeirs.",
+      "Cost": "50 + Base Cost"
+    },
+    "text": "Effect: The shield may change shape into a weapon, chosen upon taking this modifeir, and back. This costs 1 Stamina. Its Bulk is equal to the higher of the two forms. The weapon's Quality is 1, plus any bonuses to shield Quality from other modifeirs. · Cost: 50 + Base Cost",
+    "nameEs": "Truco",
+    "textEs": "Efecto: El escudo puede transformarse en un arma, elegida al aplicar este modificador, y volver a su forma original. Esto cuesta 1 Stamina. Su Bulk es igual al valor más alto de las dos formas. El Quality del arma es 1, más cualquier bonificación al Quality del escudo proveniente de otros modificadores. • Coste: 50 + coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-pragmatic-95",
+    "name": "Pragmatic",
+    "category": "Modifeir",
+    "page": 95,
+    "pdfPage": 96,
+    "stats": {
+      "Effect": "This shield counts as a particular tool as well, chosen when applying this modifeir, and Quality equal to its shield Quality, to a minimum of 1.",
+      "Cost": "50 + 1/2 Base Cost"
+    },
+    "text": "Effect: This shield counts as a particular tool as well, chosen when applying this modifeir, and Quality equal to its shield Quality, to a minimum of 1. · Cost: 50 + 1/2 Base Cost",
+    "nameEs": "Pragmático",
+    "textEs": "Efecto: Este escudo también se considera una herramienta específica, elegida al aplicar este modificador, y su Quality es igual al Quality del escudo, con un mínimo de 1. • Coste: 50 + 1/2 del coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-balanced-95",
+    "name": "Balanced",
+    "category": "Modifeir",
+    "page": 95,
+    "pdfPage": 96,
+    "stats": {
+      "Effect": "When used to bash, this shield becomes a viable weapon. A shield with 2+ Bulk deals 4 damage, a shield with 1 Bulk deals 3 damage, a Light shield deals 2 damage. The weapon Quality of a shield used to attack in this way is equal to 1 plus any bonuses to the shield's Quality from Modifeirs or effects.",
+      "Cost": "50 + 1/2 Base Cost"
+    },
+    "text": "Effect: When used to bash, this shield becomes a viable weapon. A shield with 2+ Bulk deals 4 damage, a shield with 1 Bulk deals 3 damage, a Light shield deals 2 damage. The weapon Quality of a shield used to attack in this way is equal to 1 plus any bonuses to the shield's Quality from Modifeirs or effects. · Cost: 50 + 1/2 Base Cost",
+    "nameEs": "Equilibrado",
+    "textEs": "Efecto: Al usarse para golpear, este escudo se convierte en un arma viable. Un escudo con 2+ Bulk inflige 4 de daño, un escudo con 1 Bulk inflige 3 de daño, un escudo ligero inflige 2 de daño. El Quality del arma de un escudo usado para atacar de esta manera es igual a 1 más cualquier bonificación al Quality del escudo por modificadores o efectos. · Coste: 50 + 1/2 del coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-refelctive-95",
+    "name": "Refelctive",
+    "category": "Modifeir",
+    "page": 95,
+    "pdfPage": 96,
+    "stats": {
+      "Effect": "This shield may parry spells (and other spell-like attacks) and grants its bearer a single reroll when parrying spells or making an opposed Insight check to resist a magical effect.",
+      "Cost": "100 + 1/2 Base Cost"
+    },
+    "text": "Effect: This shield may parry spells (and other spell-like attacks) and grants its bearer a single reroll when parrying spells or making an opposed Insight check to resist a magical effect. · Cost: 100 + 1/2 Base Cost",
+    "nameEs": "Reflectivo",
+    "textEs": "Efecto: Este escudo puede parar hechizos (y otros ataques similares a hechizos) y otorga a su portador una repetición de tirada al parar hechizos o al realizar una prueba Insight enfrentada para resistir un efecto mágico. • Coste: 100 + 1/2 del coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "armor-light-armor-96",
+    "name": "Light Armor",
+    "category": "Armor",
+    "page": 96,
+    "pdfPage": 97,
+    "stats": {
+      "Maximum Durability": "5",
+      "Damage Reduction": "0",
+      "Bulk": "1",
+      "Cost": "100"
+    },
+    "text": "Maximum Durability: 5 · Damage Reduction: 0 · Bulk: 1 · Cost: 100 Grants +1 die to Soak, and +1 die reroll on Soak checks.",
+    "nameEs": "Armadura ligera",
+    "textEs": "Durabilidad máxima: 5 • Reducción de daño: 0 • Bulk: 1 • Coste: 100. Otorga +1 dado a la resistencia y +1 dado para repetir las tiradas de resistencia.",
+    "categoryEs": "Armaduras"
+  },
+  {
+    "id": "armor-medium-armor-96",
+    "name": "Medium Armor",
+    "category": "Armor",
+    "page": 96,
+    "pdfPage": 97,
+    "stats": {
+      "Maximum Durability": "7",
+      "Damage Reduction": "1",
+      "Bulk": "2",
+      "Cost": "200"
+    },
+    "text": "Maximum Durability: 7 · Damage Reduction: 1 · Bulk: 2 · Cost: 200 Grants +1 die to Soak. When taking the dash or jump action, the distance decreases by 1.",
+    "nameEs": "Armadura media",
+    "textEs": "Durabilidad máxima: 7 • Reducción de daño: 1 • Bulk: 2 • Coste: 200. Otorga +1 dado a la resistencia. Al realizar la acción de correr o saltar, la distancia disminuye en 1.",
+    "categoryEs": "Armaduras"
+  },
+  {
+    "id": "armor-heavy-armor-96",
+    "name": "Heavy Armor",
+    "category": "Armor",
+    "page": 96,
+    "pdfPage": 97,
+    "stats": {
+      "Maximum Durability": "9",
+      "Damage Reduction": "2",
+      "Bulk": "3",
+      "Cost": "400"
+    },
+    "text": "Maximum Durability: 9 · Damage Reduction: 2 · Bulk: 3 · Cost: 400 Grants +1 die to Soak. When taking the dash or jump action, the distance decreases by 1. Initiating a dodge or parry costs 1 additional Stamina.",
+    "nameEs": "Armadura Pesada",
+    "textEs": "Durabilidad Máxima: 9 · Reducción de Daño: 2 · Bulk: 3 · Coste: 400. Otorga +1 dado a la Resistencia. Al realizar la acción de correr o saltar, la distancia disminuye en 1. Iniciar una esquiva o parada cuesta 1 Stamina adicional.",
+    "categoryEs": "Armaduras"
+  },
+  {
+    "id": "modifeir-piecemeal-97",
+    "name": "Piecemeal",
+    "category": "Modifeir",
+    "page": 97,
+    "pdfPage": 98,
+    "stats": {
+      "Effect": "The armor has -1 Bulk and -2 Maximum Durability.",
+      "Cost": "-50 discount"
+    },
+    "text": "Effect: The armor has -1 Bulk and -2 Maximum Durability. · Cost: -50 discount",
+    "nameEs": "Reducido",
+    "textEs": "Efecto: La armadura tiene -1 Bulk y -2 de Durabilidad Máxima. · Coste: -50 de descuento",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-saddled-97",
+    "name": "Saddled",
+    "category": "Modifeir",
+    "page": 97,
+    "pdfPage": 98,
+    "stats": {
+      "Effect": "A single bug being carried by the wearer is treated as 2 Bulk lighter.",
+      "Cost": "25"
+    },
+    "text": "Effect: A single bug being carried by the wearer is treated as 2 Bulk lighter. · Cost: 25",
+    "nameEs": "Ensillado",
+    "textEs": "Efecto: Un solo insecto que lleva el portador pesa 2 Bulk menos. • Coste: 25",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-durable-97",
+    "name": "Durable",
+    "category": "Modifeir",
+    "page": 97,
+    "pdfPage": 98,
+    "stats": {
+      "Effect": "The armor has +1 Bulk and +2 Maximum Durability.",
+      "Cost": "50"
+    },
+    "text": "Effect: The armor has +1 Bulk and +2 Maximum Durability. · Cost: 50",
+    "nameEs": "Duradero",
+    "textEs": "Efecto: La armadura tiene +1 a Bulk y +2 a Durabilidad Máxima. • Coste: 50",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-padded-97",
+    "name": "Padded",
+    "category": "Modifeir",
+    "page": 97,
+    "pdfPage": 98,
+    "stats": {
+      "Effect": "The wearer gains an additional +1 die to Soak. Cannot be taken with Weighted or Spiked.",
+      "Cost": "70"
+    },
+    "text": "Effect: The wearer gains an additional +1 die to Soak. Cannot be taken with Weighted or Spiked. · Cost: 70",
+    "nameEs": "Acolchado",
+    "textEs": "Efecto: El portador obtiene un dado adicional de +1 a Absorción. No se puede combinar con Pesado ni con Púas. • Coste: 70",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-weighted-97",
+    "name": "Weighted",
+    "category": "Modifeir",
+    "page": 97,
+    "pdfPage": 98,
+    "stats": {
+      "Effect": "The armor has +1 Bulk. The wearer gains the Slam Trait, which has 1 Quality, or 0 if the armor is broken. Cannot be taken with Padded or Spiked.",
+      "Cost": "100"
+    },
+    "text": "Effect: The armor has +1 Bulk. The wearer gains the Slam Trait, which has 1 Quality, or 0 if the armor is broken. Cannot be taken with Padded or Spiked. · Cost: 100",
+    "nameEs": "Pesado",
+    "textEs": "Efecto: La armadura tiene +1 a Bulk. El portador obtiene el rasgo Golpe, que otorga 1 a Quality, o 0 si la armadura se rompe. No se puede combinar con Acolchado ni con Púas. • Coste: 100",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-spiked-97",
+    "name": "Spiked",
+    "category": "Modifeir",
+    "page": 97,
+    "pdfPage": 98,
+    "stats": {
+      "Effect": "The wearer gains the Spiky trait, which has 1 Quality, or 0 if the armor is broken. Cannot be taken with Weighted or Padded.",
+      "Cost": "150"
+    },
+    "text": "Effect: The wearer gains the Spiky trait, which has 1 Quality, or 0 if the armor is broken. Cannot be taken with Weighted or Padded. · Cost: 150",
+    "nameEs": "Spinked",
+    "textEs": "Efecto: El portador obtiene el rasgo Espinoso, que otorga 1 Quality, o 0 si la armadura está rota. No se puede combinar con los rasgos Pesado o Acolchado. • Coste: 150",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-x-proofed-97",
+    "name": "X-Proofed",
+    "category": "Modifeir",
+    "page": 97,
+    "pdfPage": 98,
+    "stats": {
+      "Effect": "The wearer gains the Damage Resistant trait towards the type of damage the armor is proofed against. For example, slashing damage, bludgeoning damage, or frie. These types of attacks must roll at least two 6s to damage the armor's Durability.",
+      "Cost": "100 + Base Cost"
+    },
+    "text": "Effect: The wearer gains the Damage Resistant trait towards the type of damage the armor is proofed against. For example, slashing damage, bludgeoning damage, or frie. These types of attacks must roll at least two 6s to damage the armor's Durability. · Cost: 100 + Base Cost",
+    "nameEs": "Protegido contra X",
+    "textEs": "Efecto: El portador obtiene el rasgo Resistente al daño contra el tipo de daño que la armadura está protegida. Por ejemplo, daño cortante, daño contundente o daño por fricción. Estos tipos de ataques deben obtener al menos dos 6 para dañar la Durabilidad de la armadura. • Coste: 100 + Coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "modifeir-lustrous-97",
+    "name": "Lustrous",
+    "category": "Modifeir",
+    "page": 97,
+    "pdfPage": 98,
+    "stats": {
+      "Effect": "The armor provides a bonus equal to its DR + 1 on opposed rolls to resist spell effects. Spell attacks may be Soaked with dice equal to the armor's DR + 1.",
+      "Cost": "300 + Base Cost"
+    },
+    "text": "Effect: The armor provides a bonus equal to its DR + 1 on opposed rolls to resist spell effects. Spell attacks may be Soaked with dice equal to the armor's DR + 1. · Cost: 300 + Base Cost",
+    "nameEs": "Brillante",
+    "textEs": "Efecto: La armadura proporciona una bonificación igual a su DR + 1 en las tiradas enfrentadas para resistir efectos de hechizos. Los ataques mágicos pueden absorberse con dados equivalentes al DR de la armadura + 1. · Coste: 300 + Coste base",
+    "categoryEs": "Modificadores"
+  },
+  {
+    "id": "focus-talisman-98",
+    "name": "Talisman",
+    "category": "Focus",
+    "page": 98,
+    "pdfPage": 99,
+    "stats": {
+      "Type": "-",
+      "Damage": "-",
+      "Range": "-",
+      "Hands": "0H",
+      "Bulk": "Light",
+      "Cost": "50"
+    },
+    "text": "Type: - · Damage: - · Range: - · Hands: 0H · Bulk: Light · Cost: 50 A talisman is worn, rather than wielded, and so requires no hands to function in any capacity. Wearing a talisman grants +1 reroll on resistance checks against magic.",
+    "nameEs": "Talismán",
+    "textEs": "Tipo: - · Daño: - · Alcance: - · Manos: 0H · Bulk: Ligero · Coste: 50 Un talismán se lleva puesto, no se empuña, por lo que no requiere manos para funcionar. Llevar un talismán otorga +1 a las tiradas de resistencia mágica.",
+    "categoryEs": "Focos"
+  },
+  {
+    "id": "focus-wand-98",
+    "name": "Wand",
+    "category": "Focus",
+    "page": 98,
+    "pdfPage": 99,
+    "stats": {
+      "Type": "Sling",
+      "Damage": "1",
+      "Range": "Range (5)",
+      "Hands": "1H",
+      "Bulk": "Light",
+      "Cost": "100"
+    },
+    "text": "Type: Sling · Damage: 1 · Range: Range (5) · Hands: 1H · Bulk: Light · Cost: 100 Wand attacks may use Insight to hit, and can be parried as ranged attacks. Their frist point of damage is magic damage. A spell contained in the wand may be cast using Grace in place of Insight while the wand is attuned, including opposed checks, spell range and duration.",
+    "nameEs": "Varita",
+    "textEs": "Tipo: Honda · Daño: 1 · Alcance: Alcance (5) · Manos: 1H · Bulk: Ligero · Coste: 100 Los ataques con varita pueden usar Insight para impactar y pueden ser parados como ataques a distancia. Su primer punto de daño es daño mágico. Un hechizo contenido en la varita puede lanzarse usando Grace en lugar de Insight mientras la varita esté sintonizada, incluyendo tiradas enfrentadas, alcance y duración del hechizo.",
+    "categoryEs": "Focos"
+  },
+  {
+    "id": "focus-sceptre-98",
+    "name": "Sceptre",
+    "category": "Focus",
+    "page": 98,
+    "pdfPage": 99,
+    "stats": {
+      "Type": "Tusk",
+      "Damage": "1",
+      "Range": "Melee",
+      "Hands": "1H",
+      "Bulk": "1",
+      "Cost": "100"
+    },
+    "text": "Type: Tusk · Damage: 1 · Range: Melee · Hands: 1H · Bulk: 1 · Cost: 100 May deliver Touch spells at Reach, adding its Quality to the spell’s attack roll. While the sceptre is attuned, spells have +1 reroll per Quality on opposed rolls to overcome resistance.",
+    "nameEs": "Cetro",
+    "textEs": "Tipo: Colmillo · Daño: 1 · Alcance: Cuerpo a cuerpo · Manos: 1H · Bulk: 1 · Coste: 100 Puede lanzar conjuros de Toque a Alcance, añadiendo su Quality a la tirada de ataque del conjuro. Mientras el cetro esté sintonizado, los conjuros tienen +1 de repetición de tirada por cada Quality en tiradas enfrentadas para superar la resistencia.",
+    "categoryEs": "Focos"
+  },
+  {
+    "id": "focus-staff-98",
+    "name": "Staff",
+    "category": "Focus",
+    "page": 98,
+    "pdfPage": 99,
+    "stats": {
+      "Type": "Nail",
+      "Damage": "1",
+      "Range": "Melee",
+      "Hands": "2H",
+      "Bulk": "1",
+      "Cost": "100"
+    },
+    "text": "Type: Nail · Damage: 1 · Range: Melee · Hands: 2H · Bulk: 1 · Cost: 100 A bug may adorn the head of a staff with an ornament aligned to a particular Mystic Path. This costs 100 and a camp action of work. Spells stored of the same Path as its ornament may be cast with 1 Diffciulty of modifciation for free. This may exceed the normal capacity of the Staff, and the maximum Diffciulty the wielder can cast at.",
+    "nameEs": "Báculo",
+    "textEs": "Tipo: Clavo · Daño: 1 · Alcance: Cuerpo a cuerpo · Manos: 2H · Bulk: 1 · Coste: 100 Un insecto puede adornar la cabeza de un báculo con un ornamento alineado con una Senda Mística particular. Esto cuesta 100 y una acción de campamento de trabajo. Los conjuros almacenados del mismo Camino que su ornamento pueden lanzarse con 1 de dificultad de modificación gratis. Esto puede exceder la capacidad normal del Bastón y la dificultad máxima a la que el portador puede lanzar.",
+    "categoryEs": "Focos"
+  },
+  {
+    "id": "food-raw-plant-99",
+    "name": "Raw Plant",
+    "category": "Food",
+    "page": 99,
+    "pdfPage": 100,
+    "stats": {
+      "Belly per serving": "5",
+      "Bulk per serving": "0.5",
+      "Cost per serving": "1"
+    },
+    "text": "Belly per serving: 5 · Bulk per serving: 0.5 · Cost per serving: 1 Every fvie rests, halve this food's Belly value and roll a d6. On a 1, it now causes 1 poison DoT.",
+    "nameEs": "Planta cruda",
+    "textEs": "Belly por ración: 5 · Bulk por ración: 0,5 · Coste por ración: 1 Cada cinco descansos, reduce a la mitad el valor Belly de este alimento y tira un d6. Con un 1, ahora causa 1 punto de veneno DoT.",
+    "categoryEs": "Alimentos"
+  },
+  {
+    "id": "food-raw-meat-99",
+    "name": "Raw Meat",
+    "category": "Food",
+    "page": 99,
+    "pdfPage": 100,
+    "stats": {
+      "Belly per serving": "10",
+      "Bulk per serving": "0.25",
+      "Cost per serving": "5"
+    },
+    "text": "Belly per serving: 10 · Bulk per serving: 0.25 · Cost per serving: 5 Every fvie rests, halve this food's Belly value and roll a d6. On a 1, it now causes 1 poison DoT.",
+    "nameEs": "Carne cruda",
+    "textEs": "Belly por ración: 10 · Bulk por ración: 0,25 · Coste por ración: 5 Cada vez que un animal descansa, reduce a la mitad el valor Belly de este alimento y tira un dado de seis caras (d6). Si sale un 1, causa 1 punto de envenenamiento DoT.",
+    "categoryEs": "Alimentos"
+  },
+  {
+    "id": "food-raw-fungus-99",
+    "name": "Raw Fungus",
+    "category": "Food",
+    "page": 99,
+    "pdfPage": 100,
+    "stats": {
+      "Belly per serving": "10",
+      "Bulk per serving": "0.25",
+      "Cost per serving": "6"
+    },
+    "text": "Belly per serving: 10 · Bulk per serving: 0.25 · Cost per serving: 6 Every fvie rests, halve this food's Belly value and roll a d6. On a 1, it now causes 1 poison DoT.",
+    "nameEs": "Hongos crudos",
+    "textEs": "Belly por ración: 10 · Bulk por ración: 0,25 · Coste por ración: 6 Cada vez que un animal descansa, reduce a la mitad el valor Belly de este alimento y tira un dado de seis caras (d6). Si sale un 1, causa 1 punto de envenenamiento DoT.",
+    "categoryEs": "Alimentos"
+  },
+  {
+    "id": "food-plant-ration-99",
+    "name": "Plant Ration",
+    "category": "Food",
+    "page": 99,
+    "pdfPage": 100,
+    "stats": {
+      "Belly per serving": "6",
+      "Bulk per serving": "0.25",
+      "Cost per serving": "2"
+    },
+    "text": "Belly per serving: 6 · Bulk per serving: 0.25 · Cost per serving: 2 Rations don’t spoil over time.",
+    "nameEs": "Ración de vegetales",
+    "textEs": "Belly por ración: 6 · Bulk por ración: 0,25 · Coste por ración: 2. Las raciones no se estropean con el tiempo.",
+    "categoryEs": "Alimentos"
+  },
+  {
+    "id": "food-meat-ration-99",
+    "name": "Meat Ration",
+    "category": "Food",
+    "page": 99,
+    "pdfPage": 100,
+    "stats": {
+      "Belly per serving": "15",
+      "Bulk per serving": "0.2",
+      "Cost per serving": "10"
+    },
+    "text": "Belly per serving: 15 · Bulk per serving: 0.2 · Cost per serving: 10 Rations don’t spoil over time.",
+    "nameEs": "Ración de carne",
+    "textEs": "Belly por ración: 15 · Bulk por ración: 0,2 · Coste por ración: 10. Las raciones no se estropean con el tiempo.",
+    "categoryEs": "Alimentos"
+  },
+  {
+    "id": "food-fungal-ration-99",
+    "name": "Fungal Ration",
+    "category": "Food",
+    "page": 99,
+    "pdfPage": 100,
+    "stats": {
+      "Belly per serving": "10",
+      "Bulk per serving": "0.2",
+      "Cost per serving": "10"
+    },
+    "text": "Belly per serving: 10 · Bulk per serving: 0.2 · Cost per serving: 10 Rations don’t spoil over time.",
+    "nameEs": "Ración de hongos",
+    "textEs": "Belly por ración: 10 · Bulk por ración: 0,2 · Coste por ración: 10. Las raciones no se estropean con el tiempo.",
+    "categoryEs": "Alimentos"
+  },
+  {
+    "id": "food-nectar-100",
+    "name": "Nectar",
+    "category": "Food",
+    "page": 100,
+    "pdfPage": 101,
+    "stats": {
+      "Belly per serving": "10",
+      "Bulk per serving": "0.5",
+      "Cost per serving": "15"
+    },
+    "text": "Belly per serving: 10 · Bulk per serving: 0.5 · Cost per serving: 15 Nectar spoils after one scene outside of its fol wer. Carnivores gain no benefit from eating Nectar.",
+    "nameEs": "Néctar",
+    "textEs": "Belly por ración: 10 · Bulk por ración: 0.5 · Coste por ración: 15. El néctar se estropea tras una escena fuera de su hábitat. Los carnívoros no obtienen ningún beneficio al consumirlo.",
+    "categoryEs": "Alimentos"
+  },
+  {
+    "id": "food-honey-100",
+    "name": "Honey",
+    "category": "Food",
+    "page": 100,
+    "pdfPage": 101,
+    "stats": {
+      "Belly per serving": "20",
+      "Bulk per serving": "0.5",
+      "Cost per serving": "50"
+    },
+    "text": "Belly per serving: 20 · Bulk per serving: 0.5 · Cost per serving: 50 Grants 1 Glory Stamina when eaten, which fades when the bug next rests.",
+    "nameEs": "Miel",
+    "textEs": "Belly por ración: 20 · Bulk por ración: 0.5 · Coste por ración: 50. Otorga 1 punto de Gloria Stamina al consumirlo, efecto que desaparece cuando el insecto vuelve a descansar.",
+    "categoryEs": "Alimentos"
+  },
+  {
+    "id": "food-ambrosia-100",
+    "name": "Ambrosia",
+    "category": "Food",
+    "page": 100,
+    "pdfPage": 101,
+    "stats": {
+      "Belly per serving": "All",
+      "Bulk per serving": "Light",
+      "Cost per serving": "Priceless"
+    },
+    "text": "Belly per serving: All · Bulk per serving: Light · Cost per serving: Priceless The food of the gods, Ambrosia is a divine experience to consume. It fully restores a bug as if they had a full rest, and fully restores Belly.",
+    "nameEs": "Ambrosía",
+    "textEs": "Belly por ración: Todos · Bulk por ración: Luz · Coste por ración: Incalculable. El alimento de los dioses, la ambrosía es una experiencia divina. Restaura completamente a un insecto como si hubiera descansado por completo, y restaura completamente Belly.",
+    "categoryEs": "Alimentos"
+  },
+  {
+    "id": "potion-greyseed-extract-100",
+    "name": "Greyseed Extract",
+    "category": "Potion",
+    "page": 100,
+    "pdfPage": 101,
+    "stats": {
+      "Rarity": "Common",
+      "Strain": "1",
+      "Cost": "25"
+    },
+    "text": "Rarity: Common · Strain: 1 · Cost: 25 The user gains 2 Glory Hearts for the rest of the scene, which are lost frist. Also infilcts a -1 die penalty to Might and Grace checks for as long as the Hearts last. Overdose: The user's Stamina becomes 0 and they fall unconscious. 1 Stamina is restored each turn. When the user reaches 3 Stamina, they become conscious.",
+    "nameEs": "Extracto de Semilla Gris",
+    "textEs": "Rareza: Común · Variedad: 1 · Coste: 25 El usuario obtiene 2 Heart de Gloria durante el resto de la escena, que se pierden primero. También inflige una penalización de -1 dado a las tiradas de Might y Grace mientras duren los Corazones. Sobredosis: El Stamina del usuario se reduce a 0 y cae inconsciente. Se restaura 1 Stamina por turno. Cuando el usuario alcanza 3 Stamina, recupera la consciencia.",
+    "categoryEs": "Pociones"
+  },
+  {
+    "id": "potion-sacred-water-100",
+    "name": "Sacred Water",
+    "category": "Potion",
+    "page": 100,
+    "pdfPage": 101,
+    "stats": {
+      "Rarity": "Common",
+      "Strain": "-",
+      "Cost": "25"
+    },
+    "text": "Rarity: Common · Strain: - · Cost: 25 The user ignores Overdose effects for the rest of the scene.",
+    "nameEs": "Agua Sagrada",
+    "textEs": "Rareza: Común · Variedad: - · Coste: 25 El usuario ignora los efectos de Sobredosis durante el resto de la escena.",
+    "categoryEs": "Pociones"
+  },
+  {
+    "id": "potion-filtered-murksap-100",
+    "name": "Filtered Murksap",
+    "category": "Potion",
+    "page": 100,
+    "pdfPage": 101,
+    "stats": {
+      "Rarity": "Common",
+      "Strain": "1",
+      "Cost": "25"
+    },
+    "text": "Rarity: Common · Strain: 1 · Cost: 25 The user gains a +2 die bonus to Insight and Focus checks for the rest of the scene. Overdose: The user loses 1 Soul. If they have no Soul, they lose 1 Heart instead.",
+    "nameEs": "Savia Turbia Filtrada",
+    "textEs": "Rareza: Común · Variedad: 1 · Coste: 25 El usuario obtiene un bonificador de +2 dados a las pruebas de Insight y Concentración durante el resto de la escena. Sobredosis: El usuario pierde 1 Soul. Si no tiene Soul, pierde 1 Heart en su lugar.",
+    "categoryEs": "Pociones"
+  },
+  {
+    "id": "potion-windweald-mint-100",
+    "name": "Windweald Mint",
+    "category": "Potion",
+    "page": 100,
+    "pdfPage": 101,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Strain": "1",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Strain: 1 · Cost: 50 The user suffers a -2 die penalty to all checks, but Insight checks to resist mental spells have 2 automatic successes, until the end of the scene. Overdose: Until the end of the scene, the user hallucinates and loses all sense but touch.",
+    "nameEs": "Menta de Windweald",
+    "textEs": "Rareza: Poco común · Cepa: 1 · Coste: 50 El usuario sufre una penalización de -2 dados a todas las tiradas, pero las tiradas de Insight para resistir conjuros mentales tienen 2 éxitos automáticos hasta el final de la escena. Sobredosis: Hasta el final de la escena, el usuario alucina y pierde todos los sentidos excepto el tacto.",
+    "categoryEs": "Pociones"
+  },
+  {
+    "id": "potion-octopamine-101",
+    "name": "Octopamine",
+    "category": "Potion",
+    "page": 101,
+    "pdfPage": 102,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Strain": "1",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Strain: 1 · Cost: 50 Makes its user Berserk, as per the Berserk Weapon Art. After the rage ends, the user loses 1 Soul. Overdose: The bug loses the ability to discern friend from foe. For 3 rounds they attack whichever target is nearest, even after it has died.",
+    "nameEs": "Octopamina",
+    "textEs": "Rareza: Poco común · Cepa: 1 · Coste: 50 Hace que su usuario entre en estado de furia, según la Habilidad de Arma de Furia. Tras finalizar la furia, el usuario pierde 1 Soul. Sobredosis: El insecto pierde la capacidad de distinguir entre amigos y enemigos. Durante 3 asaltos ataca al objetivo más cercano, incluso después de que haya muerto.",
+    "categoryEs": "Pociones"
+  },
+  {
+    "id": "potion-spiderbite-101",
+    "name": "Spiderbite",
+    "category": "Potion",
+    "page": 101,
+    "pdfPage": 102,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Strain": "1",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Strain: 1 · Cost: 50 The user suffers 1 Paralytic Venom, and Paralytic Venom can no longer degrade over time or be burned off for the rest of the scene. During that time however, all incoming poisons have their DoT or Debuff level reduced to 1. Overdose: The user cannot spend Stamina to burn off DoT until the end of the scene.",
+    "nameEs": "Mordisco de araña",
+    "textEs": "Rareza: Poco común · Cepa: 1 · Coste: 50 El usuario sufre 1 punto de Veneno paralizante, y este veneno ya no se degrada con el tiempo ni se elimina durante el resto de la escena. Sin embargo, durante ese tiempo, el DoT o el nivel de Debuff de todos los venenos entrantes se reduce a 1. Sobredosis: El usuario no puede gastar Stamina para eliminar DoT hasta el final de la escena.",
+    "categoryEs": "Pociones"
+  },
+  {
+    "id": "potion-icevein-root-powder-101",
+    "name": "Icevein Root Powder",
+    "category": "Potion",
+    "page": 101,
+    "pdfPage": 102,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Strain": "1",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Strain: 1 · Cost: 50 The user gains 1 Damage Reduction for 3 rounds. Overdose: The user loses 1 Stamina. If they have no Stamina, they take 1 Off-Balance.",
+    "nameEs": "Polvo de raíz de vena de hielo",
+    "textEs": "Rareza: Poco común · Tensión: 1 · Coste: 50 El usuario obtiene 1 Reducción de daño durante 3 rondas. Sobredosis: El usuario pierde 1 Stamina. Si no tiene Stamina, sufre 1 Desequilibrio.",
+    "categoryEs": "Pociones"
+  },
+  {
+    "id": "potion-beetlebulk-101",
+    "name": "Beetlebulk",
+    "category": "Potion",
+    "page": 101,
+    "pdfPage": 102,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Strain": "2",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Strain: 2 · Cost: 50 The user gains +2 Might for 3 rounds. Overdose: The user suffers -2 Insight for 3 rounds.",
+    "nameEs": "Beetlebulk",
+    "textEs": "Rareza: Poco común · Tensión: 2 · Coste: 50 El usuario obtiene +2 Might durante 3 rondas. Sobredosis: El usuario sufre -2 Insight durante 3 rondas.",
+    "categoryEs": "Pociones"
+  },
+  {
+    "id": "potion-blood-salts-101",
+    "name": "Blood Salts",
+    "category": "Potion",
+    "page": 101,
+    "pdfPage": 102,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Strain": "2",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Strain: 2 · Cost: 50 The user gains 1 Glory Stamina which fades if not spent in 3 rounds. Overdose: The user loses Hearts equal to their current Glory Stamina.",
+    "nameEs": "Sales de sangre",
+    "textEs": "Rareza: Poco común · Tensión: 2 · Coste: 50 El usuario obtiene 1 Stamina de Gloria, que desaparece si no se gasta en 3 rondas. Sobredosis: El usuario pierde Corazones equivalentes a su Gloria actual Stamina.",
+    "categoryEs": "Pociones"
+  },
+  {
+    "id": "potion-luma-dust-101",
+    "name": "Luma Dust",
+    "category": "Potion",
+    "page": 101,
+    "pdfPage": 102,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Strain": "1",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Strain: 1 · Cost: 50 The user gains +2 Speed for 3 rounds. Overdose: The user takes 1 completely unsoakable damage whenever they end a turn with Stamina left, for 3 rounds.",
+    "nameEs": "Polvo de Luma",
+    "textEs": "Rareza: Poco común · Cepa: 1 · Coste: 50 El usuario obtiene +2 Speed durante 3 rondas. Sobredosis: El usuario recibe 1 punto de daño completamente imparable al final de un turno con Stamina restantes, durante 3 rondas.",
+    "categoryEs": "Pociones"
+  },
+  {
+    "id": "potion-roach-milk-101",
+    "name": "Roach Milk",
+    "category": "Potion",
+    "page": 101,
+    "pdfPage": 102,
+    "stats": {
+      "Rarity": "Rare",
+      "Strain": "1",
+      "Cost": "100"
+    },
+    "text": "Rarity: Rare · Strain: 1 · Cost: 100 The user gains a Heal over Time of 2. This functions identically to a Damage over Time effect, but restores Hearts. Overdose: The user cannot receive healing for 1 round.",
+    "nameEs": "Leche de Cucaracha",
+    "textEs": "Rareza: Rara · Cepa: 1 · Coste: 100 El usuario obtiene una Curación a lo largo del tiempo de 2. Funciona de forma idéntica a un efecto de Daño a lo largo del tiempo, pero restaura Corazones. Sobredosis: El usuario no puede recibir curación durante 1 ronda.",
+    "categoryEs": "Pociones"
+  },
+  {
+    "id": "potion-mutagen-101",
+    "name": "Mutagen",
+    "category": "Potion",
+    "page": 101,
+    "pdfPage": 102,
+    "stats": {
+      "Rarity": "Rare",
+      "Strain": "2",
+      "Cost": "100"
+    },
+    "text": "Rarity: Rare · Strain: 2 · Cost: 100 A bottled mutagen which grants a trait with between -4 and +4 Hunger cost. The trait is determined when an individual mutagen is found or created. The mutagen’s effect is a 10-stack Status Effect. A grappled creature may be forcibly fed a mutagen for 1 Stamina, but can resist with a free Might check. Overdose: The bug suffers 2 completely unsoakable damage from their body rejecting the new growth.",
+    "nameEs": "Mutágeno",
+    "textEs": "Rareza: Raro · Cepas: 2 · Coste: 100 Un mutágeno embotellado que otorga un rasgo con un coste de entre -4 y +4 Hunger. El rasgo se determina al encontrar o crear un mutágeno individual. El efecto del mutágeno es un efecto de estado de 10 acumulaciones. Una criatura apresada puede ser obligada a ingerir un mutágeno por 1 Stamina, pero puede resistir con una tirada gratuita de Might. Sobredosis: El insecto sufre 2 puntos de daño completamente irreversibles debido al rechazo del nuevo crecimiento por parte de su cuerpo.",
+    "categoryEs": "Pociones"
+  },
+  {
+    "id": "potion-widow-s-embrace-101",
+    "name": "Widow’s Embrace",
+    "category": "Potion",
+    "page": 101,
+    "pdfPage": 102,
+    "stats": {
+      "Rarity": "Rare",
+      "Strain": "2",
+      "Cost": "150"
+    },
+    "text": "Rarity: Rare · Strain: 2 · Cost: 150 The imbiber gains Poisonous (Toxic Blood) until their next rest. Overdose: The user drops to Death's Door and loses 1 Stamina per turn until it receives a healing effect.",
+    "nameEs": "Abrazo de la Viuda",
+    "textEs": "Rareza: Raro · Cepas: 2 · Coste: 150 El bebedor obtiene Venenoso (Sangre Tóxica) hasta su próximo descanso. Sobredosis: El usuario cae al borde de la muerte y pierde 1 Stamina por turno hasta que reciba un efecto curativo.",
+    "categoryEs": "Pociones"
+  },
+  {
+    "id": "alcohol-gutbrew-102",
+    "name": "Gutbrew",
+    "category": "Alcohol",
+    "page": 102,
+    "pdfPage": 103,
+    "stats": {
+      "Rarity": "Common",
+      "Strain": "1",
+      "Cost": "10"
+    },
+    "text": "Rarity: Common · Strain: 1 · Cost: 10 Lowers Insight and Grace by 1 and grants 1 DR that does not stack with other sources and multiple drinks. Effects last until the end of the scene. Restores 5 Belly. Overdose: The user vomits, losing Belly as if it had rested. Their alcohol Strain is reset.",
+    "nameEs": "Vino de las entrañas",
+    "textEs": "Rareza: Común · Cepa: 1 · Coste: 10 Reduce Insight y Grace en 1 y otorga 1 DR que no se acumula con otras fuentes ni con múltiples bebidas. Los efectos duran hasta el final de la escena. Restaura 5 Belly. Sobredosis: El usuario vomita, perdiendo Belly como si hubiera descansado. Su Cepa de alcohol se reinicia.",
+    "categoryEs": "Bebidas"
+  },
+  {
+    "id": "alcohol-grasswine-102",
+    "name": "Grasswine",
+    "category": "Alcohol",
+    "page": 102,
+    "pdfPage": 103,
+    "stats": {
+      "Rarity": "Common",
+      "Strain": "1",
+      "Cost": "10"
+    },
+    "text": "Rarity: Common · Strain: 1 · Cost: 10 Lowers Grace by 1, but grants a +1 die bonus on all social checks made by or against the imbiber. The effects stack, and last until the end of the scene. Restores 5 Belly. Overdose: The user vomits, losing Belly as if it had rested. Their alcohol Strain is reset.",
+    "nameEs": "Cerdo de hierba",
+    "textEs": "Rareza: Común · Variedad: 1 · Coste: 10 Disminuye Grace en 1, pero otorga un bono de +1 dado en todas las tiradas sociales realizadas por o contra el bebedor. Los efectos se acumulan y duran hasta el final de la escena. Restaura 5 Belly. Sobredosis: El usuario vomita, perdiendo Belly como si hubiera descansado. Su nivel de alcohol se reinicia.",
+    "categoryEs": "Bebidas"
+  },
+  {
+    "id": "alcohol-bugbeer-102",
+    "name": "Bugbeer",
+    "category": "Alcohol",
+    "page": 102,
+    "pdfPage": 103,
+    "stats": {
+      "Rarity": "Common",
+      "Strain": "1",
+      "Cost": "10"
+    },
+    "text": "Rarity: Common · Strain: 1 · Cost: 10 Alcoholic liquid mixed with blood. Grants +1 Might, but decreases Insight and Grace by 1. The Might bonus does not stack. All effects last until the end of the scene. Restores 10 Belly. Overdose: The user vomits, losing Belly as if it had rested. Their alcohol Strain is reset.",
+    "nameEs": "Cerveza de insectos",
+    "textEs": "Rareza: Común · Variedad: 1 · Coste: 10 Líquido alcohólico mezclado con sangre. Otorga +1 Might, pero disminuye Insight y Grace en 1. El bono de Might no se acumula. Todos los efectos duran hasta el final de la escena. Restaura 10 Belly. Sobredosis: El usuario vomita, perdiendo Belly como si hubiera descansado. Su nivel de alcohol se reinicia.",
+    "categoryEs": "Bebidas"
+  },
+  {
+    "id": "alcohol-shroom-ale-102",
+    "name": "Shroom Ale",
+    "category": "Alcohol",
+    "page": 102,
+    "pdfPage": 103,
+    "stats": {
+      "Rarity": "Common",
+      "Strain": "1",
+      "Cost": "10"
+    },
+    "text": "Rarity: Common · Strain: 1 · Cost: 10 Alcoholic liquid which lowers Grace by 1, but grants +1 Shell. The positive effects do not stack. Lasts until the end of the scene. Restores 5 Belly. Overdose: The user vomits, losing Belly as if it had rested. Their alcohol Strain is reset.",
+    "nameEs": "Cerveza de setas",
+    "textEs": "Rareza: Común · Nivel: 1 · Coste: 10 Líquido alcohólico que reduce Grace en 1, pero otorga +1 Shell. Los efectos positivos no se acumulan. Dura hasta el final de la escena. Restaura 5 Belly. Sobredosis: El usuario vomita, perdiendo Belly como si hubiera descansado. Su nivel de alcohol se reinicia.",
+    "categoryEs": "Bebidas"
+  },
+  {
+    "id": "alcohol-golden-whiskey-102",
+    "name": "Golden Whiskey",
+    "category": "Alcohol",
+    "page": 102,
+    "pdfPage": 103,
+    "stats": {
+      "Rarity": "Common",
+      "Strain": "1",
+      "Cost": "10"
+    },
+    "text": "Rarity: Common · Strain: 1 · Cost: 10 Lowers Insight by 1 until the end of the scene. Restores 5 Belly. The user gains 2 Glory Pluck, which fades on rest. Overdose: The user vomits, losing Belly as if it had rested. Their alcohol Strain is reset.",
+    "nameEs": "Whisky dorado",
+    "textEs": "Rareza: Común · Nivel: 1 · Coste: 10 Reduce Insight en 1 hasta el final de la escena. Restaura 5 Belly. El usuario obtiene 2 Gloria Pluck, que desaparecen al descansar. Sobredosis: El usuario vomita, perdiendo Belly como si hubiera descansado. Su Tensión de alcohol se reinicia.",
+    "categoryEs": "Bebidas"
+  },
+  {
+    "id": "alcohol-mead-102",
+    "name": "Mead",
+    "category": "Alcohol",
+    "page": 102,
+    "pdfPage": 103,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Strain": "1",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Strain: 1 · Cost: 50 Lowers Insight by 1, grants 1 DR that does not stack with other sources, and a +1 die bonus on all social checks made by or against the imbiber. The imbiber gains 1 Glory Stamina die. The DR and Glory do not stack. All effects of mead besides the Glory last until the end of the scene. The Glory lasts until the character rests. Restores 10 Belly. Overdose: The user vomits, losing Belly as if it had rested. Their alcohol Strain is reset.",
+    "nameEs": "Hidromiel",
+    "textEs": "Rareza: Poco común · Tensión: 1 · Coste: 50 Reduce Insight en 1, otorga 1 DR que no se acumula con otras fuentes y un bono de +1 dado en todas las tiradas sociales realizadas por o contra el bebedor. El bebedor obtiene 1 dado de Gloria Stamina. DR y Gloria no se acumulan. Todos los efectos de la hidromiel, excepto la Gloria, duran hasta el final de la escena. La Gloria dura hasta que el personaje descansa. Restaura 10 Belly. Sobredosis: El usuario vomita, perdiendo Belly como si hubiera descansado. Su cepa de alcohol se ha reiniciado.",
+    "categoryEs": "Bebidas"
+  },
+  {
+    "id": "alcohol-amber-brandy-102",
+    "name": "Amber Brandy",
+    "category": "Alcohol",
+    "page": 102,
+    "pdfPage": 103,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Strain": "1",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Strain: 1 · Cost: 50 Lowers Grace by 1 and grants 1 DR that does not stack with other sources and multiple drinks. The effects last until the end of the scene. Restores 5 Belly. The user gains 2 Glory Pluck, which fades on rest. Overdose: The user vomits, losing Belly as if it had rested. Their alcohol Strain is reset.",
+    "nameEs": "Brandy Ámbar",
+    "textEs": "Rareza: Poco común · Cepa: 1 · Coste: 50 Reduce Grace en 1 y otorga 1 DR que no se acumula con otras fuentes ni con múltiples bebidas. Los efectos duran hasta el final de la escena. Restaura 5 Belly. El usuario obtiene 2 Pluck de Gloria, que desaparecen al descansar. Sobredosis: El usuario vomita, perdiendo Belly como si hubiera descansado. Su Cepa de alcohol se reinicia.",
+    "categoryEs": "Bebidas"
+  },
+  {
+    "id": "alcohol-sunshine-102",
+    "name": "Sunshine",
+    "category": "Alcohol",
+    "page": 102,
+    "pdfPage": 103,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Strain": "1",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Strain: 1 · Cost: 50 Lowers Insight by 1. The user gains +3 Shell. Each time the user takes damage, the bonus decreases by 1; the bonus does not stack, but refreshes on a new drink. The effects fade at the end of the scene. Restores 10 Belly. The user gains 2 Glory Pluck, which fades on rest. Overdose: The user vomits, losing Belly as if it had rested. Their alcohol Strain is reset.",
+    "nameEs": "Sol",
+    "textEs": "Rareza: Poco común · Cepa: 1 · Coste: 50 Reduce Insight en 1. El usuario obtiene +3 Shell. Cada vez que el usuario recibe daño, la bonificación disminuye en 1; la bonificación no se acumula, pero se renueva con una nueva bebida. Los efectos desaparecen al final de la escena. Restaura 10 Belly. El usuario obtiene 2 Pluck de Gloria, que desaparecen al descansar. Sobredosis: El usuario vomita, perdiendo Belly como si hubiera descansado. Su nivel de alcohol se reinicia.",
+    "categoryEs": "Bebidas"
+  },
+  {
+    "id": "flask-water-103",
+    "name": "Water",
+    "category": "Flask",
+    "page": 103,
+    "pdfPage": 104,
+    "stats": {
+      "Rarity": "Common",
+      "Rejuvenating?": "No",
+      "Cost": "10"
+    },
+    "text": "Rarity: Common · Rejuvenating?: No · Cost: 10 Targeted: Any fries on the target are extinguished. The target becomes wet, rendering them unable to fyl, unless they have the Water Treading or Waterbreathing Trait. The target also gains a 1-point Status Effect that grants Resistant (Fire). Terrain: Any frie on the target square is extinguished.",
+    "nameEs": "Agua",
+    "textEs": "Rareza: Común · ¿Rejuvenecedor?: No · Coste: 10. Objetivo: Cualquier fuego en el objetivo se extingue. El objetivo se moja, quedando incapacitado para volar, a menos que posea la habilidad de Flotación o Respiración acuática. El objetivo también obtiene un efecto de estado de 1 punto que le otorga Resistencia (Fuego). Terreno: Cualquier fuego en la casilla objetivo se extingue.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-blood-103",
+    "name": "Blood",
+    "category": "Flask",
+    "page": 103,
+    "pdfPage": 104,
+    "stats": {
+      "Rarity": "Common",
+      "Rejuvenating?": "No",
+      "Cost": "10"
+    },
+    "text": "Rarity: Common · Rejuvenating?: No · Cost: 10 Targeted: Any fries on the target are extinguished. The target becomes coated in blood. Terrain: Any frie on the target square is extinguished. Ingested: If the imbiber is a bloodsucker, they regain 10 Belly.",
+    "nameEs": "Sangre",
+    "textEs": "Rareza: Común · ¿Rejuvenecedor?: No · Coste: 10. Objetivo: Cualquier frita en el objetivo se extingue. El objetivo queda cubierto de sangre. Terreno: Cualquier frita en la casilla objetivo se extingue. Ingerido: Si el bebedor es un chupasangre, recupera 10 Belly.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-toxic-103",
+    "name": "Toxic",
+    "category": "Flask",
+    "page": 103,
+    "pdfPage": 104,
+    "stats": {
+      "Rarity": "Common",
+      "Rejuvenating?": "No",
+      "Cost": "25"
+    },
+    "text": "Rarity: Common · Rejuvenating?: No · Cost: 25 Targeted: The target suffers a 3-point Status Effect that lowers their maximum Stamina by 1.",
+    "nameEs": "Tóxico",
+    "textEs": "Rareza: Común · ¿Rejuvenecedor?: No · Coste: 25. Objetivo: El objetivo sufre un efecto de estado de 3 puntos que reduce su Stamina máximo en 1.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-greaseslime-103",
+    "name": "Greaseslime",
+    "category": "Flask",
+    "page": 103,
+    "pdfPage": 104,
+    "stats": {
+      "Rarity": "Common",
+      "Rejuvenating?": "No",
+      "Cost": "25"
+    },
+    "text": "Rarity: Common · Rejuvenating?: No · Cost: 25 Greaseslime is highly falmmable. Targeted: Attempts to grapple or be grappled by the target suffer a -2 penalty. It gains a +1 bonus to squeeze into small spaces, and does not suffer penalties to defense while squeezing. Terrain: A bug entering the square slides across to the other side and suffers 1 Off-Balance.",
+    "nameEs": "Limo grasiento",
+    "textEs": "Rareza: Común · ¿Rejuvenecedor?: No · Coste: 25. El limo grasiento es altamente inflamable. Objetivo: Los intentos de agarrar o ser agarrado por el objetivo sufren una penalización de -2. Obtiene una bonificación de +1 para colarse en espacios pequeños y no sufre penalizaciones a la defensa mientras se cola. Terreno: Un insecto que entra en la casilla se desliza hacia el otro lado y sufre 1 punto de desequilibrio.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-flammable-104",
+    "name": "Flammable",
+    "category": "Flask",
+    "page": 104,
+    "pdfPage": 105,
+    "stats": {
+      "Rarity": "Common",
+      "Rejuvenating?": "No",
+      "Cost": "25"
+    },
+    "text": "Rarity: Common · Rejuvenating?: No · Cost: 25 Targeted: The target is dried if wet, and suffers 1 environmental frie damage, and 1 non-decaying frie DoT. Terrain: Flammable terrain is ignited, causing the targeted effect when a creature steps or ends its turn on it.",
+    "nameEs": "Inflamable",
+    "textEs": "Rareza: Común · ¿Rejuvenecedor?: No · Coste: 25. Objetivo: Si el objetivo está mojado, se seca y sufre 1 punto de daño ambiental y 1 punto de daño no de descomposición (DoT). Terreno: El terreno inflamable se incendia, provocando el efecto de objetivo cuando una criatura lo pisa o termina su turno sobre él.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-smoke-104",
+    "name": "Smoke",
+    "category": "Flask",
+    "page": 104,
+    "pdfPage": 105,
+    "stats": {
+      "Rarity": "Common",
+      "Rejuvenating?": "No",
+      "Cost": "25"
+    },
+    "text": "Rarity: Common · Rejuvenating?: No · Cost: 25 Terrain+: The target square is covered in choking smoke. Flight, speech, and sight are impossible whilst in the smoke. The cloud dissipates in 2 rounds.",
+    "nameEs": "Humo",
+    "textEs": "Rareza: Común · ¿Rejuvenecedor?: No · Coste: 25. Terreno+: La casilla objetivo se cubre de humo asfixiante. Vuela, habla y ve, lo que impide ver mientras se está dentro del humo. La nube se disipa en 2 rondas.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-rust-104",
+    "name": "Rust",
+    "category": "Flask",
+    "page": 104,
+    "pdfPage": 105,
+    "stats": {
+      "Rarity": "Common",
+      "Rejuvenating?": "No",
+      "Cost": "25"
+    },
+    "text": "Rarity: Common · Rejuvenating?: No · Cost: 25 Targeted: If the target is a piece of armor, it suffers 2 Durability damage. If the target is a piece of equipment, it suffers 1 Deterioration. If applied as an AoE, this falsk only damages one piece of equipment per bug.",
+    "nameEs": "Óxido",
+    "textEs": "Rareza: Común · ¿Rejuvenecedor?: No · Coste: 25. Objetivo: Si el objetivo es una pieza de armadura, sufre 2 puntos de daño a la durabilidad. Si el objetivo es una pieza de equipo, sufre 1 punto de deterioro. Si se aplica como área de efecto, este frasco solo daña una pieza de equipo por insecto.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-pheromone-104",
+    "name": "Pheromone",
+    "category": "Flask",
+    "page": 104,
+    "pdfPage": 105,
+    "stats": {
+      "Rarity": "Common",
+      "Rejuvenating?": "No",
+      "Cost": "25"
+    },
+    "text": "Rarity: Common · Rejuvenating?: No · Cost: 25 Terrain+: The sense of smell is obscured within the targeted square, and social checks against bugs in the targeted square are given a +1 die bonus, for 2 rounds. Ingested: If the imbiber is berserk, mesmerised, panicked, unconscious while still having Hearts, or otherwise senseless, their mind is cleared of these effects.",
+    "nameEs": "Feromona",
+    "textEs": "Rareza: Común · ¿Rejuvenecedor?: No · Coste: 25. Terreno+: El sentido del olfato se ve afectado dentro de la casilla objetivo, y las tiradas sociales contra insectos en dicha casilla reciben un bonificador de +1 dado durante 2 asaltos. Ingerido: Si el bebedor está enloquecido, hipnotizado, aterrorizado, inconsciente pero con Corazones, o en estado de inconsciencia, su mente se libera de estos efectos.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-pollen-104",
+    "name": "Pollen",
+    "category": "Flask",
+    "page": 104,
+    "pdfPage": 105,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Rejuvenating?": "Yes",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Rejuvenating?: Yes · Cost: 50 Terrain+: Any bugs on the target square are healed for 1 Heart. Ingested: The target heals for 2 Hearts.",
+    "nameEs": "Polen",
+    "textEs": "Rareza: Poco común · ¿Rejuvenecedor?: Sí · Coste: 50 Terreno+: Cualquier insecto en la casilla objetivo se cura 1 Heart. Ingerido: El objetivo se cura 2 Heart.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-acid-104",
+    "name": "Acid",
+    "category": "Flask",
+    "page": 104,
+    "pdfPage": 105,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Rejuvenating?": "No",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Rejuvenating?: No · Cost: 50 Targeted: The target is affilcted with a 2-point Status Effect, which infilcts 2 damage to the target's armor each turn. If the target has no armor, or broken armor, they take soakable damage equal to the Status Effect instead.",
+    "nameEs": "Ácido",
+    "textEs": "Rareza: Poco común · ¿Rejuvenecedor?: No · Coste: 50 Objetivo: El objetivo sufre un efecto de estado de 2 puntos, que inflige 2 puntos de daño a su armadura cada turno. Si el objetivo no tiene armadura o la tiene rota, recibe daño absorbible equivalente al efecto de estado.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-explosive-104",
+    "name": "Explosive",
+    "category": "Flask",
+    "page": 104,
+    "pdfPage": 105,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Rejuvenating?": "No",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Rejuvenating?: No · Cost: 50 Terrain+: Bugs within the target square take 3 damage. Explosive falsks ignore 2 DR, and Soak gained from armor. Scenery in the target square may be destroyed as well.",
+    "nameEs": "Explosivo",
+    "textEs": "Rareza: Poco común · ¿Rejuvenecedor?: No · Coste: 50 · Terreno+: Los insectos dentro de la casilla objetivo reciben 3 puntos de daño. Los frascos explosivos ignoran 2 puntos de DR y la absorción obtenida por armadura. El escenario en la casilla objetivo también puede ser destruido.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-scale-104",
+    "name": "Scale",
+    "category": "Flask",
+    "page": 104,
+    "pdfPage": 105,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Rejuvenating?": "No",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Rejuvenating?: No · Cost: 50 Terrain+: Bugs within the target square are affilcted with a 3 point debuff that decreases attack and defense rolls by 1, as they inhale tiny moth scales. Scale falsks restrict visibility in the same way Smoke falsks do. The cloud dissipates in 2 rounds.",
+    "nameEs": "Escala",
+    "textEs": "Rareza: Poco común · ¿Rejuvenecedor?: No · Coste: 50 Terreno+: Los insectos dentro de la casilla objetivo sufren una desventaja de 3 puntos que reduce las tiradas de ataque y defensa en 1, al inhalar pequeñas escamas de polilla. Los frascos de escamas restringen la visibilidad de la misma manera que los frascos de humo. La nube se disipa en 2 asaltos.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-glue-104",
+    "name": "Glue",
+    "category": "Flask",
+    "page": 104,
+    "pdfPage": 105,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Rejuvenating?": "No",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Rejuvenating?: No · Cost: 50 Targeted: The target's Speed is reduced by 2, and it is unable to use any special form of movement. The glue may be pulled off as a Skill Action with a 2 success Might check, to which Stamina may be dedicated. Terrain+: The targeted square becomes rough terrain, requiring 2 Speed to traverse.",
+    "nameEs": "Pegamento",
+    "textEs": "Rareza: Poco común · ¿Rejuvenecedor?: No · Coste: 50 Objetivo: El Speed del objetivo se reduce en 2 y no puede usar ninguna forma especial de movimiento. El pegamento se puede retirar como una Acción de Habilidad con una tirada de Might de 2 éxitos, a la que se puede dedicar Stamina. Terreno+: La casilla objetivo se convierte en terreno accidentado, requiriendo 2 Speed para atravesarlo.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-volt-105",
+    "name": "Volt",
+    "category": "Flask",
+    "page": 105,
+    "pdfPage": 106,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Rejuvenating?": "No",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Rejuvenating?: No · Cost: 50 Terrain+: Charged lumafiles swarm around the square, dealing 1 environmental damage to bugs which are currently in, enter or end their turn in it. The lumafiles scatter after 2 rounds.",
+    "nameEs": "Volt",
+    "textEs": "Rareza: Poco común · ¿Rejuvenecedor?: No · Coste: 50 Terreno+: Un enjambre de lumafiles cargados rodea la casilla, infligiendo 1 punto de daño ambiental a los insectos que se encuentren, entren o terminen su turno en ella. Los lumafiles se dispersan tras 2 rondas.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-fellwind-105",
+    "name": "Fellwind",
+    "category": "Flask",
+    "page": 105,
+    "pdfPage": 106,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Rejuvenating?": "No",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Rejuvenating?: No · Cost: 50 Terrain+: Contains spores from a Fellwind mushroom. Bugs within the target square are affilcted with a 3 point Debuff, which disallows dedicating additional Stamina or Stamina substitutes to attack or defense rolls.",
+    "nameEs": "Viento Feroz",
+    "textEs": "Rareza: Poco común · ¿Rejuvenecedor?: No · Coste: 50 Terreno+: Contiene esporas de un hongo Viento Feroz. Los insectos dentro de la casilla objetivo sufren una desventaja de 3 puntos, que les impide dedicar Stamina adicionales o sustitutos de Stamina a tiradas de ataque o defensa.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-swamp-105",
+    "name": "Swamp",
+    "category": "Flask",
+    "page": 105,
+    "pdfPage": 106,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Rejuvenating?": "No",
+      "Cost": "50"
+    },
+    "text": "Rarity: Uncommon · Rejuvenating?: No · Cost: 50 Targeted: The target suffers DoT equal to half of their lost hearts, rounded up. Husks instead suffer 2 completely unsoakable damage, which bypasses Absorption.",
+    "nameEs": "Pantano",
+    "textEs": "Rareza: Poco común · ¿Rejuvenecedor?: No · Coste: 50. Objetivo: El objetivo sufre DoT equivalente a la mitad de sus corazones perdidos, redondeado hacia arriba. Los cascarones, en cambio, sufren 2 puntos de daño completamente imperceptibles, que ignoran la Absorción.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-lifeblood-105",
+    "name": "Lifeblood",
+    "category": "Flask",
+    "page": 105,
+    "pdfPage": 106,
+    "stats": {
+      "Rarity": "Rare",
+      "Rejuvenating?": "Yes",
+      "Cost": "75"
+    },
+    "text": "Rarity: Rare · Rejuvenating?: Yes · Cost: 75 Terrain: This effect may only affect one square per use, and may not be used as a payload effect. Three lifeseeds are born on the targeted square, which take their turns on initiative 0, attempting to safely fele the area. Ingested: The target gains 2 Lifeblood Hearts.",
+    "nameEs": "Sangre vital",
+    "textEs": "Rareza: Rara · ¿Rejuvenecedor?: Sí · Coste: 75. Terreno: Este efecto solo puede afectar a una casilla por uso y no puede utilizarse como efecto de carga útil. Tres semillas de vida nacen en la casilla objetivo, que toman sus turnos con iniciativa 0, intentando colonizar la zona de forma segura. Ingerido: El objetivo gana 2 Heart de Sangre Vital.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-widow-s-bite-105",
+    "name": "Widow’s Bite",
+    "category": "Flask",
+    "page": 105,
+    "pdfPage": 106,
+    "stats": {
+      "Rarity": "Rare",
+      "Rejuvenating?": "No",
+      "Cost": "75"
+    },
+    "text": "Rarity: Rare · Rejuvenating?: No · Cost: 75 Targeted: The target suffers a 2 point DoT. All of their equipment suffers 1 point of Deterioration, and their armor takes 2 points of damage to Durability.",
+    "nameEs": "Mordisco de Viuda",
+    "textEs": "Rareza: Rara · ¿Rejuvenecedor?: No · Coste: 75 Objetivo: El objetivo sufre 2 puntos de DoT. Todo su equipo sufre 1 punto de Deterioro y su armadura recibe 2 puntos de daño a la Durabilidad.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-pestilent-bile-105",
+    "name": "Pestilent Bile",
+    "category": "Flask",
+    "page": 105,
+    "pdfPage": 106,
+    "stats": {
+      "Rarity": "Rare",
+      "Rejuvenating?": "No",
+      "Cost": "75"
+    },
+    "text": "Rarity: Rare · Rejuvenating?: No · Cost: 75 Terrain+: All bugs on the target square take 3 soakable damage, and 2 points of Soul damage.",
+    "nameEs": "Bilis Pestilente",
+    "textEs": "Rareza: Rara · ¿Rejuvenecedor?: No · Coste: 75 Terreno+: Todos los insectos en la casilla objetivo reciben 3 puntos de daño absorbible y 2 puntos de daño a Soul.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-vengeful-soul-105",
+    "name": "Vengeful Soul",
+    "category": "Flask",
+    "page": 105,
+    "pdfPage": 106,
+    "stats": {
+      "Rarity": "Rare",
+      "Rejuvenating?": "No",
+      "Cost": "75"
+    },
+    "text": "Rarity: Rare · Rejuvenating?: No · Cost: 75 Terrain: Four soulmasses are created in the target tile. Each one launches itself at a chosen bug within 4 squares, as a spell attack that deals 1 magic damage and 1 Soul damage. The spell attack roll has successes equal to the attack roll to throw the falsk.",
+    "nameEs": "Soul Vengativo",
+    "textEs": "Rareza: Rara · ¿Rejuvenecedor?: No · Coste: 75 Terreno: Se crean cuatro masas de almas en la casilla objetivo. Cada uno se lanza contra un insecto elegido dentro de 4 casillas, como un ataque mágico que inflige 1 punto de daño mágico y 1 punto de daño Soul. La tirada de ataque mágico tiene éxitos iguales a la tirada de ataque para lanzar el frasco.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-bottled-storm-105",
+    "name": "Bottled Storm",
+    "category": "Flask",
+    "page": 105,
+    "pdfPage": 106,
+    "stats": {
+      "Rarity": "Rare",
+      "Rejuvenating?": "No",
+      "Cost": "75"
+    },
+    "text": "Rarity: Rare · Rejuvenating?: No · Cost: 75 Terrain: For 3 rounds, all squares adjacent to the target square toss bugs that enter them 5 spaces in a direction which is either clockwise or counterclockwise to the “circle” of squares, chosen when the falsk is thrown. The centre tile is unaffected, even if the radius is increased. Projectiles passing through the affected squares have a -3 penalty to hit.",
+    "nameEs": "Tormenta Embotellada",
+    "textEs": "Rareza: Rara · ¿Rejuvenecedor?: No · Coste: 75 Terreno: Durante 3 asaltos, todas las casillas adyacentes a la casilla objetivo lanzan los insectos que entran en ellas 5 casillas en una dirección que es en sentido horario o antihorario con respecto al \"círculo\" de casillas, elegido al lanzar el frasco. La casilla central no se ve afectada, incluso si se aumenta el radio. Los proyectiles que pasan por las casillas afectadas tienen una penalización de -3 a la tirada de impacto.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "flask-philosophical-egg-105",
+    "name": "Philosophical Egg",
+    "category": "Flask",
+    "page": 105,
+    "pdfPage": 106,
+    "stats": {
+      "Rarity": "Legendary",
+      "Rejuvenating?": "No",
+      "Cost": "500"
+    },
+    "text": "Rarity: Legendary · Rejuvenating?: No · Cost: 500 Philosophical Eggs are geodes found in deep and ancient places, and are about as fragile as a glass falsk. Curiously, when a bug throws or cracks open a philosophical egg, it contains one falsk's-worth of precisely the liquid they had hoped for. Scholars have been as-of-yet unable to replicate liquids that would theoretically be worth over 200 per falsk's-worth. Soup or similar edibles found within are treated as if they were 1 Bulk (2 servings) of fresh Honey.",
+    "nameEs": "Huevo Filosófico",
+    "textEs": "Rareza: Legendaria · ¿Rejuvenecedor?: No · Coste: 500 Los Huevos Filosóficos son geodas que se encuentran en lugares profundos y antiguos, y son tan frágiles como un frasco de vidrio. Curiosamente, cuando un insecto lanza o rompe un Huevo Filosófico, este contiene el equivalente a un frasco del líquido que esperaban. Hasta el momento, los eruditos no han podido replicar líquidos que, en teoría, valdrían más de 200 por frasco. La sopa o alimentos similares que se encuentren en su interior se tratan como si fueran 1 Bulk (2 raciones) de miel fresca.",
+    "categoryEs": "Frascos"
+  },
+  {
+    "id": "poison-venom-106",
+    "name": "Venom",
+    "category": "Poison",
+    "page": 106,
+    "pdfPage": 107,
+    "stats": {
+      "Rarity": "Common",
+      "Doses": "3",
+      "Cost": "50"
+    },
+    "text": "Rarity: Common · Doses: 3 · Cost: 50 The deadly venom of a bug, from their stinger or fangs. After being removed, the poison soon loses its potency. Infilcts 1 poison DoT, which cannot stack with itself.",
+    "nameEs": "Veneno",
+    "textEs": "Rareza: Común · Dosis: 3 · Coste: 50 El veneno mortal de un insecto, extraído de su aguijón o colmillos. Tras ser extraído, el veneno pierde rápidamente su potencia. Inflige 1 punto de veneno DoT, que no se acumula consigo mismo.",
+    "categoryEs": "Venenos"
+  },
+  {
+    "id": "poison-mint-haze-106",
+    "name": "Mint Haze",
+    "category": "Poison",
+    "page": 106,
+    "pdfPage": 107,
+    "stats": {
+      "Rarity": "Common",
+      "Doses": "3",
+      "Cost": "50"
+    },
+    "text": "Rarity: Common · Doses: 3 · Cost: 50 A psychotropic poison made from the extract of mint leaf. The poison causes the target to suffer a -2 penalty to Perception, and a -1 die penalty to hit and defense rolls. However, the target gains a +1 die bonus to resist mind-affecting spells.",
+    "nameEs": "Niebla de Menta",
+    "textEs": "Rareza: Común · Dosis: 3 · Coste: 50 Un veneno psicotrópico elaborado con extracto de hoja de menta. El veneno provoca que el objetivo sufra una penalización de -2 a Percepción y una penalización de -1 dado a las tiradas de ataque y defensa. Sin embargo, el objetivo obtiene un bonificador de +1 dado para resistir hechizos que afecten a la mente.",
+    "categoryEs": "Venenos"
+  },
+  {
+    "id": "poison-sponge-106",
+    "name": "Sponge",
+    "category": "Poison",
+    "page": 106,
+    "pdfPage": 107,
+    "stats": {
+      "Rarity": "Common",
+      "Doses": "2",
+      "Cost": "50"
+    },
+    "text": "Rarity: Common · Doses: 2 · Cost: 50 The street name of a poison made from fungal spores dissolved in water. When struck, the target suffers a 3 point debuff decreasing their Shell by 1, as the poison causes it to soften and gain the titular spongy consistency. As a side effect, targets fol at in water as though they had the Water Treading Trait. The spores catch on contact, allowing the poison to be used with blunt weapons.",
+    "nameEs": "Esponja",
+    "textEs": "Rareza: Común · Dosis: 2 · Coste: 50 Nombre popular de un veneno elaborado con esporas de hongos disueltas en agua. Al ser alcanzado, el objetivo sufre una penalización de 3 puntos que reduce su Shell en 1, ya que el veneno lo ablanda y le otorga la consistencia esponjosa que le da nombre. Como efecto secundario, los objetivos se desploman en el agua como si tuvieran la habilidad de Flotar. Las esporas se adhieren al contacto, lo que permite usar el veneno con armas contundentes.",
+    "categoryEs": "Venenos"
+  },
+  {
+    "id": "poison-rockjoint-106",
+    "name": "Rockjoint",
+    "category": "Poison",
+    "page": 106,
+    "pdfPage": 107,
+    "stats": {
+      "Rarity": "Common",
+      "Doses": "2",
+      "Cost": "50"
+    },
+    "text": "Rarity: Common · Doses: 2 · Cost: 50 A paralytic poison made from the venom of some species of spiders. Each attack causes 3 points of Paralytic Venom, to a maximum of 15 points.",
+    "nameEs": "Rockjoint",
+    "textEs": "Rareza: Común · Dosis: 2 · Coste: 50 Veneno paralizante elaborado con el veneno de algunas especies de arañas. Cada ataque causa 3 puntos de Veneno Paralizante, hasta un máximo de 15 puntos.",
+    "categoryEs": "Venenos"
+  },
+  {
+    "id": "poison-ambershell-106",
+    "name": "Ambershell",
+    "category": "Poison",
+    "page": 106,
+    "pdfPage": 107,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Doses": "1",
+      "Cost": "75"
+    },
+    "text": "Rarity: Uncommon · Doses: 1 · Cost: 75 Mysterious amber-colored concoction which turns a bug's shell hard and rigid, limiting movements. The affilcted target gains a 5-point Status Effect which reduces their Speed by 2 and Grace by 1 but increases Shell by 1 at the end of each of their turns. This Attribute change reverts by 2 instances each rest.",
+    "nameEs": "Caparazón Ámbar",
+    "textEs": "Rareza: Poco común · Dosis: 1 · Coste: 75 Misteriosa poción de color ámbar que endurece y rigidiza el caparazón de un insecto, limitando sus movimientos. El objetivo afectado obtiene un efecto de estado de 5 puntos que reduce su Speed en 2 y su Grace en 1, pero aumenta su Shell en 1 al final de cada turno. Este cambio de atributo se revierte en 2 instancias con cada descanso.",
+    "categoryEs": "Venenos"
+  },
+  {
+    "id": "poison-murksap-106",
+    "name": "Murksap",
+    "category": "Poison",
+    "page": 106,
+    "pdfPage": 107,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Doses": "2",
+      "Cost": "75"
+    },
+    "text": "Rarity: Uncommon · Doses: 2 · Cost: 75 The sap of the murkroot, black and sludgy in consistency, tastes of sickening sweetness. Its effects prevent the target from expanding Soul for 1 round after being hit, as the sap's qualities suppress a body's natural Soul channels. The sap is sticky, and catches even when using blunt weapons.",
+    "nameEs": "Savia de la raíz oscura",
+    "textEs": "Rareza: Poco común · Dosis: 2 · Coste: 75 La savia de la raíz oscura, negra y viscosa, tiene un sabor dulzón y nauseabundo. Sus efectos impiden que el objetivo expanda Soul durante 1 asalto tras ser golpeado, ya que las propiedades de la savia suprimen los canales naturales de Soul del cuerpo. La savia es pegajosa y se adhiere incluso al usar armas contundentes.",
+    "categoryEs": "Venenos"
+  },
+  {
+    "id": "poison-vertiguise-107",
+    "name": "Vertiguise",
+    "category": "Poison",
+    "page": 107,
+    "pdfPage": 108,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Doses": "1",
+      "Cost": "75"
+    },
+    "text": "Rarity: Uncommon · Doses: 1 · Cost: 75 Made from the pheromones of creatures with numbing effects, this poison causes dizziness and loss of sensation in the extremities, leading to clumsiness. For 2 turns after being hit, the target suffers a penalty on non-Soak rolls equal to the attack and defense actions made since the start of their last turn.",
+    "nameEs": "Vértigo",
+    "textEs": "Rareza: Poco común · Dosis: 1 · Coste: 75. Elaborado a partir de las feromonas de criaturas con efectos adormecedores, este veneno provoca mareo y pérdida de sensibilidad en las extremidades, lo que conlleva torpeza. Durante 2 turnos tras ser golpeado, el objetivo sufre una penalización en las tiradas que no sean de Absorción igual a las acciones de ataque y defensa realizadas desde el inicio de su último turno.",
+    "categoryEs": "Venenos"
+  },
+  {
+    "id": "poison-witherbloom-107",
+    "name": "Witherbloom",
+    "category": "Poison",
+    "page": 107,
+    "pdfPage": 108,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Doses": "2",
+      "Cost": "75"
+    },
+    "text": "Rarity: Uncommon · Doses: 2 · Cost: 75 An oily, reddish-purple nectar from a poisonous fol wer, an affilcted target suffers a 5 point Status Effect which infilcts 1 environmental damage at the start of each turn, the duration of which can stack. Cannot reduce a target's Heart below 2.",
+    "nameEs": "Flor marchita",
+    "textEs": "Rareza: Poco común · Dosis: 2 · Coste: 75 Néctar aceitoso de color púrpura rojizo procedente de una planta venenosa. El objetivo afectado sufre un efecto de estado de 5 puntos que inflige 1 punto de daño ambiental al inicio de cada turno. Su duración es acumulable. No puede reducir la Heart del objetivo por debajo de 2.",
+    "categoryEs": "Venenos"
+  },
+  {
+    "id": "poison-weepweed-107",
+    "name": "Weepweed",
+    "category": "Poison",
+    "page": 107,
+    "pdfPage": 108,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Doses": "2",
+      "Cost": "75"
+    },
+    "text": "Rarity: Uncommon · Doses: 2 · Cost: 75 Powder of a crushed leaf with anticoagulant properties. The affilcted target cannot heal naturally for the next 2 rests, and Bleed DoT on the target does not decay naturally for 3 rounds.",
+    "nameEs": "Hierba llorona",
+    "textEs": "Rareza: Poco común · Dosis: 2 · Coste: 75 Polvo de una hoja triturada con propiedades anticoagulantes. El objetivo afectado no puede curarse de forma natural durante los siguientes 2 descansos, y el efecto de sangrado DoT sobre el objetivo no se disipa de forma natural durante 3 rondas.",
+    "categoryEs": "Venenos"
+  },
+  {
+    "id": "poison-orchid-s-venom-107",
+    "name": "Orchid’s Venom",
+    "category": "Poison",
+    "page": 107,
+    "pdfPage": 108,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Doses": "1",
+      "Cost": "75"
+    },
+    "text": "Rarity: Uncommon · Doses: 1 · Cost: 75 A bug affilcted with this poison becomes totally numb. They are affilcted with a Status Effect of 5 points, which cannot be burnt off with Stamina, and causes them to gain 1 DR which does not stack. They are immune to effects relying on painful irritants, such as Irritant Bristles. Additionally, the target cannot perceive damage, including the attack that infilcted the poison, and Tremorsense is nullifeid. It takes 1 round for a bug to notice the effects of this poison.",
+    "nameEs": "Veneno de Orquídea",
+    "textEs": "Rareza: Poco común · Dosis: 1 · Coste: 75 Un insecto afectado por este veneno queda totalmente insensible. Sufre un efecto de estado de 5 puntos, que no se puede eliminar con Stamina, y le otorga 1 punto de DR, que no se acumula. Es inmune a los efectos que dependen de irritantes dolorosos, como las Cerdas Irritables. Además, el objetivo no puede percibir el daño, incluido el ataque que le infectó con el veneno, y su Sentido Sísmico queda anulado. Un insecto tarda 1 asalto en notar los efectos de este veneno.",
+    "categoryEs": "Venenos"
+  },
+  {
+    "id": "poison-death-mark-107",
+    "name": "Death Mark",
+    "category": "Poison",
+    "page": 107,
+    "pdfPage": 108,
+    "stats": {
+      "Rarity": "Rare",
+      "Doses": "2",
+      "Cost": "100"
+    },
+    "text": "Rarity: Rare · Doses: 2 · Cost: 100 An insidious poison which remains in the victim's system for a long time. Can also be infilcted through ingestion, by adding it to food. A death marked bug's healing during rests is reduced by 1, and they suffer 1 Completely unsoakable damage at the start of each scene. The poison requires a Medicine check with 3 successes, or 3 rests to pass, to be cured. If the bug is on Death's Door, they take 1 completely unsoakable damage at the start of each of their turns.",
+    "nameEs": "Marca de la Muerte",
+    "textEs": "Rareza: Rara · Dosis: 2 · Coste: 100 Un veneno insidioso que permanece en el organismo de la víctima durante mucho tiempo. También puede infectarse por ingestión, añadiéndolo a la comida. La curación de un insecto marcado con la muerte durante los descansos se reduce en 1, y sufre 1 punto de daño completamente imperceptible al inicio de cada escena. El veneno requiere una tirada de Medicina con 3 éxitos, o 3 descansos para superarla, para curarse. Si el insecto está al borde de la muerte, recibe 1 punto de daño completamente imperceptible al inicio de cada uno de sus turnos.",
+    "categoryEs": "Venenos"
+  },
+  {
+    "id": "poison-downfall-107",
+    "name": "Downfall",
+    "category": "Poison",
+    "page": 107,
+    "pdfPage": 108,
+    "stats": {
+      "Rarity": "Rare",
+      "Doses": "2",
+      "Cost": "100"
+    },
+    "text": "Rarity: Rare · Doses: 2 · Cost: 100 A mixture of many other poisons, venoms and toxins, this mixture infilcts 1 DoT on the target, which stacks with other poisons but not with itself. For every round that the DoT is not cured completely, it increases by 1 instead of decaying by 1.",
+    "nameEs": "Caída",
+    "textEs": "Rareza: Rara · Dosis: 2 · Coste: 100 Esta mezcla, compuesta por muchos otros venenos, toxinas y otros venenos, infecta al objetivo con 1 punto de DoT, que se acumula con otros venenos pero no consigo misma. Por cada ronda que el DoT no se cure por completo, aumenta en 1 en lugar de disminuir en 1.",
+    "categoryEs": "Venenos"
+  },
+  {
+    "id": "trap-fooleater-jaw-108",
+    "name": "Fooleater Jaw",
+    "category": "Trap",
+    "page": 108,
+    "pdfPage": 109,
+    "stats": {
+      "Rarity": "Common",
+      "Reusable?": "Yes",
+      "Bulk": "1",
+      "Cost": "50"
+    },
+    "text": "Rarity: Common · Reusable?: Yes · Bulk: 1 · Cost: 50 A jawed trap that, when tripped, snaps up to 'bite' the unfortunate victim. The trap deals 4 soakable damage when triggered. This is a single target attack with 2 successes.",
+    "nameEs": "Mandíbula de Tonto",
+    "textEs": "Rareza: Común · ¿Reutilizable?: Sí · Bulk: 1 · Coste: 50 Una trampa con mandíbulas que, al activarse, se cierra para \"morder\" a la desafortunada víctima. La trampa inflige 4 puntos de daño absorbibles al activarse. Este es un ataque de un solo objetivo con 2 éxitos.",
+    "categoryEs": "Trampas"
+  },
+  {
+    "id": "trap-mosscreep-snare-108",
+    "name": "Mosscreep Snare",
+    "category": "Trap",
+    "page": 108,
+    "pdfPage": 109,
+    "stats": {
+      "Rarity": "Common",
+      "Reusable?": "Yes",
+      "Bulk": "1",
+      "Cost": "50"
+    },
+    "text": "Rarity: Common · Reusable?: Yes · Bulk: 1 · Cost: 50 Appears to be an unassuming ball of moss. When a creature steps next to it, it erupts into a net and ensnares the creature. This is a single target grapple attempt with 2 successes. The snare requires 2 successes to escape from once grappled by it.",
+    "nameEs": "Trampa de Musgo",
+    "textEs": "Rareza: Común · ¿Reutilizable?: Sí · Bulk: 1 · Coste: 50 Parece una simple bola de musgo. Cuando una criatura se acerca, se transforma en una red que la atrapa. Este intento de agarre es de un solo objetivo y requiere 2 éxitos. Para escapar de la trampa una vez atrapado, se necesitan 2 éxitos.",
+    "categoryEs": "Trampas"
+  },
+  {
+    "id": "trap-pop-mine-108",
+    "name": "Pop Mine",
+    "category": "Trap",
+    "page": 108,
+    "pdfPage": 109,
+    "stats": {
+      "Rarity": "Common",
+      "Reusable?": "No",
+      "Bulk": "Light",
+      "Cost": "25"
+    },
+    "text": "Rarity: Common · Reusable?: No · Bulk: Light · Cost: 25 A pop mine must be loaded with a falsk to be armed. When a pop mine is tripped, the falsk within is sprayed out. If the falsk is Terrain+, its radius is increased by one. Otherwise, the falsk affects all bugs or tiles on or adjacent to the pop mine's tile, as a 2 success AoE effect. A bug creating a pop mine using Stash may give it the effect of any common falsk for no additional cost, or any known falsk recipe for 1 additional Stash.",
+    "nameEs": "Mina Explosiva",
+    "textEs": "Rareza: Común · ¿Reutilizable?: No · Bulk: Ligera · Coste: 25 Una mina explosiva debe cargarse con un frasco para activarse. Al activarse, el frasco que contiene se dispersa. Si el frasco es Terreno+, su radio aumenta en uno. De lo contrario, el frasco afecta a todos los insectos o casillas sobre o adyacentes a la casilla de la mina explosiva, como un efecto de área de efecto con 2 éxitos. Un insecto que cree una mina explosiva usando Stash puede otorgarle el efecto de cualquier frasco común sin coste adicional, o cualquier receta de frasco conocida por 1 Stash adicional.",
+    "categoryEs": "Trampas"
+  },
+  {
+    "id": "trap-spines-108",
+    "name": "Spines",
+    "category": "Trap",
+    "page": 108,
+    "pdfPage": 109,
+    "stats": {
+      "Rarity": "Common",
+      "Reusable?": "Yes",
+      "Bulk": "1",
+      "Cost": "50"
+    },
+    "text": "Rarity: Common · Reusable?: Yes · Bulk: 1 · Cost: 50 When placed, this trap turns its current tile into rough terrain that deals 2 soakable damage when traversed. The trap may be poisoned, and cannot be activated, nor does it have activation squares.",
+    "nameEs": "Espinas",
+    "textEs": "Rareza: Común · ¿Reutilizable?: Sí · Bulk: 1 · Coste: 50 Al colocarse, esta trampa convierte su casilla actual en terreno accidentado que inflige 2 puntos de daño absorbible al atravesarlo. La trampa puede ser envenenada, no se puede activar y no tiene casillas de activación.",
+    "categoryEs": "Trampas"
+  },
+  {
+    "id": "trap-spider-s-snare-109",
+    "name": "Spider’s Snare",
+    "category": "Trap",
+    "page": 109,
+    "pdfPage": 110,
+    "stats": {
+      "Rarity": "Common",
+      "Reusable?": "Yes",
+      "Bulk": "1",
+      "Cost": "50"
+    },
+    "text": "Rarity: Common · Reusable?: Yes · Bulk: 1 · Cost: 50 A spider's snare trap covers up to fvie squares in between two solid objects, all of which count as activation squares. Rigging a spider's snare trap requires the user to start at one connection point, and move within reach of the other. If one is created via Stash, the creator only needs to stand at one connection point. A spider's snare may have any weapon placed at either connection point. When the snare is crossed, the weapon will make a single target attack with 2 successes. A spider’s snare may be attached to an environmental hazard to move the triggering bug into it as a 2 success single target AoE effect. A spider’s snare may be set to activate an attached switch or lever when triggered. A spider's snare may be loaded with noisy objects to create a simple alarm system.",
+    "nameEs": "Trampa de araña",
+    "textEs": "Rareza: Común · ¿Reutilizable?: Sí · Bulk: 1 · Coste: 50 Una trampa de araña cubre hasta cinco casillas entre dos objetos sólidos, todas ellas consideradas casillas de activación. Para colocar una trampa de araña, el usuario debe comenzar en un punto de conexión y moverse hasta alcanzar el otro. Si se crea mediante Stash, el creador solo necesita estar en un punto de conexión. Se puede colocar cualquier arma en cualquiera de los puntos de conexión de una trampa de araña. Al cruzar la trampa, el arma realizará un ataque de un solo objetivo con 2 éxitos. Una trampa de araña puede conectarse a un peligro ambiental para atraer al insecto que la activa, infligiéndole un efecto de área de efecto de un solo objetivo con 2 éxitos. Una trampa de araña puede configurarse para activar un interruptor o palanca conectados al activarse. Una trampa de araña puede cargarse con objetos ruidosos para crear un sistema de alarma sencillo.",
+    "categoryEs": "Trampas"
+  },
+  {
+    "id": "trap-barbed-web-109",
+    "name": "Barbed Web",
+    "category": "Trap",
+    "page": 109,
+    "pdfPage": 110,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Reusable?": "No",
+      "Bulk": "Light",
+      "Cost": "75"
+    },
+    "text": "Rarity: Uncommon · Reusable?: No · Bulk: Light · Cost: 75 A bundle of tangled webs and spines, which, when triggered, creates a 3x3x3 cube above the target's square of barbed web. All bugs but the trap's original creator have great diffciulty negotiating barbed web. A square of barbed web is rough terrain that takes 4 Speed to traverse. Alternatively, a bug traversing may choose to only spend 2 Speed, but take 2 soakable damage (a bug forcefully moved through the web is always affected in this way, but only once per instance of movement). Barbed web can be cleared with frie. A bug may choose to clear a square of barbed web that it moves through.",
+    "nameEs": "Telaraña de púas",
+    "textEs": "Rareza: Poco común · ¿Reutilizable?: No · Bulk: Ligera · Coste: 75 Un manojo de telarañas y espinas enredadas que, al activarse, crea un cubo de 3x3x3 sobre el cuadrado de telaraña de púas del objetivo. Todos los insectos, excepto el creador original de la trampa, tienen gran dificultad para atravesar la telaraña de púas. Un cuadrado de telaraña de púas es terreno accidentado que requiere 4 Speed para atravesarlo. Alternativamente, un insecto que la atraviese puede optar por gastar solo 2 Speed, pero recibir 2 puntos de daño absorbibles (un insecto movido a la fuerza a través de la telaraña siempre se ve afectado de esta manera, pero solo una vez por cada movimiento). La telaraña de púas se puede eliminar con frie. Un insecto puede optar por eliminar un cuadrado de telaraña de púas que atraviese.",
+    "categoryEs": "Trampas"
+  },
+  {
+    "id": "trap-bombardier-s-deadfall-109",
+    "name": "Bombardier’s Deadfall",
+    "category": "Trap",
+    "page": 109,
+    "pdfPage": 110,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Reusable?": "No",
+      "Bulk": "Light",
+      "Cost": "75"
+    },
+    "text": "Rarity: Uncommon · Reusable?: No · Bulk: Light · Cost: 75 A Bombadier's Deadfall trap may not be used when there is no ceiling within the creator's Close range, plus trap creation range. The activation squares are any square directly below the trap. When activated, the trap uses a controlled explosion to collapse only the ceiling above the activation squares, causing it to fall, which counts as a 2 success AoE attack, which deals 4 soakable damage. Targets are trapped under rubble that requires a 2 success Might check to remove, costing 1 Stamina per attempt. This trap may be placed in the ground as well, where it will target burrowing creatures that move underneath it. If there is an open space beneath the fol or, it can collapse the fol or to drop an affected target to the open space below.",
+    "nameEs": "Trampa de Caída del Bombardero",
+    "textEs": "Rareza: Poco común · ¿Reutilizable?: No · Bulk: Ligera · Coste: 75 La trampa de Caída del Bombardero no se puede usar si no hay techo dentro del alcance cercano del creador, más el alcance de creación de la trampa. Las casillas de activación son cualquier casilla directamente debajo de la trampa. Al activarse, la trampa usa una explosión controlada para derrumbar solo el techo sobre las casillas de activación, provocando su caída, lo que cuenta como un ataque de área de efecto con 2 éxitos, que inflige 4 puntos de daño absorbibles. Los objetivos quedan atrapados bajo escombros que requieren una tirada de Might con 2 éxitos para ser removidos, con un coste de 1 Stamina por intento. Esta trampa también se puede colocar en el suelo, donde afectará a las criaturas excavadoras que se muevan debajo. Si hay un espacio abierto debajo de la trampa, esta puede derrumbarse para arrojar a un objetivo afectado a dicho espacio.",
+    "categoryEs": "Trampas"
+  },
+  {
+    "id": "trap-little-antlion-109",
+    "name": "Little Antlion",
+    "category": "Trap",
+    "page": 109,
+    "pdfPage": 110,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Reusable?": "No",
+      "Bulk": "1",
+      "Cost": "75"
+    },
+    "text": "Rarity: Uncommon · Reusable?: No · Bulk: 1 · Cost: 75 When triggered, the little antlion digs a pit 3 squares wide on each side, and 3 squares deep. This trap only digs up ground that would be valid for a burrowing bug. This trap may be placed on a wall or ceiling to instead dig to the side or up.",
+    "nameEs": "Hormiga león pequeña",
+    "textEs": "Rareza: Poco común · ¿Reutilizable?: No · Bulk: 1 · Coste: 75 Al activarse, la hormiga león pequeña excava un hoyo de 3 casillas de ancho por cada lado y 3 casillas de profundidad. Esta trampa solo excava en terreno apto para insectos excavadores. Puede colocarse en una pared o techo para excavar hacia los lados o hacia arriba.",
+    "categoryEs": "Trampas"
+  },
+  {
+    "id": "trap-locust-kick-109",
+    "name": "Locust Kick",
+    "category": "Trap",
+    "page": 109,
+    "pdfPage": 110,
+    "stats": {
+      "Rarity": "Uncommon",
+      "Reusable?": "No",
+      "Bulk": "1",
+      "Cost": "75"
+    },
+    "text": "Rarity: Uncommon · Reusable?: No · Bulk: 1 · Cost: 75 When triggered, this trap deals 2 soakable damage to the target as a single target 2 success attack, and unless dodged it knocks them to a square up to 3 squares away, chosen when placing the trap.",
+    "nameEs": "Patada de langosta",
+    "textEs": "Rareza: Poco común · ¿Reutilizable?: No · Bulk: 1 · Coste: 75 Al activarse, esta trampa inflige 2 puntos de daño absorbibles al objetivo como un ataque de un solo objetivo con 2 éxitos, y a menos que se esquive, lo empuja a una casilla hasta 3 casillas de distancia, elegida al colocar la trampa.",
+    "categoryEs": "Trampas"
+  },
+  {
+    "id": "trap-clockwork-belfyl-110",
+    "name": "Clockwork Belfyl",
+    "category": "Trap",
+    "page": 110,
+    "pdfPage": 111,
+    "stats": {
+      "Rarity": "Rare",
+      "Reusable?": "No",
+      "Bulk": "1",
+      "Cost": "100"
+    },
+    "text": "Rarity: Rare · Reusable?: No · Bulk: 1 · Cost: 100 This trap has an activation radius of up to 2 squares away, set when the trap is placed. When a bug who is not designated by the creator moves within the activation radius, the trap makes a ranged attack as it files at them, and explodes. This is a 2 success AoE attack that deals 3 soakable damage to the target and all adjacent bugs.If the trap misses completely, it rearms on the nearest adjacent square to the target at the start of the creator's next turn. If the trap hits any target, it is destroyed.",
+    "nameEs": "Clockwork Belfyl",
+    "textEs": "Rareza: Rara · ¿Reutilizable?: No · Bulk: 1 · Coste: 100 Esta trampa tiene un radio de activación de hasta 2 casillas, que se establece al colocarla. Cuando un insecto no designado por el creador se mueve dentro del radio de activación, la trampa realiza un ataque a distancia mientras se dirige hacia él y explota. Este es un ataque de área de efecto con 2 éxitos que inflige 3 puntos de daño absorbible al objetivo y a todos los insectos adyacentes. Si la trampa falla por completo, se rearma en la casilla adyacente más cercana al objetivo al comienzo del siguiente turno del creador. Si la trampa impacta a algún objetivo, se destruye.",
+    "categoryEs": "Trampas"
+  },
+  {
+    "id": "trap-clockwork-spitter-110",
+    "name": "Clockwork Spitter",
+    "category": "Trap",
+    "page": 110,
+    "pdfPage": 111,
+    "stats": {
+      "Rarity": "Rare",
+      "Reusable?": "No",
+      "Bulk": "1",
+      "Cost": "100"
+    },
+    "text": "Rarity: Rare · Reusable?: No · Bulk: 1 · Cost: 100 This trap has an activation radius of up to 4 squares away, set when the trap is placed. When a bug who is not designated by the creator moves within the activation radius, the trap makes a ranged attack as it fries at them, up to once per target per round. This is a 3 success attack that deals 1 soakable damage to the target and can roll successes into damage. The trap can frie 6 times before it breaks down.",
+    "nameEs": "Escupidor Mecánico",
+    "textEs": "Rareza: Rara · ¿Reutilizable?: No · Bulk: 1 · Coste: 100 Esta trampa tiene un radio de activación de hasta 4 casillas, que se establece al colocarla. Cuando un insecto no designado por el creador se mueve dentro del radio de activación, la trampa realiza un ataque a distancia mientras lo electrocuta, hasta una vez por objetivo por ronda. Este ataque tiene 3 éxitos, inflige 1 punto de daño absorbible al objetivo y puede convertir los éxitos en daño. La trampa puede electrocutar 6 veces antes de romperse.",
+    "categoryEs": "Trampas"
+  },
+  {
+    "id": "trap-fooleater-gigantia-110",
+    "name": "Fooleater Gigantia",
+    "category": "Trap",
+    "page": 110,
+    "pdfPage": 111,
+    "stats": {
+      "Rarity": "Rare",
+      "Reusable?": "No",
+      "Bulk": "2",
+      "Cost": "100"
+    },
+    "text": "Rarity: Rare · Reusable?: No · Bulk: 2 · Cost: 100 When triggered, all bugs on or adjacent to this trap's square are engulfed in a Great-sized Fooleater plant. This plant has 10 Hearts, and a Vulnerability to frie. All bugs within the trap suffer 3 environmental acid damage at the end of each of their turns. The plant opens up once all targets within have died, and resets itself. A fooleater gigantia cannot be uprooted without killing it.",
+    "nameEs": "Gigantia Devoradora de Tontos",
+    "textEs": "Rareza: Rara · ¿Reutilizable?: No · Bulk: 2 · Coste: 100 Al activarse, todos los insectos que se encuentren sobre la casilla de esta trampa o adyacentes a ella son envueltos por una planta Devoradora de Tontos de gran tamaño. Esta planta tiene 10 Heart y es vulnerable a la electrocuta. Todos los insectos dentro de la trampa sufren 3 puntos de daño por ácido ambiental al final de cada uno de sus turnos. La planta se abre una vez que todos los objetivos en su interior han muerto y se reinicia. Una Gigantia Devoradora de Tontos no puede ser arrancada sin matarla.",
+    "categoryEs": "Trampas"
+  },
+  {
+    "id": "trap-totem-110",
+    "name": "Totem",
+    "category": "Trap",
+    "page": 110,
+    "pdfPage": 111,
+    "stats": {
+      "Rarity": "Rare",
+      "Reusable?": "No",
+      "Bulk": "Light",
+      "Cost": "100"
+    },
+    "text": "Rarity: Rare · Reusable?: No · Bulk: Light · Cost: 100 As part of creating this trap, the creator may cast a spell they know. If no spell is cast during creation, the totem holds no spell, and will absorb the frist spell that hits it. An object with an unfliled totem affxied to it can parry one spell using the totem, which absorbs the spell. When the totem is touched, the spell is cast upon the bug that touched it with successes equal to the spell’s original successes.",
+    "nameEs": "Tótem",
+    "textEs": "Rareza: Raro · ¿Reutilizable?: No · Bulk: Ligero · Coste: 100 Al crear esta trampa, el creador puede lanzar un conjuro que conozca. Si no se lanza ningún conjuro durante la creación, el tótem no posee ningún conjuro y absorberá el primer conjuro que lo impacte. Un objeto con un tótem sin llenar adherido puede parar un conjuro usando el tótem, que lo absorbe. Cuando el tótem es tocado, el conjuro se lanza sobre el insecto que lo tocó con éxitos iguales a los éxitos originales del conjuro.",
+    "categoryEs": "Trampas"
+  },
+  {
+    "id": "tool-pickaxe-111",
+    "name": "Pickaxe",
+    "category": "Tool",
+    "page": 111,
+    "pdfPage": 112,
+    "stats": {
+      "Skills and Uses": "Mining, Digging",
+      "Could be used as a...": "Bolt, Throwing Bolt",
+      "Bulk": "1",
+      "Cost": "25"
+    },
+    "text": "Skills and Uses: Mining, Digging · Could be used as a...: Bolt, Throwing Bolt · Bulk: 1 · Cost: 25",
+    "nameEs": "Pico",
+    "textEs": "Habilidades y usos: Minería, Excavación · Se puede usar como...: Perno, Perno arrojadizo · Bulk: 1 · Coste: 25",
+    "categoryEs": "Herramientas"
+  },
+  {
+    "id": "tool-crowbar-111",
+    "name": "Crowbar",
+    "category": "Tool",
+    "page": 111,
+    "pdfPage": 112,
+    "stats": {
+      "Skills and Uses": "Feats of Might, prying open a box",
+      "Could be used as a...": "Tusk, Hook",
+      "Bulk": "1",
+      "Cost": "50"
+    },
+    "text": "Skills and Uses: Feats of Might, prying open a box · Could be used as a...: Tusk, Hook · Bulk: 1 · Cost: 50",
+    "nameEs": "Palanca",
+    "textEs": "Habilidades y usos: Hazañas de Might, abrir una caja · Se puede usar como...: Colmillo, Gancho · Bulk: 1 · Coste: 50",
+    "categoryEs": "Herramientas"
+  },
+  {
+    "id": "tool-camoufalge-cloak-111",
+    "name": "Camoufalge Cloak",
+    "category": "Tool",
+    "page": 111,
+    "pdfPage": 112,
+    "stats": {
+      "Skills and Uses": "Stealth",
+      "Could be used as a...": "Net",
+      "Bulk": "Light",
+      "Cost": "25"
+    },
+    "text": "Skills and Uses: Stealth · Could be used as a...: Net · Bulk: Light · Cost: 25",
+    "nameEs": "Capa de camuflaje",
+    "textEs": "Habilidades y usos: Sigilo · Se puede usar como...: Red · Bulk: Ligera · Coste: 25",
+    "categoryEs": "Herramientas"
+  },
+  {
+    "id": "tool-fishing-rod-111",
+    "name": "Fishing Rod",
+    "category": "Tool",
+    "page": 111,
+    "pdfPage": 112,
+    "stats": {
+      "Skills and Uses": "Fishing, snagging an item across the room",
+      "Could be used as a...": "Twigstaff, Whip",
+      "Bulk": "Light",
+      "Cost": "50"
+    },
+    "text": "Skills and Uses: Fishing, snagging an item across the room · Could be used as a...: Twigstaff, Whip · Bulk: Light · Cost: 50",
+    "nameEs": "Pesca Caña",
+    "textEs": "Habilidades y usos: Pesca, atrapar objetos al otro lado de la habitación · Puede usarse como...: Bastón de ramas, Látigo · Bulk: Ligero · Coste: 50",
+    "categoryEs": "Herramientas"
+  },
+  {
+    "id": "tool-hardcover-book-111",
+    "name": "Hardcover Book",
+    "category": "Tool",
+    "page": 111,
+    "pdfPage": 112,
+    "stats": {
+      "Skills and Uses": "A Lore Skill",
+      "Could be used as a...": "Tusk",
+      "Bulk": "1",
+      "Cost": "25"
+    },
+    "text": "Skills and Uses: A Lore Skill · Could be used as a...: Tusk · Bulk: 1 · Cost: 25",
+    "nameEs": "Libro de tapa dura",
+    "textEs": "Habilidades y usos: Habilidad de conocimiento · Puede usarse como...: Colmillo · Bulk: 1 · Coste: 25",
+    "categoryEs": "Herramientas"
+  },
+  {
+    "id": "tool-surgeon-s-tools-111",
+    "name": "Surgeon’s Tools",
+    "category": "Tool",
+    "page": 111,
+    "pdfPage": 112,
+    "stats": {
+      "Skills and Uses": "Surgery, Medicine",
+      "Could be used as a...": "Acts purely as a tool",
+      "Bulk": "Light",
+      "Cost": "100"
+    },
+    "text": "Skills and Uses: Surgery, Medicine · Could be used as a...: Acts purely as a tool · Bulk: Light · Cost: 100",
+    "nameEs": "Herramientas de cirujano",
+    "textEs": "Habilidades y usos: Cirugía, Medicina · Puede usarse como...: Funciona simplemente como herramienta · Bulk: Ligero · Coste: 100",
+    "categoryEs": "Herramientas"
+  },
+  {
+    "id": "tool-thieves-tools-111",
+    "name": "Thieves’ Tools",
+    "category": "Tool",
+    "page": 111,
+    "pdfPage": 112,
+    "stats": {
+      "Skills and Uses": "Lock Picking, Trap Disarming",
+      "Could be used as a...": "Acts purely as a tool",
+      "Bulk": "Light",
+      "Cost": "50"
+    },
+    "text": "Skills and Uses: Lock Picking, Trap Disarming · Could be used as a...: Acts purely as a tool · Bulk: Light · Cost: 50",
+    "nameEs": "Herramientas de ladrón",
+    "textEs": "Habilidades y usos: Abrir cerraduras, Desactivar trampas · Puede usarse como... a...: Funciona exclusivamente como herramienta · Bulk: Ligera · Coste: 50",
+    "categoryEs": "Herramientas"
+  },
+  {
+    "id": "tool-hammer-and-pitons-111",
+    "name": "Hammer and Pitons",
+    "category": "Tool",
+    "page": 111,
+    "pdfPage": 112,
+    "stats": {
+      "Skills and Uses": "Climbing",
+      "Could be used as a...": "Bolt",
+      "Bulk": "1",
+      "Cost": "25"
+    },
+    "text": "Skills and Uses: Climbing · Could be used as a...: Bolt · Bulk: 1 · Cost: 25",
+    "nameEs": "Martillo y pitones",
+    "textEs": "Habilidades y usos: Escalada · Podría usarse como...: Perno · Bulk: 1 · Coste: 25",
+    "categoryEs": "Herramientas"
+  },
+  {
+    "id": "tool-saw-111",
+    "name": "Saw",
+    "category": "Tool",
+    "page": 111,
+    "pdfPage": 112,
+    "stats": {
+      "Skills and Uses": "Building, cutting down plants",
+      "Could be used as a...": "Hook, Polehook",
+      "Bulk": "1",
+      "Cost": "25"
+    },
+    "text": "Skills and Uses: Building, cutting down plants · Could be used as a...: Hook, Polehook · Bulk: 1 · Cost: 25",
+    "nameEs": "Sierra",
+    "textEs": "Habilidades y usos: Construcción, tala de plantas · Podría usarse como...: Gancho, gancho · Bulk: 1 · Coste: 25",
+    "categoryEs": "Herramientas"
+  },
+  {
+    "id": "tool-measuring-tool-111",
+    "name": "Measuring Tool",
+    "category": "Tool",
+    "page": 111,
+    "pdfPage": 112,
+    "stats": {
+      "Skills and Uses": "Building, Trapmaking",
+      "Could be used as a...": "Acts purely as a tool",
+      "Bulk": "Light",
+      "Cost": "10"
+    },
+    "text": "Skills and Uses: Building, Trapmaking · Could be used as a...: Acts purely as a tool · Bulk: Light · Cost: 10",
+    "nameEs": "Herramienta de medición",
+    "textEs": "Habilidades y usos: Construcción, fabricación de trampas · Podría usarse como...: Funciona exclusivamente como herramienta · Bulk: Ligera · Coste: 10",
+    "categoryEs": "Herramientas"
+  },
+  {
+    "id": "item-bandolier-112",
+    "name": "Bandolier",
+    "category": "Item",
+    "page": 112,
+    "pdfPage": 113,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "50*"
+    },
+    "text": "Bulk: Light · Cost: 50* A bandolier expands the number of Belt slots a bug has access to by +1 for every 50 spent on the bandolier.",
+    "nameEs": "Bandolera",
+    "textEs": "Bulk: Ligera · Coste: 50* Una bandolera aumenta en 1 el número de ranuras de cinturón a las que tiene acceso un insecto por cada 50 gastados en ella.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-fancy-clothes-112",
+    "name": "Fancy Clothes",
+    "category": "Item",
+    "page": 112,
+    "pdfPage": 113,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "50"
+    },
+    "text": "Bulk: Light · Cost: 50 The wearer’s Cute is increased by 0.5.",
+    "nameEs": "Ropa elegante",
+    "textEs": "Bulk: Ligera · Coste: 50 El Cute del portador aumenta en 0,5.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-thirsty-straw-112",
+    "name": "Thirsty Straw",
+    "category": "Item",
+    "page": 112,
+    "pdfPage": 113,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "50"
+    },
+    "text": "Bulk: Light · Cost: 50 A portable pump that resembles a proboscis. Can be used to pump liquids into a container, or to expel them in a spray. When used with a falsk, its contents affect a Short Cone instead of being thrown. Terrain+ falsks affect a Large Cone instead.",
+    "nameEs": "Pajita sedienta",
+    "textEs": "Bulk: Ligera · Coste: 50 Una bomba portátil con forma de probóscide. Puede usarse para bombear líquidos a un recipiente o para expulsarlos en forma de chorro. Al usarla con un frasco, su contenido afecta a un cono corto en lugar de ser lanzado. Los frascos de Terreno+ afectan a un Cono Grande.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-1-square-of-thread-112",
+    "name": "1 square of Thread",
+    "category": "Item",
+    "page": 112,
+    "pdfPage": 113,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "1"
+    },
+    "text": "Bulk: Light · Cost: 1 Ordinary thread has a Load cap of 5, and will break if it exceeds its Load.",
+    "nameEs": "1 cuadrado de Hilo",
+    "textEs": "Bulk: Ligero · Coste: 1. El hilo ordinario tiene un límite de Load de 5 y se romperá si lo supera.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-1-square-of-silk-112",
+    "name": "1 square of Silk",
+    "category": "Item",
+    "page": 112,
+    "pdfPage": 113,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "5"
+    },
+    "text": "Bulk: Light · Cost: 5 Spider silk is stronger than ordinary thread, capable of handling heavier loads without breaking. It has a Load cap of 10.",
+    "nameEs": "1 cuadrado de Seda",
+    "textEs": "Bulk: Luz · Coste: 5 La seda de araña es más resistente que el hilo común y puede soportar cargas más pesadas sin romperse. Tiene un límite de Load de 10.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-1-square-of-flaskfuse-112",
+    "name": "1 square of Flaskfuse",
+    "category": "Item",
+    "page": 112,
+    "pdfPage": 113,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "5"
+    },
+    "text": "Bulk: Light · Cost: 5 A bit of rope soaked in greaseslime. When lit, it burns away rapidly and causes the falsk it is attached to to burst.",
+    "nameEs": "1 cuadrado de Frasco Fusible",
+    "textEs": "Bulk: Luz · Coste: 5 Un trozo de cuerda empapado en grasa viscosa. Al encenderse, se consume rápidamente y provoca que el frasco al que está unido explote.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-matchstick-112",
+    "name": "Matchstick",
+    "category": "Item",
+    "page": 112,
+    "pdfPage": 113,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "10"
+    },
+    "text": "Bulk: Light · Cost: 10 The matchstick is a 0 quality weapon with 1 base damage, which can be lit to cast light in range 4. Deals 1 environmental frie damage on hit when lit. The matchstick burns out at the end of the scene, and cannot be reused.",
+    "nameEs": "Cerilla",
+    "textEs": "Bulk: Luz · Coste: 10 La cerilla es un arma de calidad 0 con 1 de daño base, que se puede encender para proyectar luz en un alcance de 4. Inflige 1 de daño ambiental al impactar cuando está encendida. La cerilla se consume al final de la escena y no se puede reutilizar.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-sheet-of-vespine-paper-112",
+    "name": "Sheet of Vespine Paper",
+    "category": "Item",
+    "page": 112,
+    "pdfPage": 113,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "5"
+    },
+    "text": "Bulk: Light · Cost: 5 Durable paper that is hard to wreck.",
+    "nameEs": "Hoja de papel Vespine",
+    "textEs": "Bulk: Ligero · Coste: 5 Papel resistente y difícil de estropear.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-vial-of-ink-112",
+    "name": "Vial of Ink",
+    "category": "Item",
+    "page": 112,
+    "pdfPage": 113,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "10"
+    },
+    "text": "Bulk: Light · Cost: 10 Ink used for writing.",
+    "nameEs": "Frasco de tinta",
+    "textEs": "Bulk: Ligero · Coste: 10 Tinta para escribir.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-herbal-balm-112",
+    "name": "Herbal Balm",
+    "category": "Item",
+    "page": 112,
+    "pdfPage": 113,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "15"
+    },
+    "text": "Bulk: Light · Cost: 15 When applied during a rest, the balm enhances a bug's natural healing, increasing the Hearts recovered that rest by 1.",
+    "nameEs": "Bálsamo de hierbas",
+    "textEs": "Bulk: Luz · Coste: 15. Al aplicarse durante un descanso, el bálsamo mejora la curación natural de un insecto, aumentando en 1 los Corazones recuperados durante ese descanso.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-pollen-treated-bandages-113",
+    "name": "Pollen-treated Bandages",
+    "category": "Item",
+    "page": 113,
+    "pdfPage": 114,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "30"
+    },
+    "text": "Bulk: Light · Cost: 30 When applied during a rest, the pollen-treated bandages enhance a bug's natural healing, increasing the Hearts recovered that rest by 2.",
+    "nameEs": "Vendas tratadas con polen",
+    "textEs": "Bulk: Luz · Coste: 30. Al aplicarse durante un descanso, las vendas tratadas con polen mejoran la curación natural de un insecto, aumentando en 2 los Corazones recuperados durante ese descanso.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-scrap-patch-113",
+    "name": "Scrap Patch",
+    "category": "Item",
+    "page": 113,
+    "pdfPage": 114,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "10"
+    },
+    "text": "Bulk: Light · Cost: 10 When applied to armor outside of combat, it restores 1 Durability.",
+    "nameEs": "Parche de chatarra",
+    "textEs": "Bulk: Luz · Coste: 10. Al aplicarse a la armadura fuera de combate, restaura 1 punto de Durabilidad.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-armor-patch-113",
+    "name": "Armor Patch",
+    "category": "Item",
+    "page": 113,
+    "pdfPage": 114,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "20"
+    },
+    "text": "Bulk: Light · Cost: 20 When applied to armor outside of combat, it restores 2 Durability.",
+    "nameEs": "Parche de armadura",
+    "textEs": "Bulk: Ligero · Coste: 20. Al aplicarse a la armadura fuera de combate, restaura 2 puntos de durabilidad.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-repair-wax-113",
+    "name": "Repair Wax",
+    "category": "Item",
+    "page": 113,
+    "pdfPage": 114,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "50"
+    },
+    "text": "Bulk: Light · Cost: 50 Can be applied to a piece of equipment at any time for 1 Stamina. Restores 2 Durability/Deterioration immediately. Can also be applied to a bug’s Shell to restore up to 2 lost Shell.",
+    "nameEs": "Cera de reparación",
+    "textEs": "Bulk: Ligero · Coste: 50. Se puede aplicar a cualquier pieza de equipo en cualquier momento por 1 Stamina. Restaura 2 puntos de durabilidad/deterioro inmediatamente. También se puede aplicar al Shell de un insecto para restaurar hasta 2 Shell perdidos.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-chunk-of-shellwood-113",
+    "name": "Chunk of Shellwood",
+    "category": "Item",
+    "page": 113,
+    "pdfPage": 114,
+    "stats": {
+      "Bulk": "1",
+      "Cost": "25"
+    },
+    "text": "Bulk: 1 · Cost: 25 A piece of tough wood, used to make shields, armor, furniture, or buildings.",
+    "nameEs": "Trozo de madera de concha",
+    "textEs": "Bulk: 1 · Coste: 25. Un trozo de madera resistente, utilizado para fabricar escudos, armaduras, muebles o edificios.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-chunk-of-ore-113",
+    "name": "Chunk of Ore",
+    "category": "Item",
+    "page": 113,
+    "pdfPage": 114,
+    "stats": {
+      "Bulk": "1",
+      "Cost": "50"
+    },
+    "text": "Bulk: 1 · Cost: 50 Metal ore that can be used to craft various weapons and tools.",
+    "nameEs": "Trozo de mineral",
+    "textEs": "Bulk: 1 · Coste: 50. Mineral metálico que se puede usar para fabricar diversas armas y herramientas.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-chunk-of-pale-ore-113",
+    "name": "Chunk of Pale Ore",
+    "category": "Item",
+    "page": 113,
+    "pdfPage": 114,
+    "stats": {
+      "Bulk": "1",
+      "Cost": "1000"
+    },
+    "text": "Bulk: 1 · Cost: 1000 A strong and incredibly rare metal ore. Can be used to upgrade weapons.",
+    "nameEs": "Trozo de mineral pálido",
+    "textEs": "Bulk: 1 · Coste: 1000. Un mineral metálico resistente y extremadamente raro. Se puede usar para mejorar armas.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "collectible-sacred-petal-113",
+    "name": "Sacred Petal",
+    "category": "Collectible",
+    "page": 113,
+    "pdfPage": 114,
+    "stats": {
+      "Effects": "Collecting three sacred petals grants a bug +1 Max Heart. This consumes the petals.",
+      "Cost": "Varies"
+    },
+    "text": "Effects: Collecting three sacred petals grants a bug +1 Max Heart. This consumes the petals. · Cost: Varies",
+    "nameEs": "Pétalo sagrado",
+    "textEs": "Efectos: Recolectar tres pétalos sagrados otorga un error que aumenta en +1 el Heart máximo. Esto consume los pétalos. • Coste: Variable",
+    "categoryEs": "Objetos de colección"
+  },
+  {
+    "id": "collectible-blessed-shard-113",
+    "name": "Blessed Shard",
+    "category": "Collectible",
+    "page": 113,
+    "pdfPage": 114,
+    "stats": {
+      "Effects": "Collecting three blessed shards of amber grants a bug +1 Max Stamina. This consumes the shards.",
+      "Cost": "Varies"
+    },
+    "text": "Effects: Collecting three blessed shards of amber grants a bug +1 Max Stamina. This consumes the shards. · Cost: Varies",
+    "nameEs": "Fragmento Bendito",
+    "textEs": "Efectos: Al recolectar tres fragmentos benditos de ámbar, un insecto obtiene +1 de Stamina máximo. Esto consume los fragmentos. • Coste: Variable",
+    "categoryEs": "Objetos de colección"
+  },
+  {
+    "id": "collectible-vessel-fragment-113",
+    "name": "Vessel Fragment",
+    "category": "Collectible",
+    "page": 113,
+    "pdfPage": 114,
+    "stats": {
+      "Effects": "Collecting three vessel fragments grants a bug +1 Max Soul. This consumes the fragments.",
+      "Cost": "Varies"
+    },
+    "text": "Effects: Collecting three vessel fragments grants a bug +1 Max Soul. This consumes the fragments. · Cost: Varies",
+    "nameEs": "Fragmento de Recipiente",
+    "textEs": "Efectos: Al recolectar tres fragmentos de recipiente, un insecto obtiene +1 de Soul máximo. Esto consume los fragmentos. • Coste: Variable",
+    "categoryEs": "Objetos de colección"
+  },
+  {
+    "id": "collectible-notch-slot-113",
+    "name": "Notch Slot",
+    "category": "Collectible",
+    "page": 113,
+    "pdfPage": 114,
+    "stats": {
+      "Effects": "This slot may be affxied to a bug’s body to grant them an additional Notch.",
+      "Cost": "Varies"
+    },
+    "text": "Effects: This slot may be affxied to a bug’s body to grant them an additional Notch. · Cost: Varies",
+    "nameEs": "Ranura de Muesca",
+    "textEs": "Efectos: Esta ranura se puede añadir al cuerpo de un insecto para otorgarle una Muesca adicional. • Coste: Variable",
+    "categoryEs": "Objetos de colección"
+  },
+  {
+    "id": "item-pouch-114",
+    "name": "Pouch",
+    "category": "Item",
+    "page": 114,
+    "pdfPage": 115,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "50"
+    },
+    "text": "Bulk: Light · Cost: 50 A pouch may hold up to 1 Bulk of items that do not count against the Load of the bug carrying it. Additional Bulk loaded into the pouch counts against the bug's Load normally. Items within that could be damaged by environmental hazards aren't harmed unless the pouch is destroyed frist. So long as only one item is contained in the pouch, it may be accessed as if it were a Belt item. A light source held in a pouch is carried in a harness and still provides light.",
+    "nameEs": "Bolsa",
+    "textEs": "Bulk: Luz • Coste: 50 Una bolsa puede contener hasta 1 Bulk de objetos que no se contabilizan para el Load del insecto que la lleva. Los Bulk adicionales cargados en la bolsa se contabilizan normalmente para el Load del insecto. Los objetos que puedan dañarse por peligros ambientales no sufren daños a menos que la bolsa se destruya primero. Mientras solo haya un objeto en la bolsa, se puede acceder a él como si fuera un objeto del cinturón. Una fuente de luz contenida en una bolsa se lleva en un arnés y sigue proporcionando luz.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-saddle-114",
+    "name": "Saddle",
+    "category": "Item",
+    "page": 114,
+    "pdfPage": 115,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "25"
+    },
+    "text": "Bulk: Light · Cost: 25 A bug equipped with a saddle can treat one carried bug as being 2 Bulk less.",
+    "nameEs": "Silla de montar",
+    "textEs": "Bulk: Luz • Coste: 25 Un insecto equipado con una silla de montar puede considerar que un insecto que lleva consigo tiene 2 Bulk menos.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-lumarock-114",
+    "name": "Lumarock",
+    "category": "Item",
+    "page": 114,
+    "pdfPage": 115,
+    "stats": {
+      "Bulk": "1",
+      "Cost": "10"
+    },
+    "text": "Bulk: 1 · Cost: 10 This rock is covered in glowing moss that passively lights an area within a Range of 1 from the carrier. The carrier may take it in a free hand to increase its Range to 2.",
+    "nameEs": "Roca Lumafyl",
+    "textEs": "Bulk: 1 · Coste: 10 Esta roca está cubierta de musgo brillante que ilumina pasivamente un área dentro de un alcance de 1 desde el portador. El portador puede tomarla en una mano libre para aumentar su alcance a 2.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-lumafyl-bulb-114",
+    "name": "Lumafyl Bulb",
+    "category": "Item",
+    "page": 114,
+    "pdfPage": 115,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "25"
+    },
+    "text": "Bulk: Light · Cost: 25 Passively lights an area within a Range of 3 from the carrier. The carrier may take the lantern in a free hand to increase its Range to 5. The bulb may break if dropped or damaged, releasing the lumafyl.",
+    "nameEs": "Bombilla Lumafyl",
+    "textEs": "Bulk: Luz · Coste: 25 Ilumina pasivamente un área dentro de un alcance de 3 desde el portador. El portador puede tomar la linterna en una mano libre para aumentar su alcance a 5. La bombilla puede romperse si se cae o se daña, liberando el lumafyl.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-lumafyl-lantern-114",
+    "name": "Lumafyl Lantern",
+    "category": "Item",
+    "page": 114,
+    "pdfPage": 115,
+    "stats": {
+      "Bulk": "1",
+      "Cost": "50"
+    },
+    "text": "Bulk: 1 · Cost: 50 Passively lights an area within a Range of 4 from the carrier. The carrier may take the lantern in a free hand to increase its Range to 6. This lantern is sturdy material, and diffciult to break. It has Durability of 4, as armor.",
+    "nameEs": "Linterna Lumafyl",
+    "textEs": "Bulk: 1 · Coste: 50 Ilumina pasivamente un área dentro de un alcance de 4 desde el portador. El portador puede tomar la linterna con una mano libre para aumentar su alcance a 6. Esta linterna está hecha de un material resistente y es difícil de romper. Tiene una durabilidad de 4, como una armadura.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-dreamsnatcher-114",
+    "name": "Dreamsnatcher",
+    "category": "Item",
+    "page": 114,
+    "pdfPage": 115,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "100"
+    },
+    "text": "Bulk: Light · Cost: 100 These totems are charged by extracting Soul from (usually) feral bugs and trapping it to be drawn upon later. An empty dreamsnatcher can be fliled by waving it over a fresh corpse. It contains 1 Soul when fliled, which a bug may draw out as a Focus Action.",
+    "nameEs": "Ladrón de Sueños",
+    "textEs": "Bulk: Luz · Coste: 100 Estos tótems se cargan extrayendo Soul de insectos (generalmente salvajes) y atrapándolos para usarlos posteriormente. Un arrebato de sueños vacío se puede llenar agitándolo sobre un cadáver reciente. Contiene 1 Soul al llenarse, que un insecto puede extraer como acción de concentración.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-greasegland-114",
+    "name": "Greasegland",
+    "category": "Item",
+    "page": 114,
+    "pdfPage": 115,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "10"
+    },
+    "text": "Bulk: Light · Cost: 10 A gland which produces greaseslime. Produces enough to flil a Grease Flask once per rest. While carried, greaseslime on the bearer does not wear or wash off.",
+    "nameEs": "Glándula de grasa",
+    "textEs": "Bulk: Luz · Coste: 10 Una glándula que produce baba de grasa. Produce suficiente para llenar un frasco de grasa una vez por descanso. Mientras se lleva encima, la baba de grasa no se desgasta ni se elimina con el lavado.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-blessed-amber-or-crystal-heart-115",
+    "name": "Blessed Amber or Crystal Heart",
+    "category": "Item",
+    "page": 115,
+    "pdfPage": 116,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "Must be found"
+    },
+    "text": "Bulk: Light · Cost: Must be found A bug bearing a piece of blessed mineral may choose to perform a Great Dash if they have not yet moved that turn. A Great Dash expends all of the bug's Speed, but allows them to dash in a single horizontal direction indefni itely, until they strike a wall or choose to end the Dash.",
+    "nameEs": "Ámbar o Cristal Bendito Heart",
+    "textEs": "Bulk: Luz · Coste: Debe encontrarse. Un insecto que porta un trozo de mineral bendito puede realizar una Gran Carrera si aún no se ha movido en ese turno. Una Gran Carrera consume todo el Speed del insecto, pero le permite correr en una única dirección horizontal indefinidamente, hasta que choque contra una pared o decida finalizar la Carrera.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-mantis-claws-115",
+    "name": "Mantis Claws",
+    "category": "Item",
+    "page": 115,
+    "pdfPage": 116,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "Must be found"
+    },
+    "text": "Bulk: Light · Cost: Must be found While carried, a bug is treated as though it possessed Climbing. A bug that already possesses Climbing may climb even on greased surfaces.",
+    "nameEs": "Garras de Mantis",
+    "textEs": "Bulk: Luz · Coste: Debe encontrarse. Mientras se lleva consigo, un insecto se considera como si poseyera la habilidad de Trepar. Un insecto que ya posee la habilidad de Trepar puede trepar incluso sobre superficies resbaladizas.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-mothwing-cloak-115",
+    "name": "Mothwing Cloak",
+    "category": "Item",
+    "page": 115,
+    "pdfPage": 116,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "Must be found"
+    },
+    "text": "Bulk: Light · Cost: Must be found While carried, a bug's dash and jump action gains +1 maximum distance.",
+    "nameEs": "Capa de Alas de Polilla",
+    "textEs": "Bulk: Ligera · Coste: Debe encontrarse. Mientras la lleva, la acción de correr y saltar de un insecto gana +1 de distancia máxima.",
+    "categoryEs": "Objetos"
+  },
+  {
+    "id": "item-royal-wings-115",
+    "name": "Royal Wings",
+    "category": "Item",
+    "page": 115,
+    "pdfPage": 116,
+    "stats": {
+      "Bulk": "Light",
+      "Cost": "Must be found"
+    },
+    "text": "Bulk: Light · Cost: Must be found A marvel of the royal family, given in recognition of valiant service. A bug in possession of this trinket may spend a Soul during their turn to act as though they possessed Flight. Bugs that already possess Lesser Flight or Flight may use the wings to have the Stamina costs of using these traits reduced by 1.",
+    "nameEs": "Alas Reales",
+    "textEs": "Bulk: Ligera · Coste: Debe encontrarse. Una maravilla de la familia real, otorgada en reconocimiento a un servicio valeroso. Un insecto que posea este amuleto puede gastar un Soul durante su turno para actuar como si poseyera Vuelo. Los insectos que ya poseen Vuelo Menor o Vuelo pueden usar las alas para que el coste Stamina de usar estas habilidades se reduzca en 1.",
+    "categoryEs": "Objetos"
+  }
+]

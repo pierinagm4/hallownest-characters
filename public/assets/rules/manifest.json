@@ -46,8 +46,9 @@
     "pdfPage": 11,
     "printedPage": 10,
     "xref": 275,
-    "sha256": "c48cb40bb10c6e3bd3fc19d629ccd6a88a1ed1742f602fc857d6c8f27321e394",
-    "rights": "Source artwork; verify attribution and redistribution terms before public release."
+    "sha256": "61c147048211b5cd15cfc514afdac3bd4c72ff9b84e4e9045c7976dbefba4ccf",
+    "rights": "Source artwork; verify attribution and redistribution terms before public release.",
+    "alphaMaskXref": 276
   },
   {
     "id": "pdf-template-277",
