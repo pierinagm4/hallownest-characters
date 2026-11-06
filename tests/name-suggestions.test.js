@@ -1,0 +1,10 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {suggestedNames,applySuggestedName,renderNameSuggestions} from '../src/name-suggestions.js';
+import {captureStep} from '../src/wizard.js';
+import {blank} from '../src/domain.js';
+import {newHero,captureHero} from '../src/heroes/engine.js';
+import {translate} from '../src/i18n.js';
+test('the exact supplied names appear alphabetically without markup artifacts',()=>{assert.deepEqual(suggestedNames.male,['Fuzz','Grel','Maggot','Neo','Nightmare','Nugget','Rurrin','Scooter','Seraph','Uvok']);assert.deepEqual(suggestedNames.female,['Ant','Ash','Cia','Crystal','Dot','Marble','Nulia','Pupa','Tick','Umbra']);});
+test('both systems persist optional gender without altering the chosen name or original draft',()=>{for(const [create,capture] of [[()=>blank('My name','Creator'),captureStep],[newHero,captureHero]]){const original=create();original.name='My name';let c=capture(original,0,{characterGender:'female'});assert.equal(c.name,'My name');assert.equal(c.gender,'female');assert.equal(original.gender,undefined);c=applySuggestedName(c,'Umbra');assert.equal(c.name,'Umbra');assert.equal(capture(c,0,{characterGender:'male'}).name,'Umbra');assert.equal(capture(c,0,{characterGender:''}).gender,'');assert.throws(()=>applySuggestedName(c,'Neo'),/invalid_name_suggestion/);}});
+test('suggestions render as selectable alphabetical buttons with accessible selected state in both languages',()=>{for(const lang of ['es','en']){const t=k=>translate(lang,k),html=renderNameSuggestions({gender:'male',name:'Neo'},t);assert.equal((html.match(/data-action="choose-name"/g)||[]).length,10);assert.ok(html.indexOf('>Fuzz<')<html.indexOf('>Uvok<'));assert.ok(html.includes('data-suggested-name="Neo" aria-pressed="true"'));assert.ok(!renderNameSuggestions({},t).includes('data-action="choose-name"'));assert.ok(!html.includes('undefined'));}});

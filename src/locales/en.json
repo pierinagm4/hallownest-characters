@@ -737,5 +737,12 @@
   "heroes_welcome_gm": "The GM runs the game and resolves questions. Ask about your character’s origin, campaign decisions and incomplete rules, such as Cutting Arms natural damage. The game guide documents the platform’s rules adjustments. You can learn combat details as you play.",
   "heroes_welcome_start": "Got it · begin step 1",
   "heroes_welcome_review": "Review the getting-started guide",
-  "heroes_passive": "Passive"
+  "heroes_passive": "Passive",
+  "character_gender": "Character gender (optional)",
+  "gender_not_selected": "Not selected",
+  "gender_male": "Male",
+  "gender_female": "Female",
+  "name_suggestions_help": "Choose a gender to see suggested names in alphabetical order. Select one to use it or type your own name; changing gender does not replace a name you have entered.",
+  "suggested_names": "Suggested names",
+  "invalid_name_suggestion": "Choose a suggestion from the current list."
 }

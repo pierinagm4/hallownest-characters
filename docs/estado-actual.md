@@ -63,3 +63,5 @@ Diseño de hoja: columnas independientes para evitar el hueco bajo estadísticas
 Permisos actualizados: cualquiera puede eliminar desde Home y desde ambos sistemas, con nombre exacto y versión revisada; soporte local y remoto. Aplicar supabase/public-deletion.sql en el proyecto real: el conector rechaza el acceso. 96 pruebas pasan; compilación correcta. La publicación por consola sigue bloqueada por getaddrinfo() thread failed to start.
 
 Bienvenida de Héroes antes del paso 1: siete temas para novatos, atributos y recursos, raza/clase, habilidades, equipo y acuerdos con el GM, bilingüe. Enlace de consulta desde identidad. Pasivas con etiqueta y tratamiento morado en selección racial y hoja, con colores específicos claro/oscuro. 100 pruebas pasan y compilación correcta.
+
+Sugerencias de nombres compartidas por ambos creadores: género opcional, diez nombres por lista en orden alfabético, selección mediante botones y nombre libre. El cambio de género no sustituye un nombre existente. Campo persistido en borradores y ediciones. 103 pruebas pasan y compilación correcta.
