@@ -13,9 +13,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/coraza-robusta.png",
-    "imageWidth": 415,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/coraza-robusta.png",
+    "imageWidth": 124,
+    "imageHeight": 124,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "atrapa-almas",
@@ -31,9 +32,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/atrapa-almas.png",
-    "imageWidth": 416,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/atrapa-almas.png",
+    "imageWidth": 129,
+    "imageHeight": 129,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "piedra-de-chaman",
@@ -49,9 +51,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/piedra-de-chaman.png",
-    "imageWidth": 415,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/piedra-de-chaman.png",
+    "imageWidth": 132,
+    "imageHeight": 132,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "maestro-de-las-embestidas",
@@ -65,9 +68,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/maestro-de-las-embestidas.png",
-    "imageWidth": 415,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/maestro-de-las-embestidas.png",
+    "imageWidth": 133,
+    "imageHeight": 133,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "maestro-de-los-sprints",
@@ -84,9 +88,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/maestro-de-los-sprints.png",
-    "imageWidth": 416,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/maestro-de-los-sprints.png",
+    "imageWidth": 152,
+    "imageHeight": 152,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "devora-almas",
@@ -100,9 +105,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/devora-almas.png",
-    "imageWidth": 415,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/devora-almas.png",
+    "imageWidth": 137,
+    "imageHeight": 137,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "duro-golpe",
@@ -118,9 +124,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/duro-golpe.png",
-    "imageWidth": 415,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/duro-golpe.png",
+    "imageWidth": 147,
+    "imageHeight": 147,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "marca-de-orgullo",
@@ -134,9 +141,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/marca-de-orgullo.png",
-    "imageWidth": 416,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/marca-de-orgullo.png",
+    "imageWidth": 134,
+    "imageHeight": 134,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "espinas-de-agonia",
@@ -150,9 +158,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/espinas-de-agonia.png",
-    "imageWidth": 415,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/espinas-de-agonia.png",
+    "imageWidth": 136,
+    "imageHeight": 136,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "coraza-de-baldur",
@@ -168,9 +177,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/coraza-de-baldur.png",
-    "imageWidth": 415,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/coraza-de-baldur.png",
+    "imageWidth": 145,
+    "imageHeight": 145,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "corte-rapido",
@@ -186,9 +196,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/corte-rapido.png",
-    "imageWidth": 416,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/corte-rapido.png",
+    "imageWidth": 132,
+    "imageHeight": 132,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "utero-brillante",
@@ -202,9 +213,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/utero-brillante.png",
-    "imageWidth": 415,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/utero-brillante.png",
+    "imageWidth": 121,
+    "imageHeight": 121,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "vampirismo-de-savia-sangre",
@@ -220,9 +232,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/vampirismo-de-savia-sangre.png",
-    "imageWidth": 415,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/vampirismo-de-savia-sangre.png",
+    "imageWidth": 145,
+    "imageHeight": 166,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "sangrecolmena",
@@ -238,9 +251,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/sangrecolmena.png",
-    "imageWidth": 416,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/sangrecolmena.png",
+    "imageWidth": 135,
+    "imageHeight": 135,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "hongo-con-esporas",
@@ -254,9 +268,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/hongo-con-esporas.png",
-    "imageWidth": 415,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/hongo-con-esporas.png",
+    "imageWidth": 132,
+    "imageHeight": 132,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "cancion-de-larvas",
@@ -272,9 +287,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/cancion-de-larvas.png",
-    "imageWidth": 415,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/cancion-de-larvas.png",
+    "imageWidth": 154,
+    "imageHeight": 154,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "blason-del-defensor",
@@ -290,9 +306,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/blason-del-defensor.png",
-    "imageWidth": 416,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/blason-del-defensor.png",
+    "imageWidth": 131,
+    "imageHeight": 131,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "escudo-onirico",
@@ -306,9 +323,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/escudo-onirico.png",
-    "imageWidth": 415,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/escudo-onirico.png",
+    "imageWidth": 129,
+    "imageHeight": 128,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "corazon-de-savia",
@@ -322,9 +340,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/corazon-de-savia.png",
-    "imageWidth": 415,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/corazon-de-savia.png",
+    "imageWidth": 147,
+    "imageHeight": 147,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "nucleo-de-savia",
@@ -340,9 +359,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/nucleo-de-savia.png",
-    "imageWidth": 416,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/nucleo-de-savia.png",
+    "imageWidth": 153,
+    "imageHeight": 153,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "bendicion-de-joni",
@@ -356,9 +376,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/bendicion-de-joni.png",
-    "imageWidth": 415,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/bendicion-de-joni.png",
+    "imageWidth": 129,
+    "imageHeight": 129,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "tuercehechizos",
@@ -374,9 +395,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/tuercehechizos.png",
-    "imageWidth": 415,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/tuercehechizos.png",
+    "imageWidth": 157,
+    "imageHeight": 157,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "tremando",
@@ -392,9 +414,10 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/tremando.png",
-    "imageWidth": 416,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/tremando.png",
+    "imageWidth": 164,
+    "imageHeight": 164,
+    "imageMethod": "embedded-pdf-icon"
   },
   {
     "id": "furia-de-los-caidos",
@@ -410,8 +433,9 @@
     "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
     "sourceVersion": "2.6",
     "imageKind": "charm",
-    "image": "/assets/heroes/v26/charms/furia-de-los-caidos.png",
-    "imageWidth": 415,
-    "imageHeight": 235
+    "image": "/assets/heroes/v26/charms/icons/furia-de-los-caidos.png",
+    "imageWidth": 138,
+    "imageHeight": 138,
+    "imageMethod": "embedded-pdf-icon"
   }
 ]

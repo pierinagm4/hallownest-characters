@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
 import {newHero,chooseHeroRace,chooseHeroClass,heroStats,heroStatBreakdown,heroStatChanges,heroExplorationChecks,addHeroExperience,heroLevelPreview,heroCatalog} from '../src/heroes/engine.js';
-import {renderClassSelector,renderHeroesSheet} from '../src/heroes/ui.js';
+import {renderClassSelector,renderHeroesSheet,renderHeroesEquipment} from '../src/heroes/ui.js';
 import {renderHeroCreationSummary} from '../src/heroes/creation-summary.js';
 import {translate} from '../src/i18n.js';
 const make=()=>chooseHeroClass(chooseHeroRace(newHero(),'los-mantis'),'guardian-del-sueno');
@@ -17,3 +17,5 @@ test('all twenty-four charm references match the extracted source manifest',()=>
 test('hero sheet renders novice instructions, exploration and owned Charm illustrations bilingually',()=>{for(const t of [es,en]){const html=renderHeroesSheet({...make(),id:'saved-character'},t);assert.ok(html.includes('hero-first-session'));assert.ok(html.includes('/assets/heroes/v26/charms/'));for(const skill of ['PER','INV','SOB'])assert.ok(html.includes(skill));assert.ok(!html.includes('undefined'));}});
 
 test('HP and Soul have automatic save fields and no cramped submit buttons',()=>{const html=renderHeroesSheet({...make(),id:'saved'},es);const forms=[...html.matchAll(/<form class="hero-resource-form"[\s\S]*?<\/form>/g)].map(x=>x[0]);assert.equal(forms.length,2);for(const form of forms){assert.ok(form.includes('data-hero-resource-value'));assert.ok(form.includes('role="status"'));assert.ok(!form.includes('<button'));assert.ok(form.includes('min="0"'));}});
+
+test('creation Charm cards display one illustration and text-only expanded rules',()=>{for(const t of [es,en]){const html=renderHeroesEquipment(make(),t),cards=[...html.matchAll(/<article class="hero-charm-card">([\s\S]*?)<\/article>/g)].map(m=>m[1]).filter(card=>card.includes('data-hero-charm-owned'));assert.equal(cards.length,24);for(const card of cards){assert.equal((card.match(/<img /g)||[]).length,1);const rules=card.match(/<details>([\s\S]*?)<\/details>/)?.[1];assert.ok(rules);assert.ok(!rules.includes('<img'));assert.ok(!rules.includes('<figure'));}}});
