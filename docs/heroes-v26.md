@@ -10,7 +10,7 @@ Ver [monturas-v2.6.md](monturas-v2.6.md) para las reglas y el comportamiento de 
 
 ## Pendiente antes de considerar cerrada toda la migración
 
-- Completar la revisión editorial y las descripciones completas de habilidades de cada ser dentro del compendio (por ahora muestra referencia, ilustración, estadísticas y enlace al PDF).
+- Revisión editorial adicional de las traducciones del bestiario con el GM. Las 46 fichas ya incluyen ataques, pasivas, comportamiento y botín publicado; ver `compendio-seres.md` para cobertura y discrepancias.
 - Revisar visualmente la interfaz en navegador y dispositivos reales.
 - Ejecutar y verificar la eliminación de personajes antiguos en el proyecto Supabase de Hallownest; no se ha ejecutado una eliminación remota en esta sesión.
 - Auditar los casos especiales condicionales de todas las nuevas clases y amuletos. Los efectos sobre enemigos, posiciones y órdenes de monturas se resuelven con el GM; no existe un tablero de combate que los automatice.

@@ -790,5 +790,7 @@
   "heroes_art_unavailable": "Prepara el arte, equipa un arma compatible y comprueba su recarga.",
   "heroes_gm_slot_cost": "Coste de ranuras acordado con el GM",
   "heroes_unknown_charm_slots": "Indica con tu GM el coste de ranuras de los amuletos sin valor legible.",
-  "compendium": "Compendio"
+  "compendium": "Compendio",
+  "mount_aggression_unknown": "Tu GM debe indicar los PA antes de intentar la doma. Puedes guardar la montura sin ese dato.",
+  "mount_movement_unknown": "Indica el movimiento de la montura antes de montarla. Puedes guardarla y completar ese dato después."
 }

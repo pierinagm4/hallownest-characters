@@ -790,5 +790,7 @@
   "heroes_art_unavailable": "Prepare this art, equip a matching weapon and check its cooldown.",
   "heroes_gm_slot_cost": "Slot cost agreed with the GM",
   "heroes_unknown_charm_slots": "Ask your GM to set the slot cost of Charms without a readable value.",
-  "compendium": "Compendium"
+  "compendium": "Compendium",
+  "mount_aggression_unknown": "Ask your GM to set PA before attempting taming. You can save the mount without it.",
+  "mount_movement_unknown": "Set the mount’s movement before riding it. You can save it and fill this in later."
 }

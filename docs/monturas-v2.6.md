@@ -4,7 +4,7 @@ Fuente: reglamento 2.6, páginas 87–88. Las criaturas se referencian a *Seres 
 
 La hoja permite una montura principal y una de carga. Puede añadirse desde su sección o desde el compendio abierto en la hoja. Desde Home el compendio permite consultar; para añadir se necesita abrir una hoja de este juego.
 
-El GM confirma que el ser puede domesticarse, aprueba sus atributos y determina PA. El catálogo rellena únicamente los valores publicados. Los atributos ausentes permanecen vacíos; no se inventan valores cero. Las monturas no reciben RA ni hechizos del catálogo de enemigos.
+El GM confirma que el ser puede domesticarse, aprueba su uso como montura. El catálogo rellena automáticamente únicamente los valores publicados. Los atributos ausentes permanecen vacíos y son opcionales al añadir o guardar; no se inventan valores cero. Los PA pueden completarse después y solo se necesitan para intentar la doma. Las monturas no reciben RA ni hechizos del catálogo de enemigos.
 
 - Doma pacífica: tres éxitos de FVO contra CD 10 + PA, en sesiones distintas. Dos fallos provocan hostilidad. No se repite un éxito en la misma sesión; pueden ocurrir dos fallos en una sesión.
 - Doma forzada: con 5 HP o menos, FUE o FVO contra CD 10 + PA. Tras fallar, el GM decide si se enfurece. Una criatura hostil todavía puede domesticarse por la fuerza si cumple el requisito de HP.
@@ -18,3 +18,5 @@ Se guardan HP actuales/máximos, movimiento, FUE, DES, DEF, FVO, PA, nombre, not
 La interfaz y las reglas de esta sección se muestran en ES/EN. La clasificación de candidatos domesticables depende del GM y no se deduce automáticamente de la ilustración, tamaño ni estadísticas del enemigo.
 
 Validación: pruebas de límites, atributos ausentes, sesiones distintas, hostilidad, doma forzada, acciones, movimiento, caídas, persistencia, ajustes y traducciones. La revisión visual en navegador y dispositivos reales sigue pendiente.
+
+Selector visual: lista desplegable con miniatura, nombre y datos básicos de cada ser, búsqueda ES/EN sin distinción de acentos, orden alfabético según idioma y navegación por teclado. La opción elegida mantiene una miniatura; después de añadirla, la hoja muestra un retrato de 64 × 64 junto al nombre de la montura. La selección rellena los valores publicados, conserva los nombres personalizados y permite guardar sin completar atributos ausentes. Una doma sin PA o montar sin movimiento conocido muestra una indicación específica, sin inventar valores ni impedir guardar la ficha. Verificado en navegador local, incluido tamaño móvil.
