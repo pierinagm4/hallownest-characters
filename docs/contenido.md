@@ -18,3 +18,7 @@ Las nueve imágenes del selector de raza se extraen directamente de los objetos 
 El selector muestra una sola raza con su ilustración, valores iniciales, crecimiento, bonos y habilidades; las clases también usan un selector contextual, sin imágenes inventadas porque sus páginas carecen de ilustraciones propias. Las mismas imágenes aparecen al consultar una raza desde la hoja. Los textos alternativos, pies y descripciones siguen el idioma seleccionado.
 
 La ilustración de Polillas del Sueño se conserva tal como aparece en la página 35, con el pie de procedencia común a las demás razas y sin aviso adicional.
+
+## Prioridad de la guía de Héroes de Hollownest 2.6
+
+Instrucción de la usuaria: **siempre conservar lo indicado en la guía 2.6**. Las aventuras se consideran suplementos y no reemplazan sus reglas, costes, límites, atributos o efectos. No completar automáticamente datos ausentes/ilegibles de la 2.6 con valores de aventuras. Reutilizar entradas existentes; registrar discrepancias por fuente sin sumar variantes. Revisión de aventuras: `aventuras-revision.md`.

@@ -1,0 +1,421 @@
+{
+  "sourceVersion": "2.6",
+  "images": [
+    {
+      "id": "los-mantis",
+      "kind": "races",
+      "page": 52,
+      "xref": 846,
+      "image": "/assets/heroes/v26/races/los-mantis.png",
+      "width": 229,
+      "height": 391,
+      "sha256": "3d752326263d7448c0f9d26dc8517250807f9d7126e088e842c74ec0d7374b3d"
+    },
+    {
+      "id": "zanganos-de-la-colmena",
+      "kind": "races",
+      "page": 53,
+      "xref": 864,
+      "image": "/assets/heroes/v26/races/zanganos-de-la-colmena.png",
+      "width": 442,
+      "height": 553,
+      "sha256": "d8ee4d8f3512aa3b94b0035a8f9ea060e27deab0ba2f204c49e4160416d3f026"
+    },
+    {
+      "id": "baldurs",
+      "kind": "races",
+      "page": 54,
+      "xref": 886,
+      "image": "/assets/heroes/v26/races/baldurs.png",
+      "width": 279,
+      "height": 252,
+      "sha256": "6f4b993a92ed7064b6d78b9e9fb91dfef579f58a6a55d58813ba9d01f70382dd"
+    },
+    {
+      "id": "uumuu",
+      "kind": "races",
+      "page": 55,
+      "xref": 909,
+      "image": "/assets/heroes/v26/races/uumuu.png",
+      "width": 347,
+      "height": 277,
+      "sha256": "44cc6d74f86ec0f6a619dbb69d7028edcae9aec053ab7102c1f4ad673f48a599"
+    },
+    {
+      "id": "descendientes-del-destierro",
+      "kind": "races",
+      "page": 56,
+      "xref": 931,
+      "image": "/assets/heroes/v26/races/descendientes-del-destierro.png",
+      "width": 142,
+      "height": 241,
+      "sha256": "7846845fcfced581b0f1b60a33d9b55b15ef1c776e8c81e84f03ed564c74cc15"
+    },
+    {
+      "id": "guardianes-de-cristal",
+      "kind": "races",
+      "page": 57,
+      "xref": 947,
+      "image": "/assets/heroes/v26/races/guardianes-de-cristal.png",
+      "width": 187,
+      "height": 296,
+      "sha256": "cc5308108a4c4133810a6c0a932a64ca9d61bafdb8fcba020f5a53122c1b96b1"
+    },
+    {
+      "id": "guardianes-etereos",
+      "kind": "races",
+      "page": 58,
+      "xref": 967,
+      "image": "/assets/heroes/v26/races/guardianes-etereos.png",
+      "width": 245,
+      "height": 418,
+      "sha256": "1952677d27d6741b2b85227d7f15d8c13110ea2046eaed44a8dfb1a2180ef8e6"
+    },
+    {
+      "id": "grimm",
+      "kind": "races",
+      "page": 59,
+      "xref": 982,
+      "image": "/assets/heroes/v26/races/grimm.png",
+      "width": 223,
+      "height": 368,
+      "sha256": "c85164675eebfafa54f31f114a1e7ff04449d7f4b315d7fca5bed7b3f6805688"
+    },
+    {
+      "id": "polillas-del-sueno",
+      "kind": "races",
+      "page": 60,
+      "xref": 1001,
+      "image": "/assets/heroes/v26/races/polillas-del-sueno.png",
+      "width": 263,
+      "height": 323,
+      "sha256": "bc6c37c74d36b4fd235e88b1a8f09c699c7d18f023f310e777e854486a1ec456"
+    },
+    {
+      "id": "hormigas-de-la-reina",
+      "kind": "races",
+      "page": 61,
+      "xref": 1015,
+      "image": "/assets/heroes/v26/races/hormigas-de-la-reina.png",
+      "width": 274,
+      "height": 411,
+      "sha256": "c95085ab7d977d90e4df830de72e1c1f9d99bf5ebe8ca7f13d38331bb5de20b6"
+    },
+    {
+      "id": "gusanos-del-vacio",
+      "kind": "races",
+      "page": 62,
+      "xref": 1037,
+      "image": "/assets/heroes/v26/races/gusanos-del-vacio.png",
+      "width": 166,
+      "height": 223,
+      "sha256": "5fa6f89119eeee3d61d6f0d601f08e523f927f7806b44482faf42e6370369f32"
+    },
+    {
+      "id": "clan-de-las-tejedoras",
+      "kind": "races",
+      "page": 63,
+      "xref": 1051,
+      "image": "/assets/heroes/v26/races/clan-de-las-tejedoras.png",
+      "width": 273,
+      "height": 322,
+      "sha256": "ddf40e40f649e27d1d25b908beb9593840f1721cc180b2667a66c5687c90d4f7"
+    },
+    {
+      "id": "espadachin-enigmatico",
+      "kind": "races",
+      "page": 64,
+      "xref": 1063,
+      "image": "/assets/heroes/v26/races/espadachin-enigmatico.png",
+      "width": 229,
+      "height": 232,
+      "sha256": "87ce0988219ddc377245fdb6f156928a13aff6c6facf6fac37537efe05dd9f7a"
+    },
+    {
+      "id": "insensato-fornido",
+      "kind": "races",
+      "page": 65,
+      "xref": 1076,
+      "image": "/assets/heroes/v26/races/insensato-fornido.png",
+      "width": 282,
+      "height": 194,
+      "sha256": "f28a5676d57e9abc2b4a7badc7d9ceae2cd7d1dacfd72776aa303775f265d5eb"
+    },
+    {
+      "id": "muscantropos",
+      "kind": "races",
+      "page": 66,
+      "xref": 1088,
+      "image": "/assets/heroes/v26/races/muscantropos.png",
+      "width": 117,
+      "height": 153,
+      "sha256": "5f6ba4a6f626ccc462e1cdb63ae4f7a82200d0f3ab20e8456e19df9ebe5c050b"
+    },
+    {
+      "id": "tejedores-de-sangre",
+      "kind": "races",
+      "page": 67,
+      "xref": 1100,
+      "image": "/assets/heroes/v26/races/tejedores-de-sangre.png",
+      "width": 251,
+      "height": 347,
+      "sha256": "5200e8deb8b1b986264384c287ea9e486d399655817ce9c9868e45856afed838"
+    },
+    {
+      "id": "centinelas-alados",
+      "kind": "races",
+      "page": 68,
+      "xref": 1111,
+      "image": "/assets/heroes/v26/races/centinelas-alados.png",
+      "width": 219,
+      "height": 211,
+      "sha256": "c498706d22bf5402b725a524d80af7ef8bc17f1f377bdd58c7ff35d42cbd746c"
+    },
+    {
+      "id": "tremanidos",
+      "kind": "races",
+      "page": 69,
+      "xref": 1124,
+      "image": "/assets/heroes/v26/races/tremanidos.png",
+      "width": 146,
+      "height": 218,
+      "sha256": "62a162d67d9933fdbb3522c39513b223b46e0963ab0d5dce5ba18a1adcf73206"
+    },
+    {
+      "id": "verdeguardia",
+      "kind": "races",
+      "page": 70,
+      "xref": 1137,
+      "image": "/assets/heroes/v26/races/verdeguardia.png",
+      "width": 285,
+      "height": 312,
+      "sha256": "2fcc7c641d7a16c87289ee453607fe9d9244f1c5575dc1a30118fda68b361100"
+    },
+    {
+      "id": "cienazules",
+      "kind": "races",
+      "page": 71,
+      "xref": 1148,
+      "image": "/assets/heroes/v26/races/cienazules.png",
+      "width": 363,
+      "height": 447,
+      "sha256": "222988e85170688561a95cb78216ee57e0dcbc879403135548958abb1135be9f"
+    },
+    {
+      "kind": "charms",
+      "id": "coraza-robusta",
+      "page": 38,
+      "image": "/assets/heroes/v26/charms/coraza-robusta.png",
+      "width": 415,
+      "height": 235,
+      "sha256": "fcc4d8665fbc36dab30e1dca9240cc0a86f965a1802a1d84954090fe76773837"
+    },
+    {
+      "kind": "charms",
+      "id": "atrapa-almas",
+      "page": 38,
+      "image": "/assets/heroes/v26/charms/atrapa-almas.png",
+      "width": 416,
+      "height": 235,
+      "sha256": "abd43e943925f219235efa60d07d047d74ac485b086435ec09cb6545d1791d9e"
+    },
+    {
+      "kind": "charms",
+      "id": "piedra-de-chaman",
+      "page": 38,
+      "image": "/assets/heroes/v26/charms/piedra-de-chaman.png",
+      "width": 415,
+      "height": 235,
+      "sha256": "b956b01808982c8737ffb7198aa9de83531580590b76cf30c1cdbdf71ff15dd6"
+    },
+    {
+      "kind": "charms",
+      "id": "maestro-de-las-embestidas",
+      "page": 39,
+      "image": "/assets/heroes/v26/charms/maestro-de-las-embestidas.png",
+      "width": 415,
+      "height": 235,
+      "sha256": "7be5758768073d1d94efa24a259e87ec44326abbfa6ff49d33639fa23937fe82"
+    },
+    {
+      "kind": "charms",
+      "id": "maestro-de-los-sprints",
+      "page": 39,
+      "image": "/assets/heroes/v26/charms/maestro-de-los-sprints.png",
+      "width": 416,
+      "height": 235,
+      "sha256": "8d81117218977ddac5762890f93dc7900162f70cfeebb433796797f6c865c573"
+    },
+    {
+      "kind": "charms",
+      "id": "devora-almas",
+      "page": 39,
+      "image": "/assets/heroes/v26/charms/devora-almas.png",
+      "width": 415,
+      "height": 235,
+      "sha256": "4272b318dc6043782fbc453ef63d5a2bf8a98024a53764654e3373ba7ced29dd"
+    },
+    {
+      "kind": "charms",
+      "id": "duro-golpe",
+      "page": 40,
+      "image": "/assets/heroes/v26/charms/duro-golpe.png",
+      "width": 415,
+      "height": 235,
+      "sha256": "a79fc76b7d135f7d1c0ad2e71b1f22446825c3052f2e41d3a90b1539e771abbf"
+    },
+    {
+      "kind": "charms",
+      "id": "marca-de-orgullo",
+      "page": 40,
+      "image": "/assets/heroes/v26/charms/marca-de-orgullo.png",
+      "width": 416,
+      "height": 235,
+      "sha256": "61834078558838cadc47d10a4f5c392d7a82632ec964deb50a6b96e5f25c15de"
+    },
+    {
+      "kind": "charms",
+      "id": "espinas-de-agonia",
+      "page": 40,
+      "image": "/assets/heroes/v26/charms/espinas-de-agonia.png",
+      "width": 415,
+      "height": 235,
+      "sha256": "cdc0d41a2ff393b3f9f3685a0694a99685f5c8435fdbb75d4e7c0ae2c23f30cf"
+    },
+    {
+      "kind": "charms",
+      "id": "coraza-de-baldur",
+      "page": 41,
+      "image": "/assets/heroes/v26/charms/coraza-de-baldur.png",
+      "width": 415,
+      "height": 235,
+      "sha256": "a51171539c1f0104a788a1df1dd262a45ff0442136a15f924bc02dc297bb5a82"
+    },
+    {
+      "kind": "charms",
+      "id": "corte-rapido",
+      "page": 41,
+      "image": "/assets/heroes/v26/charms/corte-rapido.png",
+      "width": 416,
+      "height": 235,
+      "sha256": "70c8300ad5cc6f3132ad7b5a23ac054dece20a33e55db9a4ccaac741b3eedf69"
+    },
+    {
+      "kind": "charms",
+      "id": "utero-brillante",
+      "page": 41,
+      "image": "/assets/heroes/v26/charms/utero-brillante.png",
+      "width": 415,
+      "height": 235,
+      "sha256": "5b95e5f9d2f1304f05b3506c68a5d540f058eae86abc64a018cfcca54eddad28"
+    },
+    {
+      "kind": "charms",
+      "id": "vampirismo-de-savia-sangre",
+      "page": 42,
+      "image": "/assets/heroes/v26/charms/vampirismo-de-savia-sangre.png",
+      "width": 415,
+      "height": 235,
+      "sha256": "b5ed03584d558e34fe6af90794b0b5fb4056a4238a5d2dcfa0215c3dd1e1bf6b"
+    },
+    {
+      "kind": "charms",
+      "id": "sangrecolmena",
+      "page": 42,
+      "image": "/assets/heroes/v26/charms/sangrecolmena.png",
+      "width": 416,
+      "height": 235,
+      "sha256": "6b08c6898f4a483e73af73f73212c0d7f7bfa1c74406e6312b5c162d0dffa748"
+    },
+    {
+      "kind": "charms",
+      "id": "hongo-con-esporas",
+      "page": 42,
+      "image": "/assets/heroes/v26/charms/hongo-con-esporas.png",
+      "width": 415,
+      "height": 235,
+      "sha256": "72f8dae1ebb7650bcc4dd17ccf778b0a4895db54e832103b8433012f1d284d66"
+    },
+    {
+      "kind": "charms",
+      "id": "cancion-de-larvas",
+      "page": 43,
+      "image": "/assets/heroes/v26/charms/cancion-de-larvas.png",
+      "width": 415,
+      "height": 235,
+      "sha256": "7084c01dad4e9124c46d2bee3dea5c081d60110e7e28e57a2a912df9b1ef5511"
+    },
+    {
+      "kind": "charms",
+      "id": "blason-del-defensor",
+      "page": 43,
+      "image": "/assets/heroes/v26/charms/blason-del-defensor.png",
+      "width": 416,
+      "height": 235,
+      "sha256": "013277df5f8a12f417ffba0a37f6ba085e3a08442378173fe1bf3bc776312fe4"
+    },
+    {
+      "kind": "charms",
+      "id": "escudo-onirico",
+      "page": 43,
+      "image": "/assets/heroes/v26/charms/escudo-onirico.png",
+      "width": 415,
+      "height": 235,
+      "sha256": "1bf4019678185c8f99d6118fffe780e671b3dec4b57a2771eaba0f48c98ecb9f"
+    },
+    {
+      "kind": "charms",
+      "id": "corazon-de-savia",
+      "page": 44,
+      "image": "/assets/heroes/v26/charms/corazon-de-savia.png",
+      "width": 415,
+      "height": 235,
+      "sha256": "48e8480eab5161d409baa5d77878aae5e7d543eef079692c76c421eef5476c0f"
+    },
+    {
+      "kind": "charms",
+      "id": "nucleo-de-savia",
+      "page": 44,
+      "image": "/assets/heroes/v26/charms/nucleo-de-savia.png",
+      "width": 416,
+      "height": 235,
+      "sha256": "8c3f64c006c39ee0b2bad3cd089175f115070494d642359df31870c00cf7cee1"
+    },
+    {
+      "kind": "charms",
+      "id": "bendicion-de-joni",
+      "page": 44,
+      "image": "/assets/heroes/v26/charms/bendicion-de-joni.png",
+      "width": 415,
+      "height": 235,
+      "sha256": "7ca3cadde5812d04bbb2d34fdcf91b9c64c6b4ddb813be6997a203e76bce149b"
+    },
+    {
+      "kind": "charms",
+      "id": "tuercehechizos",
+      "page": 45,
+      "image": "/assets/heroes/v26/charms/tuercehechizos.png",
+      "width": 415,
+      "height": 235,
+      "sha256": "0ea4f7d183f908c15d8efc081cba9c0e53218c291a0795515d5736b0aed54366"
+    },
+    {
+      "kind": "charms",
+      "id": "tremando",
+      "page": 45,
+      "image": "/assets/heroes/v26/charms/tremando.png",
+      "width": 416,
+      "height": 235,
+      "sha256": "49b18b54ac7b1c945f3acb5c89e5c95051f5aa1f939a3dd282ab6f11e4be34a4"
+    },
+    {
+      "kind": "charms",
+      "id": "furia-de-los-caidos",
+      "page": 45,
+      "image": "/assets/heroes/v26/charms/furia-de-los-caidos.png",
+      "width": 415,
+      "height": 235,
+      "sha256": "771e0de5f23c885a2c37bc78f593570481534c7565c0603a0b71e16dc8f2a815"
+    }
+  ]
+}

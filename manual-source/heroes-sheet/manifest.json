@@ -1,0 +1,11 @@
+{
+  "source": "diseño hoja de personaje VERS_1.6 EDITABLE.pdf",
+  "version": "1.6",
+  "pages": 2,
+  "bytes": 521096,
+  "sha256": "0091c6c2e59d93b905f398643488dbb872cec11c3f31ca73f55d50f9a3691188",
+  "parts": [
+    "sheet.part1"
+  ],
+  "output": "heroes-hoja-v1.6-editable.pdf"
+}

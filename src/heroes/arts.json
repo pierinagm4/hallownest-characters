@@ -1,0 +1,290 @@
+[
+  {
+    "id": "golpe-relampago",
+    "nameEs": "Golpe relámpago",
+    "nameEn": "Lightning Strike",
+    "weight": "light",
+    "level": 2,
+    "requirement": {
+      "DES": 3
+    },
+    "cooldown": 2,
+    "damage": null,
+    "textEs": "Tu siguiente ataque tiene ventaja. Si impacta, puedes moverte sin provocar ataques de oportunidad.",
+    "textEn": "Your next attack has advantage. On a hit, you may move without provoking opportunity attacks.",
+    "page": 48,
+    "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
+    "period": null,
+    "limit": null
+  },
+  {
+    "id": "danza-de-sombras",
+    "nameEs": "Danza de sombras",
+    "nameEn": "Shadow Dance",
+    "weight": "light",
+    "level": 2,
+    "requirement": {
+      "DES": 3
+    },
+    "cooldown": 3,
+    "damage": null,
+    "textEs": "Realiza un ataque adicional con −3 a la tirada. Si impacta, aturde al objetivo.",
+    "textEn": "Make an additional attack with −3 to the roll. A hit stuns the target.",
+    "page": 48,
+    "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
+    "period": null,
+    "limit": null
+  },
+  {
+    "id": "emboscada-silenciosa",
+    "nameEs": "Emboscada silenciosa",
+    "nameEn": "Silent Ambush",
+    "weight": "light",
+    "level": 2,
+    "requirement": {
+      "DES": 3
+    },
+    "cooldown": 4,
+    "damage": "2d6",
+    "textEs": "Desde cobertura, sigilo o contra un objetivo aturdido, añade 2d6 al daño de tu ataque.",
+    "textEn": "From cover or stealth, or against a stunned target, add 2d6 to your attack damage.",
+    "page": 48,
+    "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
+    "period": null,
+    "limit": null
+  },
+  {
+    "id": "corte-triple",
+    "nameEs": "Corte triple",
+    "nameEn": "Triple Slash",
+    "weight": "light",
+    "level": 4,
+    "requirement": {
+      "FUE": 3
+    },
+    "cooldown": 3,
+    "damage": "1d6",
+    "textEs": "Inflige 1d6 a cada enemigo en el área. Acuerda con el GM la extensión del área, que la tabla no precisa.",
+    "textEn": "Deal 1d6 to each enemy in the area. Agree on the area with your GM; the table does not specify it.",
+    "page": 48,
+    "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
+    "period": null,
+    "limit": null
+  },
+  {
+    "id": "golpe-veloz",
+    "nameEs": "Golpe veloz",
+    "nameEn": "Swift Strike",
+    "weight": "light",
+    "level": 4,
+    "requirement": {
+      "DEF": 3
+    },
+    "cooldown": 2,
+    "damage": "1d6",
+    "textEs": "Ataca y gana 1d6 de DEF hasta tu próximo turno.",
+    "textEn": "Attack and gain 1d6 DEF until your next turn.",
+    "page": 48,
+    "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
+    "period": null,
+    "limit": null
+  },
+  {
+    "id": "golpe-pesado",
+    "nameEs": "Golpe pesado",
+    "nameEn": "Heavy Strike",
+    "weight": "light",
+    "level": 4,
+    "requirement": {
+      "FUE": 3
+    },
+    "cooldown": 3,
+    "damage": "1d6",
+    "textEs": "Tu próximo ataque añade 1d6. El objetivo hace una salvación de FVO CD 12 o queda derribado.",
+    "textEn": "Your next attack adds 1d6. The target makes a FVO save, DC 12, or falls prone.",
+    "page": 48,
+    "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
+    "period": null,
+    "limit": null
+  },
+  {
+    "id": "estocada-precisa",
+    "nameEs": "Estocada precisa",
+    "nameEn": "Precise Thrust",
+    "weight": "medium",
+    "level": 5,
+    "requirement": {
+      "DEF": 3
+    },
+    "cooldown": 5,
+    "damage": "1d10",
+    "textEs": "Tu siguiente ataque añade 1d10 e ignora 2 DEF.",
+    "textEn": "Your next attack adds 1d10 and ignores 2 DEF.",
+    "page": 49,
+    "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
+    "period": "combat",
+    "limit": 1
+  },
+  {
+    "id": "corte-vortice",
+    "nameEs": "Corte vórtice",
+    "nameEn": "Vortex Slash",
+    "weight": "medium",
+    "level": 2,
+    "requirement": {
+      "DEF": 3
+    },
+    "cooldown": 3,
+    "damage": "1d8",
+    "textEs": "Los enemigos en un radio de 2 casillas reciben 1d8.",
+    "textEn": "Enemies within a 2-square radius take 1d8.",
+    "page": 49,
+    "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
+    "period": null,
+    "limit": null
+  },
+  {
+    "id": "bloqueo-contraataque",
+    "nameEs": "Bloqueo y contraataque",
+    "nameEn": "Counter Block",
+    "weight": "medium",
+    "level": 2,
+    "requirement": {
+      "DEF": 3
+    },
+    "cooldown": 3,
+    "damage": "1d8",
+    "textEs": "Cuando un enemigo falla, contraataca con un ataque básico de 1d8.",
+    "textEn": "When an enemy misses, counter with a basic attack dealing 1d8.",
+    "page": 49,
+    "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
+    "period": null,
+    "limit": null
+  },
+  {
+    "id": "lanzamiento-controlado",
+    "nameEs": "Lanzamiento controlado",
+    "nameEn": "Controlled Throw",
+    "weight": "medium",
+    "level": 4,
+    "requirement": {
+      "DEF": 3
+    },
+    "cooldown": 3,
+    "damage": "1d8",
+    "textEs": "Lanza tu arma a 4 casillas para infligir 1d8; el arma queda en el suelo.",
+    "textEn": "Throw your weapon up to 4 squares for 1d8 damage; the weapon remains on the ground.",
+    "page": 49,
+    "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
+    "period": null,
+    "limit": null
+  },
+  {
+    "id": "defensa-colosal",
+    "nameEs": "Defensa colosal",
+    "nameEn": "Colossal Defense",
+    "weight": "medium",
+    "level": 2,
+    "requirement": {
+      "DEF": 3
+    },
+    "cooldown": 2,
+    "damage": null,
+    "textEs": "Cuando un enemigo falla, gana +2 DEF hasta tu próximo turno. No se acumula.",
+    "textEn": "When an enemy misses, gain +2 DEF until your next turn. Does not stack.",
+    "page": 49,
+    "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
+    "period": null,
+    "limit": null
+  },
+  {
+    "id": "golpe-aplastante",
+    "nameEs": "Golpe aplastante",
+    "nameEn": "Crushing Blow",
+    "weight": "heavy",
+    "level": 5,
+    "requirement": {
+      "FUE": 3
+    },
+    "cooldown": 5,
+    "damage": "2d10",
+    "textEs": "El objetivo recibe 2d10 y los enemigos adyacentes reciben 1d6.",
+    "textEn": "The target takes 2d10 and adjacent enemies take 1d6.",
+    "page": 50,
+    "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
+    "period": "combat",
+    "limit": 1
+  },
+  {
+    "id": "carga-imparable",
+    "nameEs": "Carga imparable",
+    "nameEn": "Unstoppable Charge",
+    "weight": "heavy",
+    "level": 4,
+    "requirement": {
+      "FUE": 3
+    },
+    "cooldown": 4,
+    "damage": "2d8",
+    "textEs": "Avanza 3 casillas en línea recta e inflige 2d8 a cada enemigo en tu trayectoria.",
+    "textEn": "Move 3 squares in a straight line and deal 2d8 to each enemy in your path.",
+    "page": 50,
+    "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
+    "period": null,
+    "limit": null
+  },
+  {
+    "id": "impacto-explosivo",
+    "nameEs": "Impacto explosivo",
+    "nameEn": "Explosive Impact",
+    "weight": "heavy",
+    "level": 2,
+    "requirement": {
+      "FUE": 3
+    },
+    "cooldown": 3,
+    "damage": "2d4",
+    "textEs": "Con tu acción secundaria, inflige 2d4 en un área de 3 × 3 casillas y empuja 2 casillas.",
+    "textEn": "Use your secondary action to deal 2d4 in a 3 × 3 area and push 2 squares.",
+    "page": 50,
+    "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
+    "period": null,
+    "limit": null
+  },
+  {
+    "id": "golpe-reforzado",
+    "nameEs": "Golpe reforzado",
+    "nameEn": "Reinforced Strike",
+    "weight": "heavy",
+    "level": 2,
+    "requirement": {
+      "FUE": 3
+    },
+    "cooldown": 2,
+    "damage": null,
+    "textEs": "Tu próximo ataque añade +2 al daño y empuja 2 casillas si impacta.",
+    "textEn": "Your next attack adds +2 damage and pushes 2 squares on a hit.",
+    "page": 50,
+    "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
+    "period": null,
+    "limit": null
+  },
+  {
+    "id": "rugido-gigante",
+    "nameEs": "Rugido gigante",
+    "nameEn": "Giant Roar",
+    "weight": "heavy",
+    "level": 2,
+    "requirement": {
+      "FUE": 3
+    },
+    "cooldown": 4,
+    "damage": null,
+    "textEs": "Los enemigos en un radio de 2 casillas hacen una salvación de FVO CD 15 o quedan aturdidos.",
+    "textEn": "Enemies within a 2-square radius make a FVO save, DC 15, or become stunned.",
+    "page": 50,
+    "sourcePdf": "/manual/heroes-de-hollownest-v2.6.pdf",
+    "period": null,
+    "limit": null
+  }
+]

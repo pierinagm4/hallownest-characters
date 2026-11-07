@@ -2,222 +2,151 @@
   {
     "id": "slots",
     "pages": [
-      6,
-      22
+      7,
+      37
     ],
     "nameEs": "Ranuras de amuletos",
     "nameEn": "Charm slots",
-    "textEs": "6 ranuras al nivel 1 y +1 por nivel posterior. Las cinco del ejemplo de p.6 se consideran un error. Solo ocupan ranuras los amuletos activos.",
-    "textEn": "6 slots at level 1, plus 1 for each later level. The five-slot example on p.6 is treated as an error. Only active Charms consume slots."
+    "textEs": "Comienzas con 6 ranuras y ganas una por cada nivel posterior. Solo los amuletos activos ocupan ranuras.",
+    "textEn": "Start with 6 slots and gain one per later level. Only active Charms occupy slots."
   },
   {
     "id": "hp",
     "pages": [
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35
+      52,
+      71
     ],
     "nameEs": "Vida por nivel",
     "nameEn": "Health growth",
-    "textEs": "La vida inicial indicada corresponde al nivel 1. El crecimiento se añade desde el nivel 2; Baldur suma además su +1 HP racial. Para Mantis, que omite crecimiento y movilidad, se usan +2 HP por nivel y 5 casillas.",
-    "textEn": "Printed initial HP is the level-1 value. Growth starts at level 2; Baldur also adds its +1 racial HP. Mantis omits growth and movement, so the platform uses +2 HP per level and 5 squares."
+    "textEs": "La vida inicial corresponde al nivel 1; el crecimiento se añade desde el nivel 2. Baldur suma su +1 HP racial. Gusanos del Vacío no especifica crecimiento: el GM puede ajustarlo.",
+    "textEn": "Initial HP is the level-1 value; growth starts at level 2. Baldur adds its racial +1 HP. Void Grubs does not specify growth; the GM can adjust it."
   },
   {
     "id": "soul",
     "pages": [
-      12
+      17
     ],
     "nameEs": "Reserva de Alma",
     "nameEn": "Soul reserve",
-    "textEs": "RA en estadísticas es el atributo de Alma. La reserva máxima es RA + FVO + la mitad del HP máximo, redondeada hacia abajo. Un personaje nuevo empieza con la reserva llena. No se confunde RA con el Alma actual.",
-    "textEn": "RA in the stats is the Soul attribute. Maximum reserve is floor(RA + FVO + half maximum HP). New characters begin with a full reserve. RA is distinct from current Soul."
+    "textEs": "La reserva máxima es RA + FVO + la mitad del HP máximo, redondeada hacia abajo. Un personaje nuevo comienza con la reserva llena. RA es un atributo: no se confunde con el Alma actual.",
+    "textEn": "Maximum reserve is floor(RA + FVO + half maximum HP). A new character starts with a full reserve. RA is an attribute, distinct from current Soul."
   },
   {
-    "id": "names",
+    "id": "charms",
     "pages": [
-      30,
-      31,
-      33,
-      34
-    ],
-    "nameEs": "Nombres y regiones",
-    "nameEn": "Names and regions",
-    "textEs": "Se conservan los títulos de raza. Uumuu procede de los Archivos de la Maestra, Descendientes del Destierro de Cruces Olvidados, Guardianes Etéreos de Tierras de Reposo y Grimm de la Compañía de Grimm, según las descripciones culturales.",
-    "textEn": "Race headings are retained. Uumuu comes from Teacher’s Archives, Descendants of Exile from Forgotten Crossroads, Ethereal Guardians from Resting Grounds and Grimm from the Grimm Troupe, following the cultural descriptions."
-  },
-  {
-    "id": "charm-text",
-    "pages": [
-      23,
-      24,
-      25,
-      40,
-      42
-    ],
-    "nameEs": "Un efecto por amuleto",
-    "nameEn": "Canonical Charm effects",
-    "textEs": "Cada amuleto usa la ficha de las páginas 23–25. Las variantes de una clase no se suman como un segundo efecto. El equipo inicial da un solo amuleto: el de la clase, sustituible por otro con acuerdo del GM; no se añade otro amuleto regional gratis.",
-    "textEn": "Each Charm follows its card on pp.23–25. Class variants do not add a second set of effects. Starting equipment grants one Charm, from the class, replaceable with GM agreement; no second free regional Charm is added."
-  },
-  {
-    "id": "spell-count",
-    "pages": [
-      6,
-      13,
-      37,
       38,
-      39,
-      40,
-      41,
-      42,
-      43
+      45
     ],
-    "nameEs": "Conjuros iniciales y progresión",
-    "nameEn": "Starting spells and progression",
-    "textEs": "Guardián del Sueño, Sabio del Viento y Tejedora de Seda eligen hasta 1 conjuro inicial de sus categorías. Grimm y Maestro de las Almas eligen hasta 2; las otras clases no reciben conjuros iniciales. Cada nivel posterior permite aprender 1 conjuro adicional.",
-    "textEn": "Dream Guardian, Wind Sage and Silk Weaver choose up to 1 starting spell from their categories. Grimm Servants and Soul Master choose up to 2; the other classes receive no starting spells. Each later level allows 1 additional spell."
+    "nameEs": "Efectos de amuletos",
+    "nameEn": "Charm effects",
+    "textEs": "Se usan las fichas del catálogo: los bonos de clase no se duplican como un segundo efecto del mismo amuleto. El coste de ranuras de Corte Rápido y Tremanido no es legible: el GM debe indicar su coste antes de activarlos.",
+    "textEn": "Use the catalogue cards; class descriptions do not add a second set of bonuses for the same Charm. Quick Slash and Flukenest slot costs are unreadable; the GM must set their cost before attunement."
   },
   {
     "id": "xp",
     "pages": [
-      4
+      5
     ],
-    "nameEs": "Experiencia sin perder excedentes",
-    "nameEn": "Experience carryover",
-    "textEs": "Se empieza en nivel 1 con 0 EXP. Subir al nivel siguiente cuesta 50 × el nivel actual; se descuenta ese coste y se conserva el excedente. El manual aporta habilidades hasta nivel 5; la plataforma no inventa niveles superiores.",
-    "textEn": "Start at level 1 with 0 XP. Advancing costs 50 × current level; subtract that cost and retain excess XP. The rulebook supplies abilities through level 5; the platform does not invent higher levels."
+    "nameEs": "Experiencia y niveles",
+    "nameEn": "Experience and levels",
+    "textEs": "Comienzas en nivel 1 con 0 EXP. Para subir se descuentan 50 × nivel actual y se conserva el sobrante. Es un ajuste de la plataforma: el manual reinicia el contador a cero. La progresión disponible llega hasta nivel 5.",
+    "textEn": "Start at level 1 with 0 XP. Advancing subtracts 50 × current level and retains excess XP. This is a platform adjustment: the manual resets the counter to zero. Available progression reaches level 5."
   },
   {
     "id": "failure",
     "pages": [
-      13,
-      14
+      18
     ],
-    "nameEs": "Coste de hechizos fallidos",
-    "nameEn": "Failed spell costs",
-    "textEs": "Se invierte la penalización contradictoria: fallar por 1–5 consume la mitad del coste, redondeada hacia arriba; fallar por 6 o más consume el coste completo. Un éxito consume el coste completo. Sin CD, el GM elige el resultado antes de confirmar.",
-    "textEn": "The contradictory penalty is reversed: missing by 1–5 spends half cost rounded up; missing by 6 or more spends full cost. Success spends full cost. Without a DC, the GM chooses the outcome before confirmation."
+    "nameEs": "Hechizos fallidos",
+    "nameEn": "Failed spells",
+    "textEs": "Se conserva el ajuste de jugabilidad acordado: fallar por 1–5 consume la mitad del coste, redondeada hacia arriba; fallar por 6 o más consume todo. El manual presenta la penalización en el orden contrario.",
+    "textEn": "The agreed playability adjustment remains: missing by 1–5 spends half cost rounded up; missing by 6 or more spends full cost. The manual lists the penalties in the opposite order."
   },
   {
     "id": "advantage",
     "pages": [
-      27,
-      28,
-      29,
-      30,
-      31,
-      32,
-      33,
-      34,
-      35
+      6,
+      75
     ],
     "nameEs": "Ventaja y críticos",
-    "nameEn": "Advantage and critical hits",
-    "textEs": "Ventaja: tirar 2d20 y conservar el mayor; desventaja: conservar el menor. No se acumulan y se cancelan entre sí. En ataques, 20 natural es crítico y 1 natural falla. El daño crítico duplica los dados, no los modificadores. Las otras pruebas comparan el total con la CD.",
-    "textEn": "Advantage rolls 2d20 and keeps the higher; disadvantage keeps the lower. They do not stack and cancel each other. On attacks, natural 20 is critical and natural 1 fails. Critical damage doubles dice, not modifiers. Other checks compare their total to the DC."
+    "nameEn": "Advantage and criticals",
+    "textEs": "Ventaja conserva el mayor de 2d20; desventaja el menor. Se cancelan entre sí. En ataques, 20 natural es crítico y 1 natural falla; el daño crítico duplica dados, no modificadores. Furia Irrefrenable cambia el crítico a 18–20 con 5 HP o menos, desde nivel 2.",
+    "textEn": "Advantage keeps the higher of 2d20; disadvantage keeps the lower. They cancel each other. Natural 20 critically hits and natural 1 misses on attacks; critical damage doubles dice, not modifiers. Unstoppable Fury changes the threshold to 18–20 at 5 HP or less from level 2."
   },
   {
     "id": "focus",
     "pages": [
-      12,
-      13
+      13,
+      17
     ],
-    "nameEs": "Meditación y descanso",
-    "nameEn": "Meditation and rest",
-    "textEs": "La meditación recupera 3 Alma y consume acción principal y movilidad, con las restricciones de p.12. Se elimina el fragmento de curación incrustado por error en esa fórmula. El descanso reinicia la penalización acumulada al resistir; no restaura HP ni Alma por defecto.",
-    "textEn": "Meditation restores 3 Soul and uses the main action and movement, subject to p.12 restrictions. The healing fragment mistakenly inserted into that formula is removed. Rest clears accumulated resistance penalties; it does not restore HP or Soul by default."
-  },
-  {
-    "id": "geo",
-    "pages": [
-      8
-    ],
-    "nameEs": "Geo y objetos nuevos",
-    "nameEn": "Geo and new items",
-    "textEs": "El manual no fija una cantidad inicial de Geo ni un catálogo general de precios. El saldo inicial se acuerda con el GM, sin inventar un paquete de dinero. Los objetos personalizados se identifican como aportaciones de la mesa.",
-    "textEn": "The manual sets neither starting Geo nor a general price catalog. Agree starting money with the GM instead of inventing a money package. Custom items are labeled as table additions."
+    "nameEs": "Concentración y recuperación",
+    "nameEn": "Concentration and recovery",
+    "textEs": "La meditación de p.17 cura HP y gasta Alma: no recupera 3 Alma. La recuperación física de Alma, la esencia, la curación por concentración y la recuperación de DEF son acciones distintas. Los efectos de una interrupción se resuelven con el GM cuando el texto no es preciso.",
+    "textEn": "Meditation on p.17 heals HP and spends Soul; it does not restore 3 Soul. Physical Soul recovery, essence, concentration healing and DEF recovery are separate actions. Resolve interruption effects with the GM where the wording is unclear."
   },
   {
     "id": "defense",
     "pages": [
-      6,
-      10
+      13,
+      42
     ],
-    "nameEs": "Resistencia y acciones",
-    "nameEn": "Resistance and actions",
-    "textEs": "Resistir usa 1d6 + DEF menos la penalización acumulada; el daño mínimo es 1 y cada uso aumenta la penalización en 1 hasta descansar. El seguimiento de acciones principal, secundaria y movimiento es explícito; los usos especiales y las reacciones se acuerdan con el GM cuando la página no determina su momento.",
-    "textEn": "Resisting rolls 1d6 + DEF minus accumulated penalty; minimum damage is 1 and each use adds 1 penalty until resting. Main, secondary and movement actions are tracked explicitly; agree special uses and reaction timing with the GM where the page does not define them."
+    "nameEs": "Defensa",
+    "nameEn": "Defense",
+    "textEs": "Resistir usa 1d6 + DEF menos la pérdida acumulada y deja al menos 1 de daño. Cada uso reduce DEF en 1; Bendición de Joni la reduce en 2. Al acabar el combate se recupera; el descanso corto restaura la mitad de DEF y el largo toda.",
+    "textEn": "Resistance uses 1d6 + DEF minus accumulated loss and leaves at least 1 damage. Each use loses 1 DEF; Joni’s Blessing loses 2. It recovers when combat ends; a short rest restores half DEF and a long rest restores all."
   },
   {
-    "id": "corruption",
+    "id": "parry",
     "pages": [
-      12
+      13,
+      35
     ],
-    "nameEs": "Corrupción y duración",
-    "nameEn": "Corruption and duration",
-    "textEs": "El Alma que falte para pagar un conjuro puede cubrirse con Corrupción solo mediante confirmación explícita. Cada punto de Corrupción causa 1d4 de daño por lanzamiento, con registro en el historial. La duración es el mayor entre 0 y 1d20 − FVO. El GM ajusta transformaciones, expiración y usos de otras habilidades; no se elimina Corrupción automáticamente al descansar.",
-    "textEn": "Missing Soul for a spell can be covered by Corruption only after explicit confirmation. Each Corruption point deals 1d4 damage per spell attempt, recorded in history. Duration is max(0, 1d20 − FVO). The GM adjusts transformations, expiration and other ability uses; resting does not automatically remove Corruption."
+    "nameEs": "Parry y maniobras",
+    "nameEn": "Parry and maneuvers",
+    "textEs": "Para Parry se da prioridad a la regla principal de p.13 frente a la variante de p.35. Requiere arma cuerpo a cuerpo: 1d20 + FUE debe superar ataque enemigo +2. Consume la secundaria del próximo turno, una vez por turno.",
+    "textEn": "Parry follows the main rule on p.13 rather than the variant on p.35. Requires a melee weapon: 1d20 + FUE must exceed the enemy attack +2. It uses next turn’s secondary action, once per turn."
   },
   {
-    "id": "weapon-attributes",
+    "id": "arts",
     "pages": [
-      10,
-      37,
-      38,
-      39,
-      40,
-      41,
-      42,
-      43
+      47,
+      50
     ],
-    "nameEs": "Atributos de armas",
-    "nameEn": "Weapon attributes",
-    "textEs": "Las armas pesadas y lanzas físicas usan FUE. La Aguja de Seda, como arma ligera de la Tejedora, usa DES. El Bastón del Vendaval y la Vara Arcana usan FVO por su naturaleza mágica. El Gran Martillo de Fango usa FUE, corrigiendo el FVO aislado de su ficha. Siempre se suma el atributo al daño del arma; se puede cambiar el atributo de ataque si el GM lo acuerda.",
-    "textEn": "Heavy weapons and physical spears use FUE. The Silk Weaver’s light Silk Needle uses DES. The Gale Staff and Arcane Rod use FVO as magical weapons. The Great Mire Hammer uses FUE, correcting its isolated FVO reference. Add the attribute to weapon damage; the GM may approve another attack attribute."
+    "nameEs": "Artes del Aguijón",
+    "nameEn": "Nail Arts",
+    "textEs": "Aprendes un arte en nivel 2, otro en nivel 4 y otro en nivel 5. Preparas uno por combate. Ante requisitos o recargas contradictorias se usa la fila concreta de cada arte; las Artes Maestras siguen limitadas a un uso por combate.",
+    "textEn": "Learn one art at level 2, another at level 4 and another at level 5. Prepare one per combat. Where prerequisites or cooldowns conflict, use the individual art’s row; Master Arts remain limited to once per combat."
   },
   {
-    "id": "coherent-effects",
+    "id": "mounts",
     "pages": [
-      10,
-      33,
-      37
+      87,
+      88
     ],
-    "nameEs": "Efectos coherentes",
-    "nameEn": "Consistent effects",
-    "textEs": "El Rayo de Cristal de Guardianes Etéreos se denomina Rayo de Alma, con los mismos números. Reforzamiento Espiritual nunca reduce la DEF de un aliado que ya supere 6. Al resistir, la reducción mínima es 0 y el daño final mínimo es 1: una defensa fallida no aumenta el daño original.",
-    "textEn": "Ethereal Guardians’ Crystal Ray is renamed Soul Ray with unchanged numbers. Spiritual Reinforcement never lowers an ally’s DEF above 6. Resistance reduction is at least 0 and final damage at least 1: a failed defense does not increase the original damage."
+    "nameEs": "Monturas",
+    "nameEn": "Mounts",
+    "textEs": "Una principal y una de carga. El GM decide qué criaturas pueden domesticarse y sus PA. Los atributos que falten en Seres de Hallownest se completan con el GM; no se copian la Reserva de Alma ni los hechizos del ser a su versión como montura.",
+    "textEn": "One primary mount and one pack mount. The GM decides which creatures can be tamed and sets PA. Missing catalogue attributes are supplied by the GM; a creature’s Soul reserve and spells are not copied to its mount version."
   },
   {
     "id": "equipment",
     "pages": [
-      5,
-      10,
-      23,
-      24,
-      25
+      14,
+      76
     ],
-    "nameEs": "Equipo activo y bonos",
-    "nameEn": "Active equipment and bonuses",
-    "textEs": "Se puede poseer equipo adicional, pero solo llevar una armadura equipada a la vez. Los bonos de armadura y amuletos distintos se suman salvo que una ficha prohíba acumularlos; las cantidades de un mismo objeto no multiplican sus bonos. Los efectos dependientes del enemigo o del terreno se ajustan con el GM.",
-    "textEn": "Additional equipment can be owned, but only one suit of armor can be equipped. Bonuses from armor and different Charms stack unless a card forbids stacking; item quantity does not multiply bonuses. Adjust enemy- or terrain-dependent effects with the GM."
+    "nameEs": "Equipo y atributos de armas",
+    "nameEn": "Equipment and weapon attributes",
+    "textEs": "Se permiten dos armas o escudos listos, y hasta FUE armas guardadas con un mínimo de tres. Un arma pesada principal no se combina con escudo. Se conservan los atributos alternativos del Forjador. Para el martillo inicial del Guardián del Fango se usa FUE en lugar del FVO contradictorio de su equipo.",
+    "textEn": "Two weapons or shields may be ready; stored weapons are limited to FUE, with a minimum capacity of three. A heavy primary weapon cannot be combined with a shield. Forger alternative attributes are preserved. The Mire Guardian’s starting hammer uses FUE rather than the contradictory FVO in its equipment text."
   },
   {
-    "id": "natural-attacks",
+    "id": "sheet",
     "pages": [
-      10,
-      27,
-      41,
-      43
+      10
     ],
-    "nameEs": "Ataques naturales y bonos sin duplicar",
-    "nameEn": "Natural attacks and nonduplicated bonuses",
-    "textEs": "Brazos Cortantes permite un ataque natural con FUE. No concede un segundo FUE ni un bono numérico adicional: el texto no define su cantidad ni el dado de daño natural. El daño natural se acuerda con el GM. Las armas conservan la fórmula de su ficha con el atributo una sola vez. Corte Preciso y Rayo Concentrado suman +1 solo al daño y solo cuando se cumple su condición. Disciplina guerrera suma DES al próximo daño de ataque básico, no a hechizos ni habilidades especiales.",
-    "textEn": "Cutting Arms enables a FUE-based natural attack. It does not grant a second FUE term or a separate numerical bonus: its amount and the natural damage die are unspecified. Agree on natural damage with the GM. Weapons retain their listed formula with the attribute once. Precise Cut and Focused Ray add +1 to damage only when their condition holds. Warrior Discipline adds DES to the next basic attack’s damage, not spells or special abilities."
+    "nameEs": "Habilidades de exploración",
+    "nameEn": "Exploration skills",
+    "textEs": "Se usan los seis campos de la ficha editable 1.6: Supervivencia (DES), Arcanos (FVO), Percepción (DES), Intimidación (FUE), Sigilo (DES) e Investigación (FVO).",
+    "textEn": "Use the six fields in editable sheet 1.6: Survival (DES), Arcana (FVO), Perception (DES), Intimidation (FUE), Stealth (DES) and Investigation (FVO)."
   }
 ]

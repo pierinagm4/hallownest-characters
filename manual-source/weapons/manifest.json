@@ -1,0 +1,14 @@
+{
+  "source": "Forjador olvidado VERS_1.1.pdf",
+  "version": "1.1",
+  "pages": 8,
+  "bytes": 29166380,
+  "sha256": "764a20dc5bf68c1afd35ee9076191a651f04326e833d775c57dae4f518633522",
+  "parts": [
+    "weapons.part1",
+    "weapons.part2",
+    "weapons.part3",
+    "weapons.part4"
+  ],
+  "output": "forjador-olvidado-v1.1.pdf"
+}

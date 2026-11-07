@@ -1,7 +1,7 @@
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 const root=new URL('../',import.meta.url);
-for(const folder of ['manual-source/','manual-source/heroes/']){
+for(const folder of ['manual-source/','manual-source/heroes/','manual-source/creatures/','manual-source/weapons/','manual-source/heroes-sheet/']){
  const manifest=JSON.parse(await readFile(new URL(folder+'manifest.json',root),'utf8'));
  const chunks=await Promise.all(manifest.parts.map(name=>readFile(new URL(folder+name,root))));
  const pdf=Buffer.concat(chunks);

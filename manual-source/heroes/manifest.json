@@ -1,11 +1,13 @@
 {
-  "source": "HEROES DE HOLLOWNEST_VERS_1.0_compressed.pdf",
-  "version": "1.0",
-  "pages": 43,
-  "bytes": 3802380,
-  "sha256": "85f8e5fe96ccb433fe758499bff2d82a0318160a33db953b6c0fdcf06fa7c8d8",
+  "source": "pdf-guia-de-juego-heroes-de-hollownest_2.6.pdf",
+  "version": "2.6",
+  "pages": 89,
+  "bytes": 20288624,
+  "sha256": "7ba5e47f8dc6664ecabff9c7cc632954df9cc143f70da04437880291dfdfae6c",
   "parts": [
-    "rulebook.part1"
+    "rulebook.part1",
+    "rulebook.part2",
+    "rulebook.part3"
   ],
-  "output": "heroes-de-hollownest-v1.pdf"
+  "output": "heroes-de-hollownest-v2.6.pdf"
 }

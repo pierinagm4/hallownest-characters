@@ -1,0 +1,11 @@
+{
+  "source": "Seres de Hallownest_VERS. 1.3. DFVG..pdf",
+  "version": "1.3",
+  "pages": 28,
+  "bytes": 1196183,
+  "sha256": "4bc14840d924e6abb664d7bc6254bd05b7232cfed1e33f51344c0c76dd411a28",
+  "parts": [
+    "creatures.part1"
+  ],
+  "output": "seres-de-hallownest-v1.3.pdf"
+}
