@@ -165,3 +165,8 @@ La hoja de Héroes usa nueve pestañas en teléfono: Resumen, Combate, Conjuros,
 Se puede navegar por toque, flechas/Home/End y deslizamiento horizontal deliberado. El gesto se ignora en campos, formularios, botones, enlaces, controles desplegables y con diálogos abiertos. La navegación móvil se activa hasta 600 px y en teléfonos horizontales con puntero táctil; tablet y laptop conservan la distribución completa. Al salir del modo móvil se restauran los nodos a sus posiciones originales. No se cambiaron las reglas ni el modelo de guardado. Esta navegación se aplica a Héroes; la hoja Unofficial conserva su navegación anterior.
 
 Verificación: 189 pruebas y build correctos. Navegador a 393×852: las nueve pestañas, teclado, acceso a HP, una sección visible, sin desbordamiento horizontal. A 1280 px se restauraron estadísticas, combate y notas en las columnas originales. Al regresar a móvil se conservó la pestaña activa. El gesto se probó mediante sus condiciones de dirección/duración, sin afirmar una prueba física de Safari/iPhone.
+
+
+### Legibilidad de dados móviles
+
+El renderizador Canvas dimensiona cada número según el espacio interior de su cara, aplica la perspectiva del plano y recorta el texto al polígono para evitar superposiciones. La orientación final del dado móvil deja derecho el número del resultado. No cambia resultados ni tiradas. Revisión visual a 393×852 con un d20 (19) y dos d20 (18,20); pruebas de orientación, límites de caras y resultados de dos cifras. 191 pruebas pasan y build correcto.
