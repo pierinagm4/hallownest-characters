@@ -404,9 +404,9 @@
         "check": "FVO"
       }
     ],
-    "image": "/assets/heroes/v26/races/uumuu.png",
-    "imageWidth": 347,
-    "imageHeight": 277,
+    "image": "/assets/heroes/v26/races/uumuu-v2.png",
+    "imageWidth": 186,
+    "imageHeight": 232,
     "imageKind": "race"
   },
   {

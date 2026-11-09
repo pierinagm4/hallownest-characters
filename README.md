@@ -26,8 +26,10 @@ El lockfile fija dependencias. Bootstrap 5 produce advertencias de deprecación 
 1. Crear un proyecto de desarrollo independiente. Ejecutar `supabase/schema.sql` una vez en su SQL Editor. El script es de instalación, no una migración ya aplicada.
 2. Copiar `.env.example` a `.env.local`. Completar URL y **publishable key** del proyecto. Reiniciar Vite. Las variables `VITE_` son públicas por diseño; jamás incluir secret/service_role.
 3. Desactivar registro público en Supabase Auth. Crear la cuenta de administradora desde Dashboard. Asignar `app_metadata.role = admin` mediante administración confiable de Auth; nunca `user_metadata`. Refrescar sesión después de cambiar rol. No hay registro de jugadores ni anonymous sign-in.
-4. Probar en proyecto de desarrollo: anon puede seleccionar/crear/editar, no borrar; autenticado sin rol no puede borrar; admin puede borrar. Revisar policies y advisors. En el sitio remoto se verificaron lectura, creación, edición, recarga y deshacer. La eliminación admin y los escenarios de roles siguen pendientes de prueba.
-5. El acceso Admin de la interfaz usa email/contraseña; la decisión de borrar se valida por RLS en Postgres con el JWT, sin claves privilegiadas en navegador.
+4. Probar en proyecto de desarrollo: cualquiera puede leer, crear, editar y eliminar personajes, según el permiso público solicitado. La interfaz pide nombre exacto y versión revisada para borrar. Revisar policies y advisors; los cambios de una hoja usan control de versión para evitar sobrescribir a otro visitante.
+5. El acceso Admin de la interfaz usa email/contraseña. No se usan claves privilegiadas en el navegador. La eliminación pública es independiente de ese acceso administrativo.
+
+**Proyecto existente:** aplicar `supabase/character-deduplication.sql` una vez en el SQL Editor para activar trim e índice contra contenido idéntico entre peticiones simultáneas. No volver a ejecutar `schema.sql` sobre la tabla existente. Ver [guardado, creación y combate](docs/personajes-y-combate.md) para el alcance, pruebas y estado de aplicación remota.
 
 ## Netlify
 
@@ -39,6 +41,7 @@ El PDF original se prepara automáticamente antes del build y del servidor de de
 
 - [Arquitectura de los dos sistemas](docs/multisistema.md)
 - [Reglas y ajustes de Héroes de Hollownest](docs/heroes-reglas.md)
+- [Guardado seguro, nivel inicial, móvil y combate](docs/personajes-y-combate.md)
 
 - [Activar y usar la administración](docs/administracion.md)
 

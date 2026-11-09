@@ -54,7 +54,7 @@ Ventaja: tirar 2d20 y conservar el mayor; desventaja: conservar el menor. No se 
 
 ### Meditación y descanso · p.12, 13
 
-La meditación recupera 3 Alma y consume acción principal y movilidad, con las restricciones de p.12. Se elimina el fragmento de curación incrustado por error en esa fórmula. El descanso reinicia la penalización acumulada al resistir; no restaura HP ni Alma por defecto.
+La meditación recupera 3 Alma y consume acción principal y movilidad, con las restricciones de p.12. Se elimina el fragmento de curación incrustado por error en esa fórmula. Por ajuste solicitado, Reiniciar defensa reinicia la penalización acumulada al resistir; no restaura HP ni Alma por defecto.
 
 ### Geo y objetos nuevos · p.8
 
@@ -62,7 +62,7 @@ El manual no fija una cantidad inicial de Geo ni un catálogo general de precios
 
 ### Resistencia y acciones · p.6, 10
 
-Resistir usa 1d6 + DEF menos la penalización acumulada; el daño mínimo es 1 y cada uso aumenta la penalización en 1 hasta descansar. El seguimiento de acciones principal, secundaria y movimiento es explícito; los usos especiales y las reacciones se acuerdan con el GM cuando la página no determina su momento.
+Resistir usa 1d6 + DEF menos la penalización acumulada; el daño mínimo es 1 y cada confirmación aumenta la penalización en 1 hasta Reiniciar defensa. El seguimiento de acciones principal, secundaria y movimiento es explícito; los usos especiales y las reacciones se acuerdan con el GM cuando la página no determina su momento.
 
 ### Corrupción y duración · p.12
 
@@ -84,7 +84,7 @@ Se puede poseer equipo adicional, pero solo llevar una armadura equipada a la ve
 
 Este manual sí define razas y clases. No usa los siete rasgos base, Hunger, Belly, Paths, Stamina ni éxitos d6 de The Unofficial Hollow Knight RPG. Las tiradas suman el dado al modificador; no cuentan resultados de 5–6 como éxitos.
 
-La raza determina HP y movimiento; la clase aporta los atributos iniciales. El equipo y amuletos activos agregan bonos. RA es el atributo mágico; la Reserva de Alma es un recurso actual/máximo separado. La resistencia física usa d6 + DEF y una penalización acumulativa hasta descansar. No se importó el límite 7 de atributos del otro sistema.
+La raza determina HP y movimiento; la clase aporta los atributos iniciales. El equipo y amuletos activos agregan bonos. RA es el atributo mágico; la Reserva de Alma es un recurso actual/máximo separado. La resistencia física usa d6 + DEF y una penalización acumulativa hasta Reiniciar defensa. No se importó el límite 7 de atributos del otro sistema.
 
 ## Ficha de referencia
 
@@ -122,3 +122,37 @@ Las fórmulas de daño de armas ya contienen su atributo, por ejemplo 1d6 + FUE;
 Disciplina guerrera (p.27) añade DES al siguiente daño básico tras una esquiva con éxito registrada. Se consume al guardar ese daño; no se aplica a hechizos ni a daños de habilidades especiales. El motor distingue también el daño natural, cuyo dado permanece sin definir por falta de regla en el PDF.
 
 Validación de la auditoría: 93 pruebas pasan, incluidos ataques naturales, fórmulas de cuatro atributos/armas representativas, condiciones de los dos bonos de +1 y consumo de Disciplina guerrera.
+
+
+### Selección de conjuros y ayuda al jugador
+
+La selección de clase avisa de que los conjuros se eligen en Equipo o después desde Gestionar equipo en la hoja. Por decisión del usuario, la restricción específica de categorías de cada clase se mantiene en todos los niveles: subir de nivel aumenta la cantidad, no abre categorías. Las clases sin categorías iniciales explícitas conservan el aprendizaje general desde nivel 2. La validación y la lista de selección comparten esta regla. No se modifican personajes remotos automáticamente; un conjuro guardado fuera de las categorías se muestra marcado con aviso para poder retirarlo.
+
+
+### Artes: lista y sustitución
+
+Las artes aprendidas aparecen primero. Las opciones nuevas se filtran por nivel y atributos; las conocidas se conservan visibles aunque cambien los atributos, con aviso si dejan de cumplir los requisitos. Cambiar el arte preparado durante el combate consume las tres acciones (p.47). Sustituir un arte aprendido es un ajuste de plataforma acordado con el GM, ya que el manual no define reaprendizaje: requiere confirmación explícita, comprueba requisitos y mantiene el límite. La operación se guarda de forma atómica, conserva usos y recargas, y deja sin preparación si se sustituye el arte preparado. Ayudas ES/EN. 172 pruebas aprobadas y build correcto.
+
+
+### Paso condicional de artes durante la creación
+
+Entre Clase y Equipo se incluye Artes del Aguijón si nivel y atributos permiten aprender al menos una. Obliga a completar hasta el presupuesto del nivel (1 desde nivel 2, 2 desde nivel 4 y 3 en nivel 5), limitado al número de opciones elegibles. Los cambios se guardan en el borrador, sin escribir un personaje remoto antes de confirmar la creación. El paso, el contador de progreso, la revisión y la navegación se recalculan con las estadísticas actuales. Bajar de 4 a 2 conserva como máximo una opción de nivel permitido; bajar a 1 elimina las artes del borrador y omite el paso. La hoja permite completar elecciones posteriores y distingue aprendizaje de preparación y sustitución con GM. 175 pruebas aprobadas; build correcto.
+
+
+### Gestión por sección en la hoja
+
+Amuletos, Conjuros y Objetos abren paneles separados y conservan una referencia de estadísticas en un desplegable independiente, disponible en laptop, tablet y móvil. Se mantiene el estado abierto/cerrado al recalcular estadísticas; guardar confirma el borrador y cancelar lo descarta. Conjuros conserva el filtro de clase y nivel. Las ayudas apuntan al botón específico. Artes aprendidas y preparadas se distinguen explícitamente en creación y hoja: 0/1/1/2/3 aprendidas a niveles 1/2/3/4/5, con un máximo de una preparada. Cambiar la preparada en combate consume acción principal, secundaria y movimiento (v2.6, p.47); no elimina las demás aprendidas. La sustitución de una aprendida sigue siendo un ajuste con aprobación del GM. 177 pruebas aprobadas y build correcto.
+
+
+### Artes aprendidas en hoja y descripciones de conjuros
+
+La hoja muestra únicamente artes aprendidas, conservando preparación y uso. Editar artes del aguijón abre un editor separado con estadísticas plegables, opciones elegibles y sustitución con aprobación del GM. Aprender y sustituir modifican un borrador; Guardar confirma y Cancelar descarta. Se conservan usos y recargas. Los conjuros aprendidos muestran su descripción localizada y referencia de página directamente en la hoja, además de los botones de lanzamiento y el acceso opcional a detalle. 180 pruebas aprobadas y build correcto.
+
+
+### Resistir, Parry y textos de la hoja
+
+Resistir no pide daño enemigo ni descuenta HP: muestra puntos de reducción (mínimo 0), registra la tirada y añade desgaste al confirmar. El jugador resta la reducción del daño recibido y aplica el restante con los controles de HP, respetando el mínimo de 1 del manual. El resultado presenta dado + DEF − desgaste ± otros ajustes. Cancelar o volver a tirar no aplica desgaste.
+
+Parry (v2.6, p.13) requiere combate iniciado, arma cuerpo a cuerpo y un máximo de uno por turno. Tira 1d20 + FUE y el jugador confirma éxito o fallo tras comparar con ataque enemigo + 2, que debe superar estrictamente. Confirmar compromete la secundaria del próximo turno. Fallar aplica Desprotegido −1 DEF sin descuento automático de HP. Acertar habilita ventaja en el próximo ataque básico cuerpo a cuerpo; se consume al confirmar ese ataque. El efecto de Desbalanceado del enemigo se informa para resolución con GM, sin modificar otra hoja. Reiniciar efectos de Parry retira efectos pendientes sin borrar el uso del turno.
+
+Se retiraron la descripción duplicada debajo de Descripción y reglas de habilidades, la ayuda de pago de conjuros repetida y la repetición de la regla de preparar arte dentro del texto de sustitución. Auditoría de párrafos largos idénticos en vistas de creación, hoja, guía, compendio y equipo/template del sistema Unofficial, en ambos idiomas: sin repeticiones detectadas en las vistas comprobadas. Esto no equivale a una revisión visual exhaustiva de todos los estados posibles. 185 pruebas aprobadas y build correcto.

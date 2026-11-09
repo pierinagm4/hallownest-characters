@@ -35,11 +35,12 @@
       "id": "uumuu",
       "kind": "races",
       "page": 55,
-      "xref": 909,
-      "image": "/assets/heroes/v26/races/uumuu.png",
-      "width": 347,
-      "height": 277,
-      "sha256": "44cc6d74f86ec0f6a619dbb69d7028edcae9aec053ab7102c1f4ad673f48a599"
+      "xref": 911,
+      "image": "/assets/heroes/v26/races/uumuu-v2.png",
+      "width": 186,
+      "height": 232,
+      "sha256": "dd9b344ff67eb58997132f4e170674d19cc91c387f5aea67f2764db82d55ab2a",
+      "maskXref": 910
     },
     {
       "id": "descendientes-del-destierro",

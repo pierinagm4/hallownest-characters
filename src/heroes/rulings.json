@@ -49,8 +49,8 @@
     ],
     "nameEs": "Experiencia y niveles",
     "nameEn": "Experience and levels",
-    "textEs": "Comienzas en nivel 1 con 0 EXP. Para subir se descuentan 50 × nivel actual y se conserva el sobrante. Es un ajuste de la plataforma: el manual reinicia el contador a cero. La progresión disponible llega hasta nivel 5.",
-    "textEn": "Start at level 1 with 0 XP. Advancing subtracts 50 × current level and retains excess XP. This is a platform adjustment: the manual resets the counter to zero. Available progression reaches level 5."
+    "textEs": "Eliges un nivel inicial del 1 al 5, con 0 EXP. Para subir se descuentan 50 × nivel actual y se conserva el sobrante. Es un ajuste de la plataforma: el manual reinicia el contador a cero. La progresión disponible llega hasta nivel 5.",
+    "textEn": "Choose a starting level from 1 to 5, with 0 XP. Advancing subtracts 50 × current level and retains excess XP. This is a platform adjustment: the manual resets the counter to zero. Available progression reaches level 5."
   },
   {
     "id": "failure",
@@ -92,8 +92,8 @@
     ],
     "nameEs": "Defensa",
     "nameEn": "Defense",
-    "textEs": "Resistir usa 1d6 + DEF menos la pérdida acumulada y deja al menos 1 de daño. Cada uso reduce DEF en 1; Bendición de Joni la reduce en 2. Al acabar el combate se recupera; el descanso corto restaura la mitad de DEF y el largo toda.",
-    "textEn": "Resistance uses 1d6 + DEF minus accumulated loss and leaves at least 1 damage. Each use loses 1 DEF; Joni’s Blessing loses 2. It recovers when combat ends; a short rest restores half DEF and a long rest restores all."
+    "textEs": "Resistir usa 1d6 + DEF menos el desgaste acumulado y deja al menos 1 de daño. Cada uso confirmado añade 1 de desgaste; Bendición de Joni añade 2. Por decisión de esta plataforma, el desgaste se conserva hasta pulsar Reiniciar defensa, también al cambiar de turno o descansar. El GM indica cuándo corresponde recuperarla.",
+    "textEn": "Resistance uses 1d6 + DEF minus accumulated wear and leaves at least 1 damage. Each confirmed use adds 1 wear; Joni’s Blessing adds 2. On this platform, wear remains until Reset defence is selected, including across turns or rests. The GM determines when recovery applies."
   },
   {
     "id": "parry",
@@ -148,5 +148,15 @@
     "nameEn": "Exploration skills",
     "textEs": "Se usan los seis campos de la ficha editable 1.6: Supervivencia (DES), Arcanos (FVO), Percepción (DES), Intimidación (FUE), Sigilo (DES) e Investigación (FVO).",
     "textEn": "Use the six fields in editable sheet 1.6: Survival (DES), Arcana (FVO), Perception (DES), Intimidation (FUE), Stealth (DES) and Investigation (FVO)."
+  },
+  {
+    "id": "soul-exhaustion-platform",
+    "pages": [
+      17
+    ],
+    "nameEs": "Alma agotada",
+    "nameEn": "Soul exhaustion",
+    "textEs": "A 0 Alma se aplica −2 DES y −2 FVO. Por decisión de la plataforma, las penalizaciones desaparecen al recuperar al menos 1 Alma; la guía original pide recuperar 3.",
+    "textEn": "At 0 Soul, apply −2 DES and −2 FVO. On this platform, penalties clear after recovering at least 1 Soul; the original guide requires 3."
   }
 ]
