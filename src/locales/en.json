@@ -870,5 +870,11 @@
   "heroes_parry_unavailable": "Start combat, equip a melee weapon and check that you have not confirmed a Parry this turn.",
   "heroes_arts_replace_with": "New art to learn",
   "heroes_arts_replace_draft": "The replacement stays in the draft. Press Save to confirm it or Cancel to discard it.",
-  "heroes_arts_no_replacements": "No other arts are available to replace your learned arts at your current level and attributes."
+  "heroes_arts_no_replacements": "No other arts are available to replace your learned arts at your current level and attributes.",
+  "mobile_sheet_summary": "Overview",
+  "mobile_sheet_abilities": "Race and class abilities",
+  "mobile_sheet_resources": "HP and Soul · tap to adjust",
+  "mobile_sheet_combat": "Combat",
+  "mobile_sheet_equipment": "Equipment",
+  "mobile_sheet_progress": "Progress"
 }

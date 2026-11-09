@@ -870,5 +870,11 @@
   "heroes_parry_unavailable": "Inicia el combate, equipa un arma cuerpo a cuerpo y comprueba que no hayas confirmado un Parry este turno.",
   "heroes_arts_replace_with": "Nuevo arte que aprenderás",
   "heroes_arts_replace_draft": "La sustitución queda en el borrador. Pulsa Guardar para confirmarla o Cancelar para descartarla.",
-  "heroes_arts_no_replacements": "No hay otras artes disponibles para sustituir las aprendidas con tu nivel y atributos actuales."
+  "heroes_arts_no_replacements": "No hay otras artes disponibles para sustituir las aprendidas con tu nivel y atributos actuales.",
+  "mobile_sheet_summary": "Resumen",
+  "mobile_sheet_abilities": "Habilidades de raza y clase",
+  "mobile_sheet_resources": "Vida y Alma · tocar para ajustar",
+  "mobile_sheet_combat": "Combate",
+  "mobile_sheet_equipment": "Equipo",
+  "mobile_sheet_progress": "Progreso"
 }
